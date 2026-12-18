@@ -3,10 +3,10 @@
 use proc_macro2::TokenStream;
 use quote::format_ident;
 use quote::quote;
+use std::env::var;
 use std::fs;
 use std::fs::DirEntry;
 use std::process::Command;
-use std::env::var;
 
 fn to_identifiable(s: &str) -> String {
     let mut identifier = s.replace(['+', '/', '-', '.'], "_").to_uppercase();
@@ -104,9 +104,13 @@ fn main() {
     for entry in paths.map(Result::unwrap) {
         module(&entry, &mut outer, &mut outer_from_str);
     }
+    // Each media type's docs are IANA's reference for it, as IANA publishes it, so
+    // clippy's doc_markdown (backticks, bare URLs) doesn't apply, and a media type
+    // whose name starts with a digit gets a leading underscore to be an identifier.
     let out = quote! {
         #![allow(rustdoc::bare_urls)]
         #![warn(clippy::pedantic)]
+        #![allow(clippy::doc_markdown, clippy::used_underscore_items)]
         #![warn(missing_docs)]
         #![cfg_attr(docsrs, feature(doc_cfg))]
         //! ```
