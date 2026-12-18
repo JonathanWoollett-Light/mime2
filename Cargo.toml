@@ -2,6 +2,10 @@
 name = "mime2"
 version = "0.1.7"
 edition = "2021"
+# The oldest Rust that builds mime2, checked by the MSRV job in ci.yml: the
+# oldest whose Cargo reads Cargo.lock's version 4 (csv, a build dependency,
+# needs 1.73).
+rust-version = "1.78"
 description = "MIME types that are up to date."
 license = "Apache-2.0"
 
@@ -9,6 +13,12 @@ repository = "https://github.com/JonathanWoollett-Light/mime2"
 keywords = ["mime", "media-extensions", "media-types"]
 documentation = "https://docs.rs/mime2/"
 readme = "./README.md"
+# Read on GitHub, not needed to build or test: the development guide, the
+# scripts and the CI files. release-plz releases when the published files
+# change, so a Dependabot bump of an action or the toolchain shouldn't make a
+# release, and rust-toolchain.toml would make a dependent's build fetch that
+# Rust.
+exclude = ["docs/", "scripts/", ".github/", "rust-toolchain.toml"]
 
 [dependencies]
 http = { version = "1.1.0", optional = true }
