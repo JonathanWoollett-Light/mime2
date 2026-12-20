@@ -22,6 +22,7 @@ use std::process::{Command, ExitCode, Stdio};
 /// is in neither this list nor `NOT_GENERATED`, so a new one isn't missed.
 const TYPES: &[&str] = &[
     "application",
+    "audio",
     "font",
     "haptics",
     "image",
