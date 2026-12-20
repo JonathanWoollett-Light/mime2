@@ -1,6 +1,6 @@
 [package]
 name = "mime2"
-version = "0.1.7"
+version = "0.1.8"
 edition = "2021"
 # The oldest Rust that builds mime2, checked by the MSRV job in ci.yml: the
 # oldest whose Cargo reads Cargo.lock's version 4 (csv, a build dependency,
