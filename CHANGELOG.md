@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.0](https://github.com/JonathanWoollett-Light/mime2/compare/v0.1.11...v0.2.0) - 2026-12-20
+
+### Added
+
+- [**breaking**] store a media type as one string, with accessors, ordering and str comparisons
+
+### Other
+
+- look media types up in a generated perfect hash, and drop Mime's slash
+
 ## [0.1.11](https://github.com/JonathanWoollett-Light/mime2/compare/v0.1.10...v0.1.11) - 2026-12-20
 
 ### Added
