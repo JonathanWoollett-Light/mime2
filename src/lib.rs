@@ -2,7 +2,7 @@
 //! [IANA's registry](https://www.iana.org/assignments/media-types/media-types.xhtml).
 //!
 //! ```
-//! use std::str::FromStr;
+//! use core::str::FromStr;
 //! let text = mime2::text::PLAIN;
 //! assert_eq!(text.ttype, "text");
 //! assert_eq!(text.subtype, "plain");
@@ -12,9 +12,16 @@
 //!
 //! A module for each top-level type holds its media types, generated from the
 //! registry: `cargo xtask generate` writes them, and `src/lookup.rs`.
+//!
+//! mime2 is `no_std`, and allocates nothing: the `http` feature, which needs
+//! `std`, is the exception.
+#![no_std]
 #![warn(clippy::pedantic)]
 #![warn(missing_docs)]
 #![cfg_attr(docsrs, feature(doc_cfg))]
+
+#[cfg(feature = "http")]
+extern crate alloc;
 
 mod lookup;
 
@@ -40,25 +47,25 @@ pub struct Mime {
     pub subtype: &'static str,
 }
 
-impl std::fmt::Display for Mime {
-    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+impl core::fmt::Display for Mime {
+    fn fmt(&self, f: &mut core::fmt::Formatter<'_>) -> core::fmt::Result {
         write!(f, "{}/{}", self.ttype, self.subtype)
     }
 }
 
-/// Error type for [`Mime`] [`std::str::FromStr`].
+/// Error type for [`Mime`] [`core::str::FromStr`].
 #[derive(Debug, PartialEq, Eq)]
 pub struct ParseMimeError;
 
-impl std::fmt::Display for ParseMimeError {
-    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+impl core::fmt::Display for ParseMimeError {
+    fn fmt(&self, f: &mut core::fmt::Formatter<'_>) -> core::fmt::Result {
         write!(f, "Failed to find matching media type.")
     }
 }
 
-impl std::error::Error for ParseMimeError {}
+impl core::error::Error for ParseMimeError {}
 
-impl std::str::FromStr for Mime {
+impl core::str::FromStr for Mime {
     type Err = ParseMimeError;
 
     /// The registered media type `s`, such as `text/plain`.
@@ -73,14 +80,16 @@ impl std::str::FromStr for Mime {
 impl TryFrom<Mime> for http::header::HeaderValue {
     type Error = http::header::InvalidHeaderValue;
     fn try_from(value: Mime) -> Result<Self, Self::Error> {
-        http::header::HeaderValue::from_str(&value.to_string())
+        http::header::HeaderValue::from_str(&alloc::string::ToString::to_string(&value))
     }
 }
 
 #[cfg(test)]
 mod tests {
+    extern crate std;
     use super::Mime;
-    use std::str::FromStr;
+    use core::str::FromStr;
+    use std::string::ToString;
 
     /// Every media type displays as its `type/subtype`, from which `FromStr`
     /// gives it back.
