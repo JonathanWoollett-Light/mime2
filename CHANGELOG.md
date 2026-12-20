@@ -7,6 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.9](https://github.com/JonathanWoollett-Light/mime2/compare/v0.1.8...v0.1.9) - 2026-12-20
+
+### Added
+
+- add the audio media types
+- make the crate no_std
+
+### Other
+
+- describe the weekly media types update and no_std in the README
+- generate the media types with cargo xtask instead of build.rs
+
 ## [0.1.8](https://github.com/JonathanWoollett-Light/mime2/compare/v0.1.7...v0.1.8) - 2026-12-20
 
 ### Other
