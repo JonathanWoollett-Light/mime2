@@ -11,7 +11,6 @@ use crate::Mime;
 /// Reference: \[RFC 9695\]
 pub const IVS: Mime = Mime {
     essence: "haptics/ivs",
-    slash: 7,
 };
 
 /// `haptics/hjif`
@@ -19,7 +18,6 @@ pub const IVS: Mime = Mime {
 /// Reference: \[RFC 9695\]
 pub const HJIF: Mime = Mime {
     essence: "haptics/hjif",
-    slash: 7,
 };
 
 /// `haptics/hmpg`
@@ -27,5 +25,4 @@ pub const HJIF: Mime = Mime {
 /// Reference: \[RFC 9695\]; \[RFC 9993\]
 pub const HMPG: Mime = Mime {
     essence: "haptics/hmpg",
-    slash: 7,
 };

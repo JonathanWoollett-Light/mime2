@@ -320,10 +320,9 @@ fn module(ttype: &str, entries: &[Entry], aliases: &[(&str, &str)]) -> String {
             let _ = write!(out, "///\n/// Reference: {}\n", markdown(reference));
         }
         let essence = format!("{ttype}/{subtype}");
-        let slash = ttype.len();
         let _ = writeln!(
             out,
-            "pub const {identifier}: Mime = Mime {{ essence: {essence:?}, slash: {slash} }};"
+            "pub const {identifier}: Mime = Mime {{ essence: {essence:?} }};"
         );
     }
     for (old, new) in aliases {
@@ -338,8 +337,9 @@ fn module(ttype: &str, entries: &[Entry], aliases: &[(&str, &str)]) -> String {
 }
 
 /// `src/registry.rs`: `ALL`, every media type, sorted as `Mime`'s `Ord` sorts
-/// them, by their `type/subtype` ignoring ASCII case, which `FromStr` searches.
-/// Fails if two differ only in case, which `FromStr` couldn't tell apart.
+/// them, by their `type/subtype` ignoring ASCII case, and a perfect hash of
+/// them, which `FromStr` looks them up in. Fails if two differ only in case,
+/// which `FromStr` couldn't tell apart.
 fn registry(types: &BTreeMap<&str, Vec<Entry>>) -> Result<String, String> {
     let mut all: Vec<(String, String, String)> = Vec::new();
     for (ttype, entries) in types {
@@ -382,7 +382,100 @@ fn registry(types: &BTreeMap<&str, Vec<Entry>>) -> Result<String, String> {
         let _ = writeln!(out, "    {path},");
     }
     out.push_str("];\n");
+
+    let essences: Vec<&str> = all.iter().map(|(_, essence, _)| essence.as_str()).collect();
+    let table = perfect_hash(&essences)?;
+    let _ = write!(
+        out,
+        "\n/// `FromStr`'s perfect hash of [`ALL`]: see `find` in `src/lib.rs`.\n\
+         pub(crate) const BUCKETS: u64 = {};\n\
+         pub(crate) static DISPLACEMENTS: [u32; {}] = {:?};\n\
+         pub(crate) static SLOTS: [u16; {}] = {:?};\n",
+        table.displacements.len(),
+        table.displacements.len(),
+        table.displacements,
+        table.slots.len(),
+        table.slots,
+    );
     Ok(out)
+}
+
+/// FNV-1a of `bytes`, ASCII-lowercased. `src/lib.rs` has the same function,
+/// and its tests check every media type is found.
+fn hash(bytes: &[u8]) -> u64 {
+    let mut hash: u64 = 0xcbf2_9ce4_8422_2325;
+    for &byte in bytes {
+        hash ^= u64::from(byte.to_ascii_lowercase());
+        hash = hash.wrapping_mul(0x0100_0000_01b3);
+    }
+    hash
+}
+
+/// splitmix64's finaliser, as in `src/lib.rs`.
+fn mix(mut x: u64) -> u64 {
+    x = (x ^ (x >> 30)).wrapping_mul(0xbf58_476d_1ce4_e5b9);
+    x = (x ^ (x >> 27)).wrapping_mul(0x94d0_49bb_1331_11eb);
+    x ^ (x >> 31)
+}
+
+/// A perfect hash of the keys, by hash and displace: a key's hash picks a
+/// bucket by its upper half, and the bucket's displacement `d` puts each of
+/// its keys in a slot of its own, `mix(hash ^ d)`'s low bits. `slots` holds
+/// each slot's key's index, or `u16::MAX` for none.
+struct PerfectHash {
+    displacements: Vec<u32>,
+    slots: Vec<u16>,
+}
+
+// The keys are under u16::MAX, which is checked, and the buckets and slots
+// fewer still, so the casts lose nothing.
+#[allow(clippy::cast_possible_truncation)]
+fn perfect_hash(keys: &[&str]) -> Result<PerfectHash, String> {
+    if keys.len() >= usize::from(u16::MAX) {
+        return Err(format!(
+            "{} media types are too many for u16 slots",
+            keys.len()
+        ));
+    }
+    let hashes: Vec<u64> = keys.iter().map(|key| hash(key.as_bytes())).collect();
+    let buckets = (keys.len() / 4).max(1);
+    let size = (keys.len() + keys.len() / 4).next_power_of_two();
+    let mask = size as u64 - 1;
+    let mut members = vec![Vec::new(); buckets];
+    for (index, hash) in hashes.iter().enumerate() {
+        members[((hash >> 32) % buckets as u64) as usize].push(index);
+    }
+    // The fullest buckets first, while most slots are free.
+    let mut order: Vec<usize> = (0..buckets).collect();
+    order.sort_by_key(|&bucket| std::cmp::Reverse(members[bucket].len()));
+    let mut displacements = vec![0; buckets];
+    let mut slots = vec![u16::MAX; size];
+    for bucket in order {
+        let mut displacement: u32 = 0;
+        loop {
+            let positions: Vec<usize> = members[bucket]
+                .iter()
+                .map(|&index| (mix(hashes[index] ^ u64::from(displacement)) & mask) as usize)
+                .collect();
+            let free = positions.iter().enumerate().all(|(i, &position)| {
+                slots[position] == u16::MAX && !positions[..i].contains(&position)
+            });
+            if free {
+                for (&index, &position) in members[bucket].iter().zip(&positions) {
+                    slots[position] = index as u16;
+                }
+                displacements[bucket] = displacement;
+                break;
+            }
+            displacement = displacement
+                .checked_add(1)
+                .ok_or("found no perfect hash of the media types")?;
+        }
+    }
+    Ok(PerfectHash {
+        displacements,
+        slots,
+    })
 }
 
 /// `code`, formatted by rustfmt, as `cargo fmt` would.

@@ -11,7 +11,6 @@ use crate::Mime;
 /// Reference: \[RFC 6015\]
 pub const _1D_INTERLEAVED_PARITYFEC: Mime = Mime {
     essence: "video/1d-interleaved-parityfec",
-    slash: 5,
 };
 
 /// `video/3gpp`
@@ -19,7 +18,6 @@ pub const _1D_INTERLEAVED_PARITYFEC: Mime = Mime {
 /// Reference: \[RFC 3839\]; \[RFC 6381\]
 pub const _3GPP: Mime = Mime {
     essence: "video/3gpp",
-    slash: 5,
 };
 
 /// `video/3gpp2`
@@ -27,7 +25,6 @@ pub const _3GPP: Mime = Mime {
 /// Reference: \[RFC 4393\]; \[RFC 6381\]
 pub const _3GPP2: Mime = Mime {
     essence: "video/3gpp2",
-    slash: 5,
 };
 
 /// `video/3gpp-tt`
@@ -35,7 +32,6 @@ pub const _3GPP2: Mime = Mime {
 /// Reference: \[RFC 4396\]
 pub const _3GPP_TT: Mime = Mime {
     essence: "video/3gpp-tt",
-    slash: 5,
 };
 
 /// `video/AV1`
@@ -43,7 +39,6 @@ pub const _3GPP_TT: Mime = Mime {
 /// Reference: \[Alliance\_for\_Open\_Media\]
 pub const AV1: Mime = Mime {
     essence: "video/AV1",
-    slash: 5,
 };
 
 /// `video/BMPEG`
@@ -51,7 +46,6 @@ pub const AV1: Mime = Mime {
 /// Reference: \[RFC 3555\]
 pub const BMPEG: Mime = Mime {
     essence: "video/BMPEG",
-    slash: 5,
 };
 
 /// `video/BT656`
@@ -59,7 +53,6 @@ pub const BMPEG: Mime = Mime {
 /// Reference: \[RFC 3555\]
 pub const BT656: Mime = Mime {
     essence: "video/BT656",
-    slash: 5,
 };
 
 /// `video/CelB`
@@ -67,7 +60,6 @@ pub const BT656: Mime = Mime {
 /// Reference: \[RFC 3555\]
 pub const CELB: Mime = Mime {
     essence: "video/CelB",
-    slash: 5,
 };
 
 /// `video/DV`
@@ -75,7 +67,6 @@ pub const CELB: Mime = Mime {
 /// Reference: \[RFC 6469\]
 pub const DV: Mime = Mime {
     essence: "video/DV",
-    slash: 5,
 };
 
 /// `video/encaprtp`
@@ -83,7 +74,6 @@ pub const DV: Mime = Mime {
 /// Reference: \[RFC 6849\]
 pub const ENCAPRTP: Mime = Mime {
     essence: "video/encaprtp",
-    slash: 5,
 };
 
 /// `video/evc`
@@ -91,7 +81,6 @@ pub const ENCAPRTP: Mime = Mime {
 /// Reference: \[RFC 9584\]
 pub const EVC: Mime = Mime {
     essence: "video/evc",
-    slash: 5,
 };
 
 /// `video/example`
@@ -99,7 +88,6 @@ pub const EVC: Mime = Mime {
 /// Reference: \[RFC 4735\]
 pub const EXAMPLE: Mime = Mime {
     essence: "video/example",
-    slash: 5,
 };
 
 /// `video/FFV1`
@@ -107,7 +95,6 @@ pub const EXAMPLE: Mime = Mime {
 /// Reference: \[RFC 9043\]
 pub const FFV1: Mime = Mime {
     essence: "video/FFV1",
-    slash: 5,
 };
 
 /// `video/flexfec`
@@ -115,7 +102,6 @@ pub const FFV1: Mime = Mime {
 /// Reference: \[RFC 8627\]
 pub const FLEXFEC: Mime = Mime {
     essence: "video/flexfec",
-    slash: 5,
 };
 
 /// `video/H261`
@@ -123,7 +109,6 @@ pub const FLEXFEC: Mime = Mime {
 /// Reference: \[RFC 4587\]
 pub const H261: Mime = Mime {
     essence: "video/H261",
-    slash: 5,
 };
 
 /// `video/H263`
@@ -131,7 +116,6 @@ pub const H261: Mime = Mime {
 /// Reference: \[RFC 3555\]
 pub const H263: Mime = Mime {
     essence: "video/H263",
-    slash: 5,
 };
 
 /// `video/H263-1998`
@@ -139,7 +123,6 @@ pub const H263: Mime = Mime {
 /// Reference: \[RFC 4629\]
 pub const H263_1998: Mime = Mime {
     essence: "video/H263-1998",
-    slash: 5,
 };
 
 /// `video/H263-2000`
@@ -147,7 +130,6 @@ pub const H263_1998: Mime = Mime {
 /// Reference: \[RFC 4629\]
 pub const H263_2000: Mime = Mime {
     essence: "video/H263-2000",
-    slash: 5,
 };
 
 /// `video/H264`
@@ -155,7 +137,6 @@ pub const H263_2000: Mime = Mime {
 /// Reference: \[RFC 6184\]
 pub const H264: Mime = Mime {
     essence: "video/H264",
-    slash: 5,
 };
 
 /// `video/H264-RCDO`
@@ -163,7 +144,6 @@ pub const H264: Mime = Mime {
 /// Reference: \[RFC 6185\]
 pub const H264_RCDO: Mime = Mime {
     essence: "video/H264-RCDO",
-    slash: 5,
 };
 
 /// `video/H264-SVC`
@@ -171,7 +151,6 @@ pub const H264_RCDO: Mime = Mime {
 /// Reference: \[RFC 6190\]
 pub const H264_SVC: Mime = Mime {
     essence: "video/H264-SVC",
-    slash: 5,
 };
 
 /// `video/H265`
@@ -179,7 +158,6 @@ pub const H264_SVC: Mime = Mime {
 /// Reference: \[RFC 7798\]
 pub const H265: Mime = Mime {
     essence: "video/H265",
-    slash: 5,
 };
 
 /// `video/H266`
@@ -187,7 +165,6 @@ pub const H265: Mime = Mime {
 /// Reference: \[RFC 9328\]
 pub const H266: Mime = Mime {
     essence: "video/H266",
-    slash: 5,
 };
 
 /// `video/iso.segment`
@@ -195,7 +172,6 @@ pub const H266: Mime = Mime {
 /// Reference: \[David\_Singer\]; \[ISO-IEC\_JTC\_1\]
 pub const ISO_SEGMENT: Mime = Mime {
     essence: "video/iso.segment",
-    slash: 5,
 };
 
 /// `video/JPEG`
@@ -203,7 +179,6 @@ pub const ISO_SEGMENT: Mime = Mime {
 /// Reference: \[RFC 3555\]
 pub const JPEG: Mime = Mime {
     essence: "video/JPEG",
-    slash: 5,
 };
 
 /// `video/jpeg2000`
@@ -211,7 +186,6 @@ pub const JPEG: Mime = Mime {
 /// Reference: \[RFC 5371\]; \[RFC 5372\]
 pub const JPEG2000: Mime = Mime {
     essence: "video/jpeg2000",
-    slash: 5,
 };
 
 /// `video/jpeg2000-scl`
@@ -219,7 +193,6 @@ pub const JPEG2000: Mime = Mime {
 /// Reference: \[RFC 9828\]
 pub const JPEG2000_SCL: Mime = Mime {
     essence: "video/jpeg2000-scl",
-    slash: 5,
 };
 
 /// `video/jxsv`
@@ -227,7 +200,6 @@ pub const JPEG2000_SCL: Mime = Mime {
 /// Reference: \[RFC-ietf-avtcore-rtp-jpegxs-3ed-08\]
 pub const JXSV: Mime = Mime {
     essence: "video/jxsv",
-    slash: 5,
 };
 
 /// `video/lottie+json`
@@ -235,7 +207,6 @@ pub const JXSV: Mime = Mime {
 /// Reference: \[Lottie\_Animation\_Community\]
 pub const LOTTIE_JSON: Mime = Mime {
     essence: "video/lottie+json",
-    slash: 5,
 };
 
 /// `video/matroska`
@@ -243,7 +214,6 @@ pub const LOTTIE_JSON: Mime = Mime {
 /// Reference: \[RFC 9559\]
 pub const MATROSKA: Mime = Mime {
     essence: "video/matroska",
-    slash: 5,
 };
 
 /// `video/matroska-3d`
@@ -251,7 +221,6 @@ pub const MATROSKA: Mime = Mime {
 /// Reference: \[RFC 9559\]
 pub const MATROSKA_3D: Mime = Mime {
     essence: "video/matroska-3d",
-    slash: 5,
 };
 
 /// `video/mj2`
@@ -259,7 +228,6 @@ pub const MATROSKA_3D: Mime = Mime {
 /// Reference: \[RFC 3745\]
 pub const MJ2: Mime = Mime {
     essence: "video/mj2",
-    slash: 5,
 };
 
 /// `video/MP1S`
@@ -267,7 +235,6 @@ pub const MJ2: Mime = Mime {
 /// Reference: \[RFC 3555\]
 pub const MP1S: Mime = Mime {
     essence: "video/MP1S",
-    slash: 5,
 };
 
 /// `video/MP2P`
@@ -275,7 +242,6 @@ pub const MP1S: Mime = Mime {
 /// Reference: \[RFC 3555\]
 pub const MP2P: Mime = Mime {
     essence: "video/MP2P",
-    slash: 5,
 };
 
 /// `video/MP2T`
@@ -283,7 +249,6 @@ pub const MP2P: Mime = Mime {
 /// Reference: \[RFC 3555\]
 pub const MP2T: Mime = Mime {
     essence: "video/MP2T",
-    slash: 5,
 };
 
 /// `video/mp4`
@@ -291,7 +256,6 @@ pub const MP2T: Mime = Mime {
 /// Reference: \[RFC 4337\]; \[RFC 6381\]
 pub const MP4: Mime = Mime {
     essence: "video/mp4",
-    slash: 5,
 };
 
 /// `video/MP4V-ES`
@@ -299,7 +263,6 @@ pub const MP4: Mime = Mime {
 /// Reference: \[RFC 6416\]
 pub const MP4V_ES: Mime = Mime {
     essence: "video/MP4V-ES",
-    slash: 5,
 };
 
 /// `video/MPV`
@@ -307,7 +270,6 @@ pub const MP4V_ES: Mime = Mime {
 /// Reference: \[RFC 3555\]
 pub const MPV: Mime = Mime {
     essence: "video/MPV",
-    slash: 5,
 };
 
 /// `video/mpeg`
@@ -315,7 +277,6 @@ pub const MPV: Mime = Mime {
 /// Reference: \[RFC 2045\]; \[RFC 2046\]
 pub const MPEG: Mime = Mime {
     essence: "video/mpeg",
-    slash: 5,
 };
 
 /// `video/mpeg4-generic`
@@ -323,7 +284,6 @@ pub const MPEG: Mime = Mime {
 /// Reference: \[RFC 3640\]
 pub const MPEG4_GENERIC: Mime = Mime {
     essence: "video/mpeg4-generic",
-    slash: 5,
 };
 
 /// `video/nv`
@@ -331,7 +291,6 @@ pub const MPEG4_GENERIC: Mime = Mime {
 /// Reference: \[RFC 4856\]
 pub const NV: Mime = Mime {
     essence: "video/nv",
-    slash: 5,
 };
 
 /// `video/ogg`
@@ -339,7 +298,6 @@ pub const NV: Mime = Mime {
 /// Reference: \[RFC 5334\]; \[RFC 7845\]
 pub const OGG: Mime = Mime {
     essence: "video/ogg",
-    slash: 5,
 };
 
 /// `video/parityfec`
@@ -347,7 +305,6 @@ pub const OGG: Mime = Mime {
 /// Reference: \[RFC 3009\]
 pub const PARITYFEC: Mime = Mime {
     essence: "video/parityfec",
-    slash: 5,
 };
 
 /// `video/pointer`
@@ -355,7 +312,6 @@ pub const PARITYFEC: Mime = Mime {
 /// Reference: \[RFC 2862\]
 pub const POINTER: Mime = Mime {
     essence: "video/pointer",
-    slash: 5,
 };
 
 /// `video/prs.avid`
@@ -363,7 +319,6 @@ pub const POINTER: Mime = Mime {
 /// Reference: \[Ai\_Media\_Format\]
 pub const PRS_AVID: Mime = Mime {
     essence: "video/prs.avid",
-    slash: 5,
 };
 
 /// `video/quicktime`
@@ -371,7 +326,6 @@ pub const PRS_AVID: Mime = Mime {
 /// Reference: \[RFC 6381\]; \[Paul\_Lindner\]
 pub const QUICKTIME: Mime = Mime {
     essence: "video/quicktime",
-    slash: 5,
 };
 
 /// `video/raptorfec`
@@ -379,7 +333,6 @@ pub const QUICKTIME: Mime = Mime {
 /// Reference: \[RFC 6682\]
 pub const RAPTORFEC: Mime = Mime {
     essence: "video/raptorfec",
-    slash: 5,
 };
 
 /// `video/raw`
@@ -387,7 +340,6 @@ pub const RAPTORFEC: Mime = Mime {
 /// Reference: \[RFC 4175\]
 pub const RAW: Mime = Mime {
     essence: "video/raw",
-    slash: 5,
 };
 
 /// `video/rtp-enc-aescm128`
@@ -395,7 +347,6 @@ pub const RAW: Mime = Mime {
 /// Reference: \[\_3GPP\]
 pub const RTP_ENC_AESCM128: Mime = Mime {
     essence: "video/rtp-enc-aescm128",
-    slash: 5,
 };
 
 /// `video/rtploopback`
@@ -403,7 +354,6 @@ pub const RTP_ENC_AESCM128: Mime = Mime {
 /// Reference: \[RFC 6849\]
 pub const RTPLOOPBACK: Mime = Mime {
     essence: "video/rtploopback",
-    slash: 5,
 };
 
 /// `video/rtx`
@@ -411,7 +361,6 @@ pub const RTPLOOPBACK: Mime = Mime {
 /// Reference: \[RFC 4588\]
 pub const RTX: Mime = Mime {
     essence: "video/rtx",
-    slash: 5,
 };
 
 /// `video/scip`
@@ -419,7 +368,6 @@ pub const RTX: Mime = Mime {
 /// Reference: \[RFC 9607\]
 pub const SCIP: Mime = Mime {
     essence: "video/scip",
-    slash: 5,
 };
 
 /// `video/smpte291`
@@ -427,7 +375,6 @@ pub const SCIP: Mime = Mime {
 /// Reference: \[RFC 8331\]
 pub const SMPTE291: Mime = Mime {
     essence: "video/smpte291",
-    slash: 5,
 };
 
 /// `video/SMPTE292M`
@@ -435,7 +382,6 @@ pub const SMPTE291: Mime = Mime {
 /// Reference: \[RFC 3497\]
 pub const SMPTE292M: Mime = Mime {
     essence: "video/SMPTE292M",
-    slash: 5,
 };
 
 /// `video/ulpfec`
@@ -443,7 +389,6 @@ pub const SMPTE292M: Mime = Mime {
 /// Reference: \[RFC 5109\]
 pub const ULPFEC: Mime = Mime {
     essence: "video/ulpfec",
-    slash: 5,
 };
 
 /// `video/vc1`
@@ -451,7 +396,6 @@ pub const ULPFEC: Mime = Mime {
 /// Reference: \[RFC 4425\]
 pub const VC1: Mime = Mime {
     essence: "video/vc1",
-    slash: 5,
 };
 
 /// `video/vc2`
@@ -459,7 +403,6 @@ pub const VC1: Mime = Mime {
 /// Reference: \[RFC 8450\]
 pub const VC2: Mime = Mime {
     essence: "video/vc2",
-    slash: 5,
 };
 
 /// `video/vnd.blockfact.factv`
@@ -467,7 +410,6 @@ pub const VC2: Mime = Mime {
 /// Reference: \[Egbert\_von\_Frankenberg\]
 pub const VND_BLOCKFACT_FACTV: Mime = Mime {
     essence: "video/vnd.blockfact.factv",
-    slash: 5,
 };
 
 /// `video/vnd.CCTV`
@@ -475,7 +417,6 @@ pub const VND_BLOCKFACT_FACTV: Mime = Mime {
 /// Reference: \[Frank\_Rottmann\]
 pub const VND_CCTV: Mime = Mime {
     essence: "video/vnd.CCTV",
-    slash: 5,
 };
 
 /// `video/vnd.dece.hd`
@@ -483,7 +424,6 @@ pub const VND_CCTV: Mime = Mime {
 /// Reference: \[Michael\_A\_Dolan\]
 pub const VND_DECE_HD: Mime = Mime {
     essence: "video/vnd.dece.hd",
-    slash: 5,
 };
 
 /// `video/vnd.dece.mobile`
@@ -491,7 +431,6 @@ pub const VND_DECE_HD: Mime = Mime {
 /// Reference: \[Michael\_A\_Dolan\]
 pub const VND_DECE_MOBILE: Mime = Mime {
     essence: "video/vnd.dece.mobile",
-    slash: 5,
 };
 
 /// `video/vnd.dece.mp4`
@@ -499,7 +438,6 @@ pub const VND_DECE_MOBILE: Mime = Mime {
 /// Reference: \[Michael\_A\_Dolan\]
 pub const VND_DECE_MP4: Mime = Mime {
     essence: "video/vnd.dece.mp4",
-    slash: 5,
 };
 
 /// `video/vnd.dece.pd`
@@ -507,7 +445,6 @@ pub const VND_DECE_MP4: Mime = Mime {
 /// Reference: \[Michael\_A\_Dolan\]
 pub const VND_DECE_PD: Mime = Mime {
     essence: "video/vnd.dece.pd",
-    slash: 5,
 };
 
 /// `video/vnd.dece.sd`
@@ -515,7 +452,6 @@ pub const VND_DECE_PD: Mime = Mime {
 /// Reference: \[Michael\_A\_Dolan\]
 pub const VND_DECE_SD: Mime = Mime {
     essence: "video/vnd.dece.sd",
-    slash: 5,
 };
 
 /// `video/vnd.dece.video`
@@ -523,7 +459,6 @@ pub const VND_DECE_SD: Mime = Mime {
 /// Reference: \[Michael\_A\_Dolan\]
 pub const VND_DECE_VIDEO: Mime = Mime {
     essence: "video/vnd.dece.video",
-    slash: 5,
 };
 
 /// `video/vnd.directv.mpeg`
@@ -531,7 +466,6 @@ pub const VND_DECE_VIDEO: Mime = Mime {
 /// Reference: \[Nathan\_Zerbe\]
 pub const VND_DIRECTV_MPEG: Mime = Mime {
     essence: "video/vnd.directv.mpeg",
-    slash: 5,
 };
 
 /// `video/vnd.directv.mpeg-tts`
@@ -539,7 +473,6 @@ pub const VND_DIRECTV_MPEG: Mime = Mime {
 /// Reference: \[Nathan\_Zerbe\]
 pub const VND_DIRECTV_MPEG_TTS: Mime = Mime {
     essence: "video/vnd.directv.mpeg-tts",
-    slash: 5,
 };
 
 /// `video/vnd.dlna.mpeg-tts`
@@ -547,7 +480,6 @@ pub const VND_DIRECTV_MPEG_TTS: Mime = Mime {
 /// Reference: \[Edwin\_Heredia\]
 pub const VND_DLNA_MPEG_TTS: Mime = Mime {
     essence: "video/vnd.dlna.mpeg-tts",
-    slash: 5,
 };
 
 /// `video/vnd.dvb.file`
@@ -555,7 +487,6 @@ pub const VND_DLNA_MPEG_TTS: Mime = Mime {
 /// Reference: \[Peter\_Siebert\]; \[Kevin\_Murray\]
 pub const VND_DVB_FILE: Mime = Mime {
     essence: "video/vnd.dvb.file",
-    slash: 5,
 };
 
 /// `video/vnd.fvt`
@@ -563,7 +494,6 @@ pub const VND_DVB_FILE: Mime = Mime {
 /// Reference: \[Arild\_Fuldseth\]
 pub const VND_FVT: Mime = Mime {
     essence: "video/vnd.fvt",
-    slash: 5,
 };
 
 /// `video/vnd.hns.video`
@@ -571,7 +501,6 @@ pub const VND_FVT: Mime = Mime {
 /// Reference: \[Swaminathan\]
 pub const VND_HNS_VIDEO: Mime = Mime {
     essence: "video/vnd.hns.video",
-    slash: 5,
 };
 
 /// `video/vnd.iptvforum.1dparityfec-1010`
@@ -579,7 +508,6 @@ pub const VND_HNS_VIDEO: Mime = Mime {
 /// Reference: \[Shuji\_Nakamura\]
 pub const VND_IPTVFORUM_1DPARITYFEC_1010: Mime = Mime {
     essence: "video/vnd.iptvforum.1dparityfec-1010",
-    slash: 5,
 };
 
 /// `video/vnd.iptvforum.1dparityfec-2005`
@@ -587,7 +515,6 @@ pub const VND_IPTVFORUM_1DPARITYFEC_1010: Mime = Mime {
 /// Reference: \[Shuji\_Nakamura\]
 pub const VND_IPTVFORUM_1DPARITYFEC_2005: Mime = Mime {
     essence: "video/vnd.iptvforum.1dparityfec-2005",
-    slash: 5,
 };
 
 /// `video/vnd.iptvforum.2dparityfec-1010`
@@ -595,7 +522,6 @@ pub const VND_IPTVFORUM_1DPARITYFEC_2005: Mime = Mime {
 /// Reference: \[Shuji\_Nakamura\]
 pub const VND_IPTVFORUM_2DPARITYFEC_1010: Mime = Mime {
     essence: "video/vnd.iptvforum.2dparityfec-1010",
-    slash: 5,
 };
 
 /// `video/vnd.iptvforum.2dparityfec-2005`
@@ -603,7 +529,6 @@ pub const VND_IPTVFORUM_2DPARITYFEC_1010: Mime = Mime {
 /// Reference: \[Shuji\_Nakamura\]
 pub const VND_IPTVFORUM_2DPARITYFEC_2005: Mime = Mime {
     essence: "video/vnd.iptvforum.2dparityfec-2005",
-    slash: 5,
 };
 
 /// `video/vnd.iptvforum.ttsavc`
@@ -611,7 +536,6 @@ pub const VND_IPTVFORUM_2DPARITYFEC_2005: Mime = Mime {
 /// Reference: \[Shuji\_Nakamura\]
 pub const VND_IPTVFORUM_TTSAVC: Mime = Mime {
     essence: "video/vnd.iptvforum.ttsavc",
-    slash: 5,
 };
 
 /// `video/vnd.iptvforum.ttsmpeg2`
@@ -619,7 +543,6 @@ pub const VND_IPTVFORUM_TTSAVC: Mime = Mime {
 /// Reference: \[Shuji\_Nakamura\]
 pub const VND_IPTVFORUM_TTSMPEG2: Mime = Mime {
     essence: "video/vnd.iptvforum.ttsmpeg2",
-    slash: 5,
 };
 
 /// `video/vnd.motorola.video`
@@ -627,7 +550,6 @@ pub const VND_IPTVFORUM_TTSMPEG2: Mime = Mime {
 /// Reference: \[Tom\_McGinty\]
 pub const VND_MOTOROLA_VIDEO: Mime = Mime {
     essence: "video/vnd.motorola.video",
-    slash: 5,
 };
 
 /// `video/vnd.motorola.videop`
@@ -635,7 +557,6 @@ pub const VND_MOTOROLA_VIDEO: Mime = Mime {
 /// Reference: \[Tom\_McGinty\]
 pub const VND_MOTOROLA_VIDEOP: Mime = Mime {
     essence: "video/vnd.motorola.videop",
-    slash: 5,
 };
 
 /// `video/vnd.mpegurl`
@@ -643,7 +564,6 @@ pub const VND_MOTOROLA_VIDEOP: Mime = Mime {
 /// Reference: \[Heiko\_Recktenwald\]
 pub const VND_MPEGURL: Mime = Mime {
     essence: "video/vnd.mpegurl",
-    slash: 5,
 };
 
 /// `video/vnd.ms-playready.media.pyv`
@@ -651,7 +571,6 @@ pub const VND_MPEGURL: Mime = Mime {
 /// Reference: \[Steve\_DiAcetis\]
 pub const VND_MS_PLAYREADY_MEDIA_PYV: Mime = Mime {
     essence: "video/vnd.ms-playready.media.pyv",
-    slash: 5,
 };
 
 /// `video/vnd.nokia.interleaved-multimedia`
@@ -659,7 +578,6 @@ pub const VND_MS_PLAYREADY_MEDIA_PYV: Mime = Mime {
 /// Reference: \[Petteri\_Kangaslampi\]
 pub const VND_NOKIA_INTERLEAVED_MULTIMEDIA: Mime = Mime {
     essence: "video/vnd.nokia.interleaved-multimedia",
-    slash: 5,
 };
 
 /// `video/vnd.nokia.mp4vr`
@@ -667,7 +585,6 @@ pub const VND_NOKIA_INTERLEAVED_MULTIMEDIA: Mime = Mime {
 /// Reference: \[Miska\_M.\_Hannuksela\]
 pub const VND_NOKIA_MP4VR: Mime = Mime {
     essence: "video/vnd.nokia.mp4vr",
-    slash: 5,
 };
 
 /// `video/vnd.nokia.videovoip`
@@ -675,7 +592,6 @@ pub const VND_NOKIA_MP4VR: Mime = Mime {
 /// Reference: \[Nokia\]
 pub const VND_NOKIA_VIDEOVOIP: Mime = Mime {
     essence: "video/vnd.nokia.videovoip",
-    slash: 5,
 };
 
 /// `video/vnd.objectvideo`
@@ -683,7 +599,6 @@ pub const VND_NOKIA_VIDEOVOIP: Mime = Mime {
 /// Reference: \[John\_Clark\]
 pub const VND_OBJECTVIDEO: Mime = Mime {
     essence: "video/vnd.objectvideo",
-    slash: 5,
 };
 
 /// `video/vnd.planar`
@@ -691,7 +606,6 @@ pub const VND_OBJECTVIDEO: Mime = Mime {
 /// Reference: \[David\_Atkins\]
 pub const VND_PLANAR: Mime = Mime {
     essence: "video/vnd.planar",
-    slash: 5,
 };
 
 /// `video/vnd.radgamettools.bink`
@@ -699,7 +613,6 @@ pub const VND_PLANAR: Mime = Mime {
 /// Reference: \[Henrik\_Andersson\]
 pub const VND_RADGAMETTOOLS_BINK: Mime = Mime {
     essence: "video/vnd.radgamettools.bink",
-    slash: 5,
 };
 
 /// `video/vnd.radgamettools.smacker`
@@ -707,7 +620,6 @@ pub const VND_RADGAMETTOOLS_BINK: Mime = Mime {
 /// Reference: \[Henrik\_Andersson\]
 pub const VND_RADGAMETTOOLS_SMACKER: Mime = Mime {
     essence: "video/vnd.radgamettools.smacker",
-    slash: 5,
 };
 
 /// `video/vnd.sealed.mpeg1`
@@ -715,7 +627,6 @@ pub const VND_RADGAMETTOOLS_SMACKER: Mime = Mime {
 /// Reference: \[David\_Petersen\]
 pub const VND_SEALED_MPEG1: Mime = Mime {
     essence: "video/vnd.sealed.mpeg1",
-    slash: 5,
 };
 
 /// `video/vnd.sealed.mpeg4`
@@ -723,7 +634,6 @@ pub const VND_SEALED_MPEG1: Mime = Mime {
 /// Reference: \[David\_Petersen\]
 pub const VND_SEALED_MPEG4: Mime = Mime {
     essence: "video/vnd.sealed.mpeg4",
-    slash: 5,
 };
 
 /// `video/vnd.sealed.swf`
@@ -731,7 +641,6 @@ pub const VND_SEALED_MPEG4: Mime = Mime {
 /// Reference: \[David\_Petersen\]
 pub const VND_SEALED_SWF: Mime = Mime {
     essence: "video/vnd.sealed.swf",
-    slash: 5,
 };
 
 /// `video/vnd.sealedmedia.softseal.mov`
@@ -739,7 +648,6 @@ pub const VND_SEALED_SWF: Mime = Mime {
 /// Reference: \[David\_Petersen\]
 pub const VND_SEALEDMEDIA_SOFTSEAL_MOV: Mime = Mime {
     essence: "video/vnd.sealedmedia.softseal.mov",
-    slash: 5,
 };
 
 /// `video/vnd.uvvu.mp4`
@@ -747,7 +655,6 @@ pub const VND_SEALEDMEDIA_SOFTSEAL_MOV: Mime = Mime {
 /// Reference: \[Michael\_A\_Dolan\]
 pub const VND_UVVU_MP4: Mime = Mime {
     essence: "video/vnd.uvvu.mp4",
-    slash: 5,
 };
 
 /// `video/vnd.youtube.yt`
@@ -755,7 +662,6 @@ pub const VND_UVVU_MP4: Mime = Mime {
 /// Reference: \[Google\]
 pub const VND_YOUTUBE_YT: Mime = Mime {
     essence: "video/vnd.youtube.yt",
-    slash: 5,
 };
 
 /// `video/vnd.vivo`
@@ -763,7 +669,6 @@ pub const VND_YOUTUBE_YT: Mime = Mime {
 /// Reference: \[John\_Wolfe\]
 pub const VND_VIVO: Mime = Mime {
     essence: "video/vnd.vivo",
-    slash: 5,
 };
 
 /// `video/VP8`
@@ -771,7 +676,6 @@ pub const VND_VIVO: Mime = Mime {
 /// Reference: \[RFC 7741\]
 pub const VP8: Mime = Mime {
     essence: "video/VP8",
-    slash: 5,
 };
 
 /// `video/VP9`
@@ -779,5 +683,4 @@ pub const VP8: Mime = Mime {
 /// Reference: \[RFC 9628\]
 pub const VP9: Mime = Mime {
     essence: "video/VP9",
-    slash: 5,
 };

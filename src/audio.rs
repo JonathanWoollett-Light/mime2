@@ -11,7 +11,6 @@ use crate::Mime;
 /// Reference: \[RFC 6015\]
 pub const _1D_INTERLEAVED_PARITYFEC: Mime = Mime {
     essence: "audio/1d-interleaved-parityfec",
-    slash: 5,
 };
 
 /// `audio/32kadpcm`
@@ -19,7 +18,6 @@ pub const _1D_INTERLEAVED_PARITYFEC: Mime = Mime {
 /// Reference: \[RFC 3802\]; \[RFC 2421\]
 pub const _32KADPCM: Mime = Mime {
     essence: "audio/32kadpcm",
-    slash: 5,
 };
 
 /// `audio/3gpp`
@@ -27,7 +25,6 @@ pub const _32KADPCM: Mime = Mime {
 /// Reference: \[RFC 3839\]; \[RFC 6381\]
 pub const _3GPP: Mime = Mime {
     essence: "audio/3gpp",
-    slash: 5,
 };
 
 /// `audio/3gpp2`
@@ -35,7 +32,6 @@ pub const _3GPP: Mime = Mime {
 /// Reference: \[RFC 4393\]; \[RFC 6381\]
 pub const _3GPP2: Mime = Mime {
     essence: "audio/3gpp2",
-    slash: 5,
 };
 
 /// `audio/aac`
@@ -43,7 +39,6 @@ pub const _3GPP2: Mime = Mime {
 /// Reference: \[ISO-IEC\_JTC\_1\]; \[Max\_Neuendorf\]
 pub const AAC: Mime = Mime {
     essence: "audio/aac",
-    slash: 5,
 };
 
 /// `audio/ac3`
@@ -51,7 +46,6 @@ pub const AAC: Mime = Mime {
 /// Reference: \[RFC 4184\]
 pub const AC3: Mime = Mime {
     essence: "audio/ac3",
-    slash: 5,
 };
 
 /// `audio/AMR`
@@ -59,7 +53,6 @@ pub const AC3: Mime = Mime {
 /// Reference: \[RFC 4867\]
 pub const AMR: Mime = Mime {
     essence: "audio/AMR",
-    slash: 5,
 };
 
 /// `audio/AMR-WB`
@@ -67,7 +60,6 @@ pub const AMR: Mime = Mime {
 /// Reference: \[RFC 4867\]
 pub const AMR_WB: Mime = Mime {
     essence: "audio/AMR-WB",
-    slash: 5,
 };
 
 /// `audio/amr-wb+`
@@ -75,7 +67,6 @@ pub const AMR_WB: Mime = Mime {
 /// Reference: \[RFC 4352\]
 pub const AMR_WB_: Mime = Mime {
     essence: "audio/amr-wb+",
-    slash: 5,
 };
 
 /// `audio/aptx`
@@ -83,7 +74,6 @@ pub const AMR_WB_: Mime = Mime {
 /// Reference: \[RFC 7310\]
 pub const APTX: Mime = Mime {
     essence: "audio/aptx",
-    slash: 5,
 };
 
 /// `audio/asc`
@@ -91,7 +81,6 @@ pub const APTX: Mime = Mime {
 /// Reference: \[RFC 6295\]
 pub const ASC: Mime = Mime {
     essence: "audio/asc",
-    slash: 5,
 };
 
 /// `audio/ATRAC-ADVANCED-LOSSLESS`
@@ -99,7 +88,6 @@ pub const ASC: Mime = Mime {
 /// Reference: \[RFC 5584\]
 pub const ATRAC_ADVANCED_LOSSLESS: Mime = Mime {
     essence: "audio/ATRAC-ADVANCED-LOSSLESS",
-    slash: 5,
 };
 
 /// `audio/ATRAC-X`
@@ -107,7 +95,6 @@ pub const ATRAC_ADVANCED_LOSSLESS: Mime = Mime {
 /// Reference: \[RFC 5584\]
 pub const ATRAC_X: Mime = Mime {
     essence: "audio/ATRAC-X",
-    slash: 5,
 };
 
 /// `audio/ATRAC3`
@@ -115,7 +102,6 @@ pub const ATRAC_X: Mime = Mime {
 /// Reference: \[RFC 5584\]
 pub const ATRAC3: Mime = Mime {
     essence: "audio/ATRAC3",
-    slash: 5,
 };
 
 /// `audio/basic`
@@ -123,7 +109,6 @@ pub const ATRAC3: Mime = Mime {
 /// Reference: \[RFC 2045\]; \[RFC 2046\]
 pub const BASIC: Mime = Mime {
     essence: "audio/basic",
-    slash: 5,
 };
 
 /// `audio/BV16`
@@ -131,7 +116,6 @@ pub const BASIC: Mime = Mime {
 /// Reference: \[RFC 4298\]
 pub const BV16: Mime = Mime {
     essence: "audio/BV16",
-    slash: 5,
 };
 
 /// `audio/BV32`
@@ -139,7 +123,6 @@ pub const BV16: Mime = Mime {
 /// Reference: \[RFC 4298\]
 pub const BV32: Mime = Mime {
     essence: "audio/BV32",
-    slash: 5,
 };
 
 /// `audio/clearmode`
@@ -147,7 +130,6 @@ pub const BV32: Mime = Mime {
 /// Reference: \[RFC 4040\]
 pub const CLEARMODE: Mime = Mime {
     essence: "audio/clearmode",
-    slash: 5,
 };
 
 /// `audio/CN`
@@ -155,7 +137,6 @@ pub const CLEARMODE: Mime = Mime {
 /// Reference: \[RFC 3389\]
 pub const CN: Mime = Mime {
     essence: "audio/CN",
-    slash: 5,
 };
 
 /// `audio/DAT12`
@@ -163,7 +144,6 @@ pub const CN: Mime = Mime {
 /// Reference: \[RFC 3190\]
 pub const DAT12: Mime = Mime {
     essence: "audio/DAT12",
-    slash: 5,
 };
 
 /// `audio/dls`
@@ -171,7 +151,6 @@ pub const DAT12: Mime = Mime {
 /// Reference: \[RFC 4613\]
 pub const DLS: Mime = Mime {
     essence: "audio/dls",
-    slash: 5,
 };
 
 /// `audio/dsr-es201108`
@@ -179,7 +158,6 @@ pub const DLS: Mime = Mime {
 /// Reference: \[RFC 3557\]
 pub const DSR_ES201108: Mime = Mime {
     essence: "audio/dsr-es201108",
-    slash: 5,
 };
 
 /// `audio/dsr-es202050`
@@ -187,7 +165,6 @@ pub const DSR_ES201108: Mime = Mime {
 /// Reference: \[RFC 4060\]
 pub const DSR_ES202050: Mime = Mime {
     essence: "audio/dsr-es202050",
-    slash: 5,
 };
 
 /// `audio/dsr-es202211`
@@ -195,7 +172,6 @@ pub const DSR_ES202050: Mime = Mime {
 /// Reference: \[RFC 4060\]
 pub const DSR_ES202211: Mime = Mime {
     essence: "audio/dsr-es202211",
-    slash: 5,
 };
 
 /// `audio/dsr-es202212`
@@ -203,7 +179,6 @@ pub const DSR_ES202211: Mime = Mime {
 /// Reference: \[RFC 4060\]
 pub const DSR_ES202212: Mime = Mime {
     essence: "audio/dsr-es202212",
-    slash: 5,
 };
 
 /// `audio/DV`
@@ -211,7 +186,6 @@ pub const DSR_ES202212: Mime = Mime {
 /// Reference: \[RFC 6469\]
 pub const DV: Mime = Mime {
     essence: "audio/DV",
-    slash: 5,
 };
 
 /// `audio/DVI4`
@@ -219,7 +193,6 @@ pub const DV: Mime = Mime {
 /// Reference: \[RFC 4856\]
 pub const DVI4: Mime = Mime {
     essence: "audio/DVI4",
-    slash: 5,
 };
 
 /// `audio/eac3`
@@ -227,7 +200,6 @@ pub const DVI4: Mime = Mime {
 /// Reference: \[RFC 4598\]
 pub const EAC3: Mime = Mime {
     essence: "audio/eac3",
-    slash: 5,
 };
 
 /// `audio/encaprtp`
@@ -235,7 +207,6 @@ pub const EAC3: Mime = Mime {
 /// Reference: \[RFC 6849\]
 pub const ENCAPRTP: Mime = Mime {
     essence: "audio/encaprtp",
-    slash: 5,
 };
 
 /// `audio/EVRC`
@@ -243,7 +214,6 @@ pub const ENCAPRTP: Mime = Mime {
 /// Reference: \[RFC 4788\]
 pub const EVRC: Mime = Mime {
     essence: "audio/EVRC",
-    slash: 5,
 };
 
 /// `audio/EVRC-QCP`
@@ -251,7 +221,6 @@ pub const EVRC: Mime = Mime {
 /// Reference: \[RFC 3625\]
 pub const EVRC_QCP: Mime = Mime {
     essence: "audio/EVRC-QCP",
-    slash: 5,
 };
 
 /// `audio/EVRC0`
@@ -259,7 +228,6 @@ pub const EVRC_QCP: Mime = Mime {
 /// Reference: \[RFC 4788\]
 pub const EVRC0: Mime = Mime {
     essence: "audio/EVRC0",
-    slash: 5,
 };
 
 /// `audio/EVRC1`
@@ -267,7 +235,6 @@ pub const EVRC0: Mime = Mime {
 /// Reference: \[RFC 4788\]
 pub const EVRC1: Mime = Mime {
     essence: "audio/EVRC1",
-    slash: 5,
 };
 
 /// `audio/EVRCB`
@@ -275,7 +242,6 @@ pub const EVRC1: Mime = Mime {
 /// Reference: \[RFC 5188\]
 pub const EVRCB: Mime = Mime {
     essence: "audio/EVRCB",
-    slash: 5,
 };
 
 /// `audio/EVRCB0`
@@ -283,7 +249,6 @@ pub const EVRCB: Mime = Mime {
 /// Reference: \[RFC 5188\]
 pub const EVRCB0: Mime = Mime {
     essence: "audio/EVRCB0",
-    slash: 5,
 };
 
 /// `audio/EVRCB1`
@@ -291,7 +256,6 @@ pub const EVRCB0: Mime = Mime {
 /// Reference: \[RFC 4788\]
 pub const EVRCB1: Mime = Mime {
     essence: "audio/EVRCB1",
-    slash: 5,
 };
 
 /// `audio/EVRCNW`
@@ -299,7 +263,6 @@ pub const EVRCB1: Mime = Mime {
 /// Reference: \[RFC 6884\]
 pub const EVRCNW: Mime = Mime {
     essence: "audio/EVRCNW",
-    slash: 5,
 };
 
 /// `audio/EVRCNW0`
@@ -307,7 +270,6 @@ pub const EVRCNW: Mime = Mime {
 /// Reference: \[RFC 6884\]
 pub const EVRCNW0: Mime = Mime {
     essence: "audio/EVRCNW0",
-    slash: 5,
 };
 
 /// `audio/EVRCNW1`
@@ -315,7 +277,6 @@ pub const EVRCNW0: Mime = Mime {
 /// Reference: \[RFC 6884\]
 pub const EVRCNW1: Mime = Mime {
     essence: "audio/EVRCNW1",
-    slash: 5,
 };
 
 /// `audio/EVRCWB`
@@ -323,7 +284,6 @@ pub const EVRCNW1: Mime = Mime {
 /// Reference: \[RFC 5188\]
 pub const EVRCWB: Mime = Mime {
     essence: "audio/EVRCWB",
-    slash: 5,
 };
 
 /// `audio/EVRCWB0`
@@ -331,7 +291,6 @@ pub const EVRCWB: Mime = Mime {
 /// Reference: \[RFC 5188\]
 pub const EVRCWB0: Mime = Mime {
     essence: "audio/EVRCWB0",
-    slash: 5,
 };
 
 /// `audio/EVRCWB1`
@@ -339,7 +298,6 @@ pub const EVRCWB0: Mime = Mime {
 /// Reference: \[RFC 5188\]
 pub const EVRCWB1: Mime = Mime {
     essence: "audio/EVRCWB1",
-    slash: 5,
 };
 
 /// `audio/EVS`
@@ -347,7 +305,6 @@ pub const EVRCWB1: Mime = Mime {
 /// Reference: \[\_3GPP\]; \[Kyunghun\_Jung\]
 pub const EVS: Mime = Mime {
     essence: "audio/EVS",
-    slash: 5,
 };
 
 /// `audio/example`
@@ -355,7 +312,6 @@ pub const EVS: Mime = Mime {
 /// Reference: \[RFC 4735\]
 pub const EXAMPLE: Mime = Mime {
     essence: "audio/example",
-    slash: 5,
 };
 
 /// `audio/flac`
@@ -363,7 +319,6 @@ pub const EXAMPLE: Mime = Mime {
 /// Reference: \[RFC 9639\]
 pub const FLAC: Mime = Mime {
     essence: "audio/flac",
-    slash: 5,
 };
 
 /// `audio/flexfec`
@@ -371,7 +326,6 @@ pub const FLAC: Mime = Mime {
 /// Reference: \[RFC 8627\]
 pub const FLEXFEC: Mime = Mime {
     essence: "audio/flexfec",
-    slash: 5,
 };
 
 /// `audio/fwdred`
@@ -379,7 +333,6 @@ pub const FLEXFEC: Mime = Mime {
 /// Reference: \[RFC 6354\]
 pub const FWDRED: Mime = Mime {
     essence: "audio/fwdred",
-    slash: 5,
 };
 
 /// `audio/G711-0`
@@ -387,7 +340,6 @@ pub const FWDRED: Mime = Mime {
 /// Reference: \[RFC 7655\]
 pub const G711_0: Mime = Mime {
     essence: "audio/G711-0",
-    slash: 5,
 };
 
 /// `audio/G719`
@@ -395,7 +347,6 @@ pub const G711_0: Mime = Mime {
 /// Reference: \[RFC 5404\]; \[RFC Errata 3245\]
 pub const G719: Mime = Mime {
     essence: "audio/G719",
-    slash: 5,
 };
 
 /// `audio/G7221`
@@ -403,7 +354,6 @@ pub const G719: Mime = Mime {
 /// Reference: \[RFC 5577\]
 pub const G7221: Mime = Mime {
     essence: "audio/G7221",
-    slash: 5,
 };
 
 /// `audio/G722`
@@ -411,7 +361,6 @@ pub const G7221: Mime = Mime {
 /// Reference: \[RFC 4856\]
 pub const G722: Mime = Mime {
     essence: "audio/G722",
-    slash: 5,
 };
 
 /// `audio/G723`
@@ -419,7 +368,6 @@ pub const G722: Mime = Mime {
 /// Reference: \[RFC 4856\]
 pub const G723: Mime = Mime {
     essence: "audio/G723",
-    slash: 5,
 };
 
 /// `audio/G726-16`
@@ -427,7 +375,6 @@ pub const G723: Mime = Mime {
 /// Reference: \[RFC 4856\]
 pub const G726_16: Mime = Mime {
     essence: "audio/G726-16",
-    slash: 5,
 };
 
 /// `audio/G726-24`
@@ -435,7 +382,6 @@ pub const G726_16: Mime = Mime {
 /// Reference: \[RFC 4856\]
 pub const G726_24: Mime = Mime {
     essence: "audio/G726-24",
-    slash: 5,
 };
 
 /// `audio/G726-32`
@@ -443,7 +389,6 @@ pub const G726_24: Mime = Mime {
 /// Reference: \[RFC 4856\]
 pub const G726_32: Mime = Mime {
     essence: "audio/G726-32",
-    slash: 5,
 };
 
 /// `audio/G726-40`
@@ -451,7 +396,6 @@ pub const G726_32: Mime = Mime {
 /// Reference: \[RFC 4856\]
 pub const G726_40: Mime = Mime {
     essence: "audio/G726-40",
-    slash: 5,
 };
 
 /// `audio/G728`
@@ -459,7 +403,6 @@ pub const G726_40: Mime = Mime {
 /// Reference: \[RFC 4856\]
 pub const G728: Mime = Mime {
     essence: "audio/G728",
-    slash: 5,
 };
 
 /// `audio/G729`
@@ -467,7 +410,6 @@ pub const G728: Mime = Mime {
 /// Reference: \[RFC 4856\]
 pub const G729: Mime = Mime {
     essence: "audio/G729",
-    slash: 5,
 };
 
 /// `audio/G7291`
@@ -475,7 +417,6 @@ pub const G729: Mime = Mime {
 /// Reference: \[RFC 4749\]; \[RFC 5459\]
 pub const G7291: Mime = Mime {
     essence: "audio/G7291",
-    slash: 5,
 };
 
 /// `audio/G729D`
@@ -483,7 +424,6 @@ pub const G7291: Mime = Mime {
 /// Reference: \[RFC 4856\]
 pub const G729D: Mime = Mime {
     essence: "audio/G729D",
-    slash: 5,
 };
 
 /// `audio/G729E`
@@ -491,7 +431,6 @@ pub const G729D: Mime = Mime {
 /// Reference: \[RFC 4856\]
 pub const G729E: Mime = Mime {
     essence: "audio/G729E",
-    slash: 5,
 };
 
 /// `audio/GSM`
@@ -499,7 +438,6 @@ pub const G729E: Mime = Mime {
 /// Reference: \[RFC 4856\]
 pub const GSM: Mime = Mime {
     essence: "audio/GSM",
-    slash: 5,
 };
 
 /// `audio/GSM-EFR`
@@ -507,7 +445,6 @@ pub const GSM: Mime = Mime {
 /// Reference: \[RFC 4856\]
 pub const GSM_EFR: Mime = Mime {
     essence: "audio/GSM-EFR",
-    slash: 5,
 };
 
 /// `audio/GSM-HR-08`
@@ -515,7 +452,6 @@ pub const GSM_EFR: Mime = Mime {
 /// Reference: \[RFC 5993\]
 pub const GSM_HR_08: Mime = Mime {
     essence: "audio/GSM-HR-08",
-    slash: 5,
 };
 
 /// `audio/iLBC`
@@ -523,7 +459,6 @@ pub const GSM_HR_08: Mime = Mime {
 /// Reference: \[RFC 3952\]
 pub const ILBC: Mime = Mime {
     essence: "audio/iLBC",
-    slash: 5,
 };
 
 /// `audio/ip-mr_v2.5`
@@ -531,7 +466,6 @@ pub const ILBC: Mime = Mime {
 /// Reference: \[RFC 6262\]
 pub const IP_MR_V2_5: Mime = Mime {
     essence: "audio/ip-mr_v2.5",
-    slash: 5,
 };
 
 /// `audio/L8`
@@ -539,7 +473,6 @@ pub const IP_MR_V2_5: Mime = Mime {
 /// Reference: \[RFC 4856\]
 pub const L8: Mime = Mime {
     essence: "audio/L8",
-    slash: 5,
 };
 
 /// `audio/L16`
@@ -547,7 +480,6 @@ pub const L8: Mime = Mime {
 /// Reference: \[RFC 4856\]
 pub const L16: Mime = Mime {
     essence: "audio/L16",
-    slash: 5,
 };
 
 /// `audio/L20`
@@ -555,7 +487,6 @@ pub const L16: Mime = Mime {
 /// Reference: \[RFC 3190\]
 pub const L20: Mime = Mime {
     essence: "audio/L20",
-    slash: 5,
 };
 
 /// `audio/L24`
@@ -563,7 +494,6 @@ pub const L20: Mime = Mime {
 /// Reference: \[RFC 3190\]
 pub const L24: Mime = Mime {
     essence: "audio/L24",
-    slash: 5,
 };
 
 /// `audio/LPC`
@@ -571,7 +501,6 @@ pub const L24: Mime = Mime {
 /// Reference: \[RFC 4856\]
 pub const LPC: Mime = Mime {
     essence: "audio/LPC",
-    slash: 5,
 };
 
 /// `audio/matroska`
@@ -579,7 +508,6 @@ pub const LPC: Mime = Mime {
 /// Reference: \[RFC 9559\]
 pub const MATROSKA: Mime = Mime {
     essence: "audio/matroska",
-    slash: 5,
 };
 
 /// `audio/MELP`
@@ -587,7 +515,6 @@ pub const MATROSKA: Mime = Mime {
 /// Reference: \[RFC 8130\]
 pub const MELP: Mime = Mime {
     essence: "audio/MELP",
-    slash: 5,
 };
 
 /// `audio/MELP600`
@@ -595,7 +522,6 @@ pub const MELP: Mime = Mime {
 /// Reference: \[RFC 8130\]
 pub const MELP600: Mime = Mime {
     essence: "audio/MELP600",
-    slash: 5,
 };
 
 /// `audio/MELP1200`
@@ -603,7 +529,6 @@ pub const MELP600: Mime = Mime {
 /// Reference: \[RFC 8130\]
 pub const MELP1200: Mime = Mime {
     essence: "audio/MELP1200",
-    slash: 5,
 };
 
 /// `audio/MELP2400`
@@ -611,7 +536,6 @@ pub const MELP1200: Mime = Mime {
 /// Reference: \[RFC 8130\]
 pub const MELP2400: Mime = Mime {
     essence: "audio/MELP2400",
-    slash: 5,
 };
 
 /// `audio/mhas`
@@ -619,7 +543,6 @@ pub const MELP2400: Mime = Mime {
 /// Reference: \[ISO-IEC\_JTC\_1\]; \[Nils\_Peters\]; \[Ingo\_Hofmann\]
 pub const MHAS: Mime = Mime {
     essence: "audio/mhas",
-    slash: 5,
 };
 
 /// `audio/midi-clip`
@@ -627,7 +550,6 @@ pub const MHAS: Mime = Mime {
 /// Reference: \[MIDI\_Association\]; \[Benjamin\_Israel\]
 pub const MIDI_CLIP: Mime = Mime {
     essence: "audio/midi-clip",
-    slash: 5,
 };
 
 /// `audio/mobile-xmf`
@@ -635,7 +557,6 @@ pub const MIDI_CLIP: Mime = Mime {
 /// Reference: \[RFC 4723\]
 pub const MOBILE_XMF: Mime = Mime {
     essence: "audio/mobile-xmf",
-    slash: 5,
 };
 
 /// `audio/MPA`
@@ -643,7 +564,6 @@ pub const MOBILE_XMF: Mime = Mime {
 /// Reference: \[RFC 3555\]
 pub const MPA: Mime = Mime {
     essence: "audio/MPA",
-    slash: 5,
 };
 
 /// `audio/mp4`
@@ -651,7 +571,6 @@ pub const MPA: Mime = Mime {
 /// Reference: \[RFC 4337\]; \[RFC 6381\]
 pub const MP4: Mime = Mime {
     essence: "audio/mp4",
-    slash: 5,
 };
 
 /// `audio/MP4A-LATM`
@@ -659,7 +578,6 @@ pub const MP4: Mime = Mime {
 /// Reference: \[RFC 6416\]
 pub const MP4A_LATM: Mime = Mime {
     essence: "audio/MP4A-LATM",
-    slash: 5,
 };
 
 /// `audio/mpa-robust`
@@ -667,7 +585,6 @@ pub const MP4A_LATM: Mime = Mime {
 /// Reference: \[RFC 5219\]
 pub const MPA_ROBUST: Mime = Mime {
     essence: "audio/mpa-robust",
-    slash: 5,
 };
 
 /// `audio/mpeg`
@@ -675,7 +592,6 @@ pub const MPA_ROBUST: Mime = Mime {
 /// Reference: \[RFC 3003\]
 pub const MPEG: Mime = Mime {
     essence: "audio/mpeg",
-    slash: 5,
 };
 
 /// `audio/mpeg4-generic`
@@ -683,7 +599,6 @@ pub const MPEG: Mime = Mime {
 /// Reference: \[RFC 3640\]; \[RFC 5691\]; \[RFC 6295\]
 pub const MPEG4_GENERIC: Mime = Mime {
     essence: "audio/mpeg4-generic",
-    slash: 5,
 };
 
 /// `audio/ogg`
@@ -691,7 +606,6 @@ pub const MPEG4_GENERIC: Mime = Mime {
 /// Reference: \[RFC 5334\]; \[RFC 7845\]
 pub const OGG: Mime = Mime {
     essence: "audio/ogg",
-    slash: 5,
 };
 
 /// `audio/opus`
@@ -699,7 +613,6 @@ pub const OGG: Mime = Mime {
 /// Reference: \[RFC 7587\]
 pub const OPUS: Mime = Mime {
     essence: "audio/opus",
-    slash: 5,
 };
 
 /// `audio/parityfec`
@@ -707,7 +620,6 @@ pub const OPUS: Mime = Mime {
 /// Reference: \[RFC 3009\]
 pub const PARITYFEC: Mime = Mime {
     essence: "audio/parityfec",
-    slash: 5,
 };
 
 /// `audio/PCMA`
@@ -715,7 +627,6 @@ pub const PARITYFEC: Mime = Mime {
 /// Reference: \[RFC 4856\]
 pub const PCMA: Mime = Mime {
     essence: "audio/PCMA",
-    slash: 5,
 };
 
 /// `audio/PCMA-WB`
@@ -723,7 +634,6 @@ pub const PCMA: Mime = Mime {
 /// Reference: \[RFC 5391\]
 pub const PCMA_WB: Mime = Mime {
     essence: "audio/PCMA-WB",
-    slash: 5,
 };
 
 /// `audio/PCMU`
@@ -731,7 +641,6 @@ pub const PCMA_WB: Mime = Mime {
 /// Reference: \[RFC 4856\]
 pub const PCMU: Mime = Mime {
     essence: "audio/PCMU",
-    slash: 5,
 };
 
 /// `audio/PCMU-WB`
@@ -739,7 +648,6 @@ pub const PCMU: Mime = Mime {
 /// Reference: \[RFC 5391\]
 pub const PCMU_WB: Mime = Mime {
     essence: "audio/PCMU-WB",
-    slash: 5,
 };
 
 /// `audio/prs.aaud`
@@ -747,7 +655,6 @@ pub const PCMU_WB: Mime = Mime {
 /// Reference: \[Ai\_Media\_Format\]
 pub const PRS_AAUD: Mime = Mime {
     essence: "audio/prs.aaud",
-    slash: 5,
 };
 
 /// `audio/prs.elupon-eua`
@@ -755,7 +662,6 @@ pub const PRS_AAUD: Mime = Mime {
 /// Reference: \[Artem\_Sladkih\]
 pub const PRS_ELUPON_EUA: Mime = Mime {
     essence: "audio/prs.elupon-eua",
-    slash: 5,
 };
 
 /// `audio/prs.sid`
@@ -763,7 +669,6 @@ pub const PRS_ELUPON_EUA: Mime = Mime {
 /// Reference: \[Linus\_Walleij\]
 pub const PRS_SID: Mime = Mime {
     essence: "audio/prs.sid",
-    slash: 5,
 };
 
 /// `audio/QCELP`
@@ -771,7 +676,6 @@ pub const PRS_SID: Mime = Mime {
 /// Reference: \[RFC 3555\]; \[RFC 3625\]
 pub const QCELP: Mime = Mime {
     essence: "audio/QCELP",
-    slash: 5,
 };
 
 /// `audio/raptorfec`
@@ -779,7 +683,6 @@ pub const QCELP: Mime = Mime {
 /// Reference: \[RFC 6682\]
 pub const RAPTORFEC: Mime = Mime {
     essence: "audio/raptorfec",
-    slash: 5,
 };
 
 /// `audio/RED`
@@ -787,7 +690,6 @@ pub const RAPTORFEC: Mime = Mime {
 /// Reference: \[RFC 3555\]
 pub const RED: Mime = Mime {
     essence: "audio/RED",
-    slash: 5,
 };
 
 /// `audio/rtp-enc-aescm128`
@@ -795,7 +697,6 @@ pub const RED: Mime = Mime {
 /// Reference: \[\_3GPP\]
 pub const RTP_ENC_AESCM128: Mime = Mime {
     essence: "audio/rtp-enc-aescm128",
-    slash: 5,
 };
 
 /// `audio/rtploopback`
@@ -803,7 +704,6 @@ pub const RTP_ENC_AESCM128: Mime = Mime {
 /// Reference: \[RFC 6849\]
 pub const RTPLOOPBACK: Mime = Mime {
     essence: "audio/rtploopback",
-    slash: 5,
 };
 
 /// `audio/rtp-midi`
@@ -811,7 +711,6 @@ pub const RTPLOOPBACK: Mime = Mime {
 /// Reference: \[RFC 6295\]
 pub const RTP_MIDI: Mime = Mime {
     essence: "audio/rtp-midi",
-    slash: 5,
 };
 
 /// `audio/rtx`
@@ -819,7 +718,6 @@ pub const RTP_MIDI: Mime = Mime {
 /// Reference: \[RFC 4588\]
 pub const RTX: Mime = Mime {
     essence: "audio/rtx",
-    slash: 5,
 };
 
 /// `audio/scip`
@@ -827,7 +725,6 @@ pub const RTX: Mime = Mime {
 /// Reference: \[RFC 9607\]
 pub const SCIP: Mime = Mime {
     essence: "audio/scip",
-    slash: 5,
 };
 
 /// `audio/SMV`
@@ -835,7 +732,6 @@ pub const SCIP: Mime = Mime {
 /// Reference: \[RFC 3558\]
 pub const SMV: Mime = Mime {
     essence: "audio/SMV",
-    slash: 5,
 };
 
 /// `audio/SMV0`
@@ -843,7 +739,6 @@ pub const SMV: Mime = Mime {
 /// Reference: \[RFC 3558\]
 pub const SMV0: Mime = Mime {
     essence: "audio/SMV0",
-    slash: 5,
 };
 
 /// `audio/SMV-QCP`
@@ -851,7 +746,6 @@ pub const SMV0: Mime = Mime {
 /// Reference: \[RFC 3625\]
 pub const SMV_QCP: Mime = Mime {
     essence: "audio/SMV-QCP",
-    slash: 5,
 };
 
 /// `audio/sofa`
@@ -859,7 +753,6 @@ pub const SMV_QCP: Mime = Mime {
 /// Reference: \[AES\]; \[Piotr\_Majdak\]
 pub const SOFA: Mime = Mime {
     essence: "audio/sofa",
-    slash: 5,
 };
 
 /// `audio/soundfont`
@@ -867,7 +760,6 @@ pub const SOFA: Mime = Mime {
 /// Reference: \[Aria\_Barak\]\[5\]
 pub const SOUNDFONT: Mime = Mime {
     essence: "audio/soundfont",
-    slash: 5,
 };
 
 /// `audio/sp-midi`
@@ -875,7 +767,6 @@ pub const SOUNDFONT: Mime = Mime {
 /// Reference: \[Athan\_Billias\]; \[MIDI\_Association\]
 pub const SP_MIDI: Mime = Mime {
     essence: "audio/sp-midi",
-    slash: 5,
 };
 
 /// `audio/speex`
@@ -883,7 +774,6 @@ pub const SP_MIDI: Mime = Mime {
 /// Reference: \[RFC 5574\]
 pub const SPEEX: Mime = Mime {
     essence: "audio/speex",
-    slash: 5,
 };
 
 /// `audio/t140c`
@@ -891,7 +781,6 @@ pub const SPEEX: Mime = Mime {
 /// Reference: \[RFC 4351\]
 pub const T140C: Mime = Mime {
     essence: "audio/t140c",
-    slash: 5,
 };
 
 /// `audio/t38`
@@ -899,7 +788,6 @@ pub const T140C: Mime = Mime {
 /// Reference: \[RFC 4612\]
 pub const T38: Mime = Mime {
     essence: "audio/t38",
-    slash: 5,
 };
 
 /// `audio/telephone-event`
@@ -907,7 +795,6 @@ pub const T38: Mime = Mime {
 /// Reference: \[RFC 4733\]
 pub const TELEPHONE_EVENT: Mime = Mime {
     essence: "audio/telephone-event",
-    slash: 5,
 };
 
 /// `audio/TETRA_ACELP`
@@ -915,7 +802,6 @@ pub const TELEPHONE_EVENT: Mime = Mime {
 /// Reference: \[ETSI\]; \[Miguel\_Angel\_Reina\_Ortega\]
 pub const TETRA_ACELP: Mime = Mime {
     essence: "audio/TETRA_ACELP",
-    slash: 5,
 };
 
 /// `audio/TETRA_ACELP_BB`
@@ -923,7 +809,6 @@ pub const TETRA_ACELP: Mime = Mime {
 /// Reference: \[ETSI\]; \[Miguel\_Angel\_Reina\_Ortega\]
 pub const TETRA_ACELP_BB: Mime = Mime {
     essence: "audio/TETRA_ACELP_BB",
-    slash: 5,
 };
 
 /// `audio/tone`
@@ -931,7 +816,6 @@ pub const TETRA_ACELP_BB: Mime = Mime {
 /// Reference: \[RFC 4733\]
 pub const TONE: Mime = Mime {
     essence: "audio/tone",
-    slash: 5,
 };
 
 /// `audio/TSVCIS`
@@ -939,7 +823,6 @@ pub const TONE: Mime = Mime {
 /// Reference: \[RFC 8817\]
 pub const TSVCIS: Mime = Mime {
     essence: "audio/TSVCIS",
-    slash: 5,
 };
 
 /// `audio/UEMCLIP`
@@ -947,7 +830,6 @@ pub const TSVCIS: Mime = Mime {
 /// Reference: \[RFC 5686\]
 pub const UEMCLIP: Mime = Mime {
     essence: "audio/UEMCLIP",
-    slash: 5,
 };
 
 /// `audio/ulpfec`
@@ -955,7 +837,6 @@ pub const UEMCLIP: Mime = Mime {
 /// Reference: \[RFC 5109\]
 pub const ULPFEC: Mime = Mime {
     essence: "audio/ulpfec",
-    slash: 5,
 };
 
 /// `audio/usac`
@@ -963,7 +844,6 @@ pub const ULPFEC: Mime = Mime {
 /// Reference: \[ISO-IEC\_JTC\_1\]; \[Max\_Neuendorf\]
 pub const USAC: Mime = Mime {
     essence: "audio/usac",
-    slash: 5,
 };
 
 /// `audio/VDVI`
@@ -971,7 +851,6 @@ pub const USAC: Mime = Mime {
 /// Reference: \[RFC 4856\]
 pub const VDVI: Mime = Mime {
     essence: "audio/VDVI",
-    slash: 5,
 };
 
 /// `audio/VMR-WB`
@@ -979,7 +858,6 @@ pub const VDVI: Mime = Mime {
 /// Reference: \[RFC 4348\]; \[RFC 4424\]
 pub const VMR_WB: Mime = Mime {
     essence: "audio/VMR-WB",
-    slash: 5,
 };
 
 /// `audio/vnd.3gpp.iufp`
@@ -987,7 +865,6 @@ pub const VMR_WB: Mime = Mime {
 /// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP_IUFP: Mime = Mime {
     essence: "audio/vnd.3gpp.iufp",
-    slash: 5,
 };
 
 /// `audio/vnd.4SB`
@@ -995,7 +872,6 @@ pub const VND_3GPP_IUFP: Mime = Mime {
 /// Reference: \[Serge\_De\_Jaham\]
 pub const VND_4SB: Mime = Mime {
     essence: "audio/vnd.4SB",
-    slash: 5,
 };
 
 /// `audio/vnd.audiokoz`
@@ -1003,7 +879,6 @@ pub const VND_4SB: Mime = Mime {
 /// Reference: \[Vicki\_DeBarros\]
 pub const VND_AUDIOKOZ: Mime = Mime {
     essence: "audio/vnd.audiokoz",
-    slash: 5,
 };
 
 /// `audio/vnd.blockfact.facta`
@@ -1011,7 +886,6 @@ pub const VND_AUDIOKOZ: Mime = Mime {
 /// Reference: \[Egbert\_von\_Frankenberg\]
 pub const VND_BLOCKFACT_FACTA: Mime = Mime {
     essence: "audio/vnd.blockfact.facta",
-    slash: 5,
 };
 
 /// `audio/vnd.CELP`
@@ -1019,7 +893,6 @@ pub const VND_BLOCKFACT_FACTA: Mime = Mime {
 /// Reference: \[Serge\_De\_Jaham\]
 pub const VND_CELP: Mime = Mime {
     essence: "audio/vnd.CELP",
-    slash: 5,
 };
 
 /// `audio/vnd.cisco.nse`
@@ -1027,7 +900,6 @@ pub const VND_CELP: Mime = Mime {
 /// Reference: \[Rajesh\_Kumar\]
 pub const VND_CISCO_NSE: Mime = Mime {
     essence: "audio/vnd.cisco.nse",
-    slash: 5,
 };
 
 /// `audio/vnd.cmles.radio-events`
@@ -1035,7 +907,6 @@ pub const VND_CISCO_NSE: Mime = Mime {
 /// Reference: \[Jean-Philippe\_Goulet\]
 pub const VND_CMLES_RADIO_EVENTS: Mime = Mime {
     essence: "audio/vnd.cmles.radio-events",
-    slash: 5,
 };
 
 /// `audio/vnd.cns.anp1`
@@ -1043,7 +914,6 @@ pub const VND_CMLES_RADIO_EVENTS: Mime = Mime {
 /// Reference: \[Ann\_McLaughlin\]
 pub const VND_CNS_ANP1: Mime = Mime {
     essence: "audio/vnd.cns.anp1",
-    slash: 5,
 };
 
 /// `audio/vnd.cns.inf1`
@@ -1051,7 +921,6 @@ pub const VND_CNS_ANP1: Mime = Mime {
 /// Reference: \[Ann\_McLaughlin\]
 pub const VND_CNS_INF1: Mime = Mime {
     essence: "audio/vnd.cns.inf1",
-    slash: 5,
 };
 
 /// `audio/vnd.dece.audio`
@@ -1059,7 +928,6 @@ pub const VND_CNS_INF1: Mime = Mime {
 /// Reference: \[Michael\_A\_Dolan\]
 pub const VND_DECE_AUDIO: Mime = Mime {
     essence: "audio/vnd.dece.audio",
-    slash: 5,
 };
 
 /// `audio/vnd.digital-winds`
@@ -1067,7 +935,6 @@ pub const VND_DECE_AUDIO: Mime = Mime {
 /// Reference: \[Armands\_Strazds\]
 pub const VND_DIGITAL_WINDS: Mime = Mime {
     essence: "audio/vnd.digital-winds",
-    slash: 5,
 };
 
 /// `audio/vnd.dlna.adts`
@@ -1075,7 +942,6 @@ pub const VND_DIGITAL_WINDS: Mime = Mime {
 /// Reference: \[Edwin\_Heredia\]
 pub const VND_DLNA_ADTS: Mime = Mime {
     essence: "audio/vnd.dlna.adts",
-    slash: 5,
 };
 
 /// `audio/vnd.dolby.heaac.1`
@@ -1083,7 +949,6 @@ pub const VND_DLNA_ADTS: Mime = Mime {
 /// Reference: \[Steve\_Hattersley\]
 pub const VND_DOLBY_HEAAC_1: Mime = Mime {
     essence: "audio/vnd.dolby.heaac.1",
-    slash: 5,
 };
 
 /// `audio/vnd.dolby.heaac.2`
@@ -1091,7 +956,6 @@ pub const VND_DOLBY_HEAAC_1: Mime = Mime {
 /// Reference: \[Steve\_Hattersley\]
 pub const VND_DOLBY_HEAAC_2: Mime = Mime {
     essence: "audio/vnd.dolby.heaac.2",
-    slash: 5,
 };
 
 /// `audio/vnd.dolby.mlp`
@@ -1099,7 +963,6 @@ pub const VND_DOLBY_HEAAC_2: Mime = Mime {
 /// Reference: \[Mike\_Ward\]
 pub const VND_DOLBY_MLP: Mime = Mime {
     essence: "audio/vnd.dolby.mlp",
-    slash: 5,
 };
 
 /// `audio/vnd.dolby.mps`
@@ -1107,7 +970,6 @@ pub const VND_DOLBY_MLP: Mime = Mime {
 /// Reference: \[Steve\_Hattersley\]
 pub const VND_DOLBY_MPS: Mime = Mime {
     essence: "audio/vnd.dolby.mps",
-    slash: 5,
 };
 
 /// `audio/vnd.dolby.pl2`
@@ -1115,7 +977,6 @@ pub const VND_DOLBY_MPS: Mime = Mime {
 /// Reference: \[Steve\_Hattersley\]
 pub const VND_DOLBY_PL2: Mime = Mime {
     essence: "audio/vnd.dolby.pl2",
-    slash: 5,
 };
 
 /// `audio/vnd.dolby.pl2x`
@@ -1123,7 +984,6 @@ pub const VND_DOLBY_PL2: Mime = Mime {
 /// Reference: \[Steve\_Hattersley\]
 pub const VND_DOLBY_PL2X: Mime = Mime {
     essence: "audio/vnd.dolby.pl2x",
-    slash: 5,
 };
 
 /// `audio/vnd.dolby.pl2z`
@@ -1131,7 +991,6 @@ pub const VND_DOLBY_PL2X: Mime = Mime {
 /// Reference: \[Steve\_Hattersley\]
 pub const VND_DOLBY_PL2Z: Mime = Mime {
     essence: "audio/vnd.dolby.pl2z",
-    slash: 5,
 };
 
 /// `audio/vnd.dolby.pulse.1`
@@ -1139,7 +998,6 @@ pub const VND_DOLBY_PL2Z: Mime = Mime {
 /// Reference: \[Steve\_Hattersley\]
 pub const VND_DOLBY_PULSE_1: Mime = Mime {
     essence: "audio/vnd.dolby.pulse.1",
-    slash: 5,
 };
 
 /// `audio/vnd.dra`
@@ -1147,7 +1005,6 @@ pub const VND_DOLBY_PULSE_1: Mime = Mime {
 /// Reference: \[Jiang\_Tian\]
 pub const VND_DRA: Mime = Mime {
     essence: "audio/vnd.dra",
-    slash: 5,
 };
 
 /// `audio/vnd.dts`
@@ -1155,7 +1012,6 @@ pub const VND_DRA: Mime = Mime {
 /// Reference: \[William\_Zou\]
 pub const VND_DTS: Mime = Mime {
     essence: "audio/vnd.dts",
-    slash: 5,
 };
 
 /// `audio/vnd.dts.hd`
@@ -1163,7 +1019,6 @@ pub const VND_DTS: Mime = Mime {
 /// Reference: \[William\_Zou\]
 pub const VND_DTS_HD: Mime = Mime {
     essence: "audio/vnd.dts.hd",
-    slash: 5,
 };
 
 /// `audio/vnd.dts.uhd`
@@ -1171,7 +1026,6 @@ pub const VND_DTS_HD: Mime = Mime {
 /// Reference: \[Phillip\_Maness\]
 pub const VND_DTS_UHD: Mime = Mime {
     essence: "audio/vnd.dts.uhd",
-    slash: 5,
 };
 
 /// `audio/vnd.dvb.file`
@@ -1179,7 +1033,6 @@ pub const VND_DTS_UHD: Mime = Mime {
 /// Reference: \[Peter\_Siebert\]
 pub const VND_DVB_FILE: Mime = Mime {
     essence: "audio/vnd.dvb.file",
-    slash: 5,
 };
 
 /// `audio/vnd.everad.plj`
@@ -1187,7 +1040,6 @@ pub const VND_DVB_FILE: Mime = Mime {
 /// Reference: \[Shay\_Cicelsky\]
 pub const VND_EVERAD_PLJ: Mime = Mime {
     essence: "audio/vnd.everad.plj",
-    slash: 5,
 };
 
 /// `audio/vnd.hns.audio`
@@ -1195,7 +1047,6 @@ pub const VND_EVERAD_PLJ: Mime = Mime {
 /// Reference: \[Swaminathan\]
 pub const VND_HNS_AUDIO: Mime = Mime {
     essence: "audio/vnd.hns.audio",
-    slash: 5,
 };
 
 /// `audio/vnd.lucent.voice`
@@ -1203,7 +1054,6 @@ pub const VND_HNS_AUDIO: Mime = Mime {
 /// Reference: \[Greg\_Vaudreuil\]
 pub const VND_LUCENT_VOICE: Mime = Mime {
     essence: "audio/vnd.lucent.voice",
-    slash: 5,
 };
 
 /// `audio/vnd.ms-playready.media.pya`
@@ -1211,7 +1061,6 @@ pub const VND_LUCENT_VOICE: Mime = Mime {
 /// Reference: \[Steve\_DiAcetis\]
 pub const VND_MS_PLAYREADY_MEDIA_PYA: Mime = Mime {
     essence: "audio/vnd.ms-playready.media.pya",
-    slash: 5,
 };
 
 /// `audio/vnd.nokia.mobile-xmf`
@@ -1219,7 +1068,6 @@ pub const VND_MS_PLAYREADY_MEDIA_PYA: Mime = Mime {
 /// Reference: \[Nokia\]
 pub const VND_NOKIA_MOBILE_XMF: Mime = Mime {
     essence: "audio/vnd.nokia.mobile-xmf",
-    slash: 5,
 };
 
 /// `audio/vnd.nortel.vbk`
@@ -1227,7 +1075,6 @@ pub const VND_NOKIA_MOBILE_XMF: Mime = Mime {
 /// Reference: \[Glenn\_Parsons\]
 pub const VND_NORTEL_VBK: Mime = Mime {
     essence: "audio/vnd.nortel.vbk",
-    slash: 5,
 };
 
 /// `audio/vnd.nuera.ecelp4800`
@@ -1235,7 +1082,6 @@ pub const VND_NORTEL_VBK: Mime = Mime {
 /// Reference: \[Michael\_Fox\]
 pub const VND_NUERA_ECELP4800: Mime = Mime {
     essence: "audio/vnd.nuera.ecelp4800",
-    slash: 5,
 };
 
 /// `audio/vnd.nuera.ecelp7470`
@@ -1243,7 +1089,6 @@ pub const VND_NUERA_ECELP4800: Mime = Mime {
 /// Reference: \[Michael\_Fox\]
 pub const VND_NUERA_ECELP7470: Mime = Mime {
     essence: "audio/vnd.nuera.ecelp7470",
-    slash: 5,
 };
 
 /// `audio/vnd.nuera.ecelp9600`
@@ -1251,7 +1096,6 @@ pub const VND_NUERA_ECELP7470: Mime = Mime {
 /// Reference: \[Michael\_Fox\]
 pub const VND_NUERA_ECELP9600: Mime = Mime {
     essence: "audio/vnd.nuera.ecelp9600",
-    slash: 5,
 };
 
 /// `audio/vnd.octel.sbc`
@@ -1259,7 +1103,6 @@ pub const VND_NUERA_ECELP9600: Mime = Mime {
 /// Reference: \[Greg\_Vaudreuil\]
 pub const VND_OCTEL_SBC: Mime = Mime {
     essence: "audio/vnd.octel.sbc",
-    slash: 5,
 };
 
 /// `audio/vnd.opennbs.nbs`
@@ -1267,7 +1110,6 @@ pub const VND_OCTEL_SBC: Mime = Mime {
 /// Reference: \[OpenNBS\_Project\]
 pub const VND_OPENNBS_NBS: Mime = Mime {
     essence: "audio/vnd.opennbs.nbs",
-    slash: 5,
 };
 
 /// `audio/vnd.presonus.multitrack`
@@ -1275,7 +1117,6 @@ pub const VND_OPENNBS_NBS: Mime = Mime {
 /// Reference: \[Matthias\_Juwan\]
 pub const VND_PRESONUS_MULTITRACK: Mime = Mime {
     essence: "audio/vnd.presonus.multitrack",
-    slash: 5,
 };
 
 /// `audio/vnd.qcelp`
@@ -1285,7 +1126,6 @@ pub const VND_PRESONUS_MULTITRACK: Mime = Mime {
 /// Reference: \[RFC 3625\]
 pub const VND_QCELP: Mime = Mime {
     essence: "audio/vnd.qcelp",
-    slash: 5,
 };
 
 /// `audio/vnd.rhetorex.32kadpcm`
@@ -1293,7 +1133,6 @@ pub const VND_QCELP: Mime = Mime {
 /// Reference: \[Greg\_Vaudreuil\]
 pub const VND_RHETOREX_32KADPCM: Mime = Mime {
     essence: "audio/vnd.rhetorex.32kadpcm",
-    slash: 5,
 };
 
 /// `audio/vnd.rip`
@@ -1301,7 +1140,6 @@ pub const VND_RHETOREX_32KADPCM: Mime = Mime {
 /// Reference: \[Martin\_Dawe\]
 pub const VND_RIP: Mime = Mime {
     essence: "audio/vnd.rip",
-    slash: 5,
 };
 
 /// `audio/vnd.sealedmedia.softseal.mpeg`
@@ -1309,7 +1147,6 @@ pub const VND_RIP: Mime = Mime {
 /// Reference: \[David\_Petersen\]
 pub const VND_SEALEDMEDIA_SOFTSEAL_MPEG: Mime = Mime {
     essence: "audio/vnd.sealedmedia.softseal.mpeg",
-    slash: 5,
 };
 
 /// `audio/vnd.vmx.cvsd`
@@ -1317,7 +1154,6 @@ pub const VND_SEALEDMEDIA_SOFTSEAL_MPEG: Mime = Mime {
 /// Reference: \[Greg\_Vaudreuil\]
 pub const VND_VMX_CVSD: Mime = Mime {
     essence: "audio/vnd.vmx.cvsd",
-    slash: 5,
 };
 
 /// `audio/vorbis`
@@ -1325,7 +1161,6 @@ pub const VND_VMX_CVSD: Mime = Mime {
 /// Reference: \[RFC 5215\]
 pub const VORBIS: Mime = Mime {
     essence: "audio/vorbis",
-    slash: 5,
 };
 
 /// `audio/vorbis-config`
@@ -1333,5 +1168,4 @@ pub const VORBIS: Mime = Mime {
 /// Reference: \[RFC 5215\]
 pub const VORBIS_CONFIG: Mime = Mime {
     essence: "audio/vorbis-config",
-    slash: 5,
 };
