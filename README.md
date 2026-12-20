@@ -6,26 +6,18 @@
 [![CI](https://github.com/JonathanWoollett-Light/mime2/actions/workflows/ci.yml/badge.svg)](https://github.com/JonathanWoollett-Light/mime2/actions/workflows/ci.yml)
 [![MSRV](https://img.shields.io/crates/msrv/mime2)](https://crates.io/crates/mime2)
 
-MIME types that are more up to date than [mime](https://github.com/hyperium/mime).
+MIME types that are more up to date than [mime](https://github.com/hyperium/mime): a constant for every media type in [IANA's registry](https://www.iana.org/assignments/media-types/media-types.xhtml).
 
-## How to update
+```rust
+use core::str::FromStr;
 
-Update all the CSVs from <https://www.iana.org/assignments/media-types/media-types.xhtml>, then regenerate the source with `REBUILD=1 cargo build`.
+let text = mime2::text::PLAIN;
+assert_eq!(text.to_string(), "text/plain");
+assert_eq!(mime2::Mime::from_str("text/plain"), Ok(text));
+```
 
-- `application.csv`: <https://www.iana.org/assignments/media-types/application.csv>
-- `font.csv`: <https://www.iana.org/assignments/media-types/font.csv>
-- `haptics.csv`: <https://www.iana.org/assignments/media-types/haptics.csv>
-- `image.csv`: <https://www.iana.org/assignments/media-types/image.csv>
-- `message.csv`: <https://www.iana.org/assignments/media-types/message.csv>
-- `model.csv`: <https://www.iana.org/assignments/media-types/model.csv>
-- `multipart.csv`: <https://www.iana.org/assignments/media-types/multipart.csv>
-- `text.csv`: <https://www.iana.org/assignments/media-types/text.csv>
-- `video.csv`: <https://www.iana.org/assignments/media-types/video.csv>
+mime2 is `no_std` and allocates nothing. The `http` feature converts a `Mime` to an `http::HeaderValue`.
 
-## Why is manually updating required?
+## Staying up to date
 
-If you attempt to do a simple get reqwest on the url you receive:
-
-> Status 403 Forbidden: User-Agent required. Contact <iana@iana.org> with questions.
-
-Attempting circumvent this are presently out of scope.
+A workflow checks IANA's registry every week and, if it has changed, regenerates the media types and releases a new version, without anyone's help. Media types IANA adds arrive as new constants; one it removes would be a breaking change, so it waits for review. [docs/development.md](docs/development.md) explains how it works.
