@@ -8,7 +8,7 @@ use crate::Mime;
 
 /// `message/bhttp`
 ///
-/// Reference: \[RFC9292\]
+/// Reference: \[RFC 9292\]
 pub const BHTTP: Mime = Mime {
     ttype: "message",
     subtype: "bhttp",
@@ -16,7 +16,7 @@ pub const BHTTP: Mime = Mime {
 
 /// `message/CPIM`
 ///
-/// Reference: \[RFC3862\]
+/// Reference: \[RFC 3862\]
 pub const CPIM: Mime = Mime {
     ttype: "message",
     subtype: "CPIM",
@@ -24,7 +24,7 @@ pub const CPIM: Mime = Mime {
 
 /// `message/delivery-status`
 ///
-/// Reference: \[RFC1894\]
+/// Reference: \[RFC 1894\]
 pub const DELIVERY_STATUS: Mime = Mime {
     ttype: "message",
     subtype: "delivery-status",
@@ -32,7 +32,7 @@ pub const DELIVERY_STATUS: Mime = Mime {
 
 /// `message/disposition-notification`
 ///
-/// Reference: \[RFC8098\]
+/// Reference: \[RFC 8098\]
 pub const DISPOSITION_NOTIFICATION: Mime = Mime {
     ttype: "message",
     subtype: "disposition-notification",
@@ -40,7 +40,7 @@ pub const DISPOSITION_NOTIFICATION: Mime = Mime {
 
 /// `message/example`
 ///
-/// Reference: \[RFC4735\]
+/// Reference: \[RFC 4735\]
 pub const EXAMPLE: Mime = Mime {
     ttype: "message",
     subtype: "example",
@@ -48,7 +48,7 @@ pub const EXAMPLE: Mime = Mime {
 
 /// `message/external-body`
 ///
-/// Reference: \[RFC2045\]\[RFC2046\]
+/// Reference: \[RFC 2045\]; \[RFC 2046\]
 pub const EXTERNAL_BODY: Mime = Mime {
     ttype: "message",
     subtype: "external-body",
@@ -56,7 +56,7 @@ pub const EXTERNAL_BODY: Mime = Mime {
 
 /// `message/feedback-report`
 ///
-/// Reference: \[RFC5965\]
+/// Reference: \[RFC 5965\]
 pub const FEEDBACK_REPORT: Mime = Mime {
     ttype: "message",
     subtype: "feedback-report",
@@ -64,7 +64,7 @@ pub const FEEDBACK_REPORT: Mime = Mime {
 
 /// `message/global`
 ///
-/// Reference: \[RFC6532\]
+/// Reference: \[RFC 6532\]
 pub const GLOBAL: Mime = Mime {
     ttype: "message",
     subtype: "global",
@@ -72,7 +72,7 @@ pub const GLOBAL: Mime = Mime {
 
 /// `message/global-delivery-status`
 ///
-/// Reference: \[RFC6533\]
+/// Reference: \[RFC 6533\]
 pub const GLOBAL_DELIVERY_STATUS: Mime = Mime {
     ttype: "message",
     subtype: "global-delivery-status",
@@ -80,7 +80,7 @@ pub const GLOBAL_DELIVERY_STATUS: Mime = Mime {
 
 /// `message/global-disposition-notification`
 ///
-/// Reference: \[RFC6533\]
+/// Reference: \[RFC 6533\]
 pub const GLOBAL_DISPOSITION_NOTIFICATION: Mime = Mime {
     ttype: "message",
     subtype: "global-disposition-notification",
@@ -88,7 +88,7 @@ pub const GLOBAL_DISPOSITION_NOTIFICATION: Mime = Mime {
 
 /// `message/global-headers`
 ///
-/// Reference: \[RFC6533\]
+/// Reference: \[RFC 6533\]
 pub const GLOBAL_HEADERS: Mime = Mime {
     ttype: "message",
     subtype: "global-headers",
@@ -96,7 +96,7 @@ pub const GLOBAL_HEADERS: Mime = Mime {
 
 /// `message/http`
 ///
-/// Reference: \[RFC9112\]
+/// Reference: \[RFC 9112\]
 pub const HTTP: Mime = Mime {
     ttype: "message",
     subtype: "http",
@@ -104,7 +104,7 @@ pub const HTTP: Mime = Mime {
 
 /// `message/imdn+xml`
 ///
-/// Reference: \[RFC5438\]
+/// Reference: \[RFC 5438\]
 pub const IMDN_XML: Mime = Mime {
     ttype: "message",
     subtype: "imdn+xml",
@@ -112,7 +112,7 @@ pub const IMDN_XML: Mime = Mime {
 
 /// `message/mls`
 ///
-/// Reference: \[RFC9420\]
+/// Reference: \[RFC 9420\]
 pub const MLS: Mime = Mime {
     ttype: "message",
     subtype: "mls",
@@ -120,17 +120,33 @@ pub const MLS: Mime = Mime {
 
 /// `message/news`
 ///
-/// news (OBSOLETED by \[RFC5537\])
+/// news (OBSOLETED by \[RFC 5537\])
 ///
-/// Reference: \[RFC5537\]\[Henry\_Spencer\]
+/// Reference: \[RFC 5537\]; \[Henry\_Spencer\]
 pub const NEWS: Mime = Mime {
     ttype: "message",
     subtype: "news",
 };
 
+/// `message/ohttp-chunked-req`
+///
+/// Reference: \[RFC-ietf-ohai-chunked-ohttp-08\]
+pub const OHTTP_CHUNKED_REQ: Mime = Mime {
+    ttype: "message",
+    subtype: "ohttp-chunked-req",
+};
+
+/// `message/ohttp-chunked-res`
+///
+/// Reference: \[RFC-ietf-ohai-chunked-ohttp-08\]
+pub const OHTTP_CHUNKED_RES: Mime = Mime {
+    ttype: "message",
+    subtype: "ohttp-chunked-res",
+};
+
 /// `message/ohttp-req`
 ///
-/// Reference: \[RFC9458\]
+/// Reference: \[RFC 9458\]
 pub const OHTTP_REQ: Mime = Mime {
     ttype: "message",
     subtype: "ohttp-req",
@@ -138,7 +154,7 @@ pub const OHTTP_REQ: Mime = Mime {
 
 /// `message/ohttp-res`
 ///
-/// Reference: \[RFC9458\]
+/// Reference: \[RFC 9458\]
 pub const OHTTP_RES: Mime = Mime {
     ttype: "message",
     subtype: "ohttp-res",
@@ -146,7 +162,7 @@ pub const OHTTP_RES: Mime = Mime {
 
 /// `message/partial`
 ///
-/// Reference: \[RFC2045\]\[RFC2046\]
+/// Reference: \[RFC 2045\]; \[RFC 2046\]
 pub const PARTIAL: Mime = Mime {
     ttype: "message",
     subtype: "partial",
@@ -154,7 +170,7 @@ pub const PARTIAL: Mime = Mime {
 
 /// `message/rfc822`
 ///
-/// Reference: \[RFC2045\]\[RFC2046\]
+/// Reference: \[RFC 2045\]; \[RFC 2046\]
 pub const RFC822: Mime = Mime {
     ttype: "message",
     subtype: "rfc822",
@@ -164,7 +180,7 @@ pub const RFC822: Mime = Mime {
 ///
 /// s-http (OBSOLETE)
 ///
-/// Reference: \[RFC2660\]\[Status change of HTTP experiments to Historic\]
+/// Reference: \[RFC 2660\]; \[Status change of HTTP experiments to Historic\]
 pub const S_HTTP: Mime = Mime {
     ttype: "message",
     subtype: "s-http",
@@ -172,7 +188,7 @@ pub const S_HTTP: Mime = Mime {
 
 /// `message/sip`
 ///
-/// Reference: \[RFC3261\]
+/// Reference: \[RFC 3261\]
 pub const SIP: Mime = Mime {
     ttype: "message",
     subtype: "sip",
@@ -180,7 +196,7 @@ pub const SIP: Mime = Mime {
 
 /// `message/sipfrag`
 ///
-/// Reference: \[RFC3420\]
+/// Reference: \[RFC 3420\]
 pub const SIPFRAG: Mime = Mime {
     ttype: "message",
     subtype: "sipfrag",
@@ -188,7 +204,7 @@ pub const SIPFRAG: Mime = Mime {
 
 /// `message/tracking-status`
 ///
-/// Reference: \[RFC3886\]
+/// Reference: \[RFC 3886\]
 pub const TRACKING_STATUS: Mime = Mime {
     ttype: "message",
     subtype: "tracking-status",

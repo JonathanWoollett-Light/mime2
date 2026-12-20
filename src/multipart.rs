@@ -8,7 +8,7 @@ use crate::Mime;
 
 /// `multipart/alternative`
 ///
-/// Reference: \[RFC2046\]\[RFC2045\]
+/// Reference: \[RFC 2046\]; \[RFC 2045\]
 pub const ALTERNATIVE: Mime = Mime {
     ttype: "multipart",
     subtype: "alternative",
@@ -24,7 +24,7 @@ pub const APPLEDOUBLE: Mime = Mime {
 
 /// `multipart/byteranges`
 ///
-/// Reference: \[RFC9110\]
+/// Reference: \[RFC 9110\]
 pub const BYTERANGES: Mime = Mime {
     ttype: "multipart",
     subtype: "byteranges",
@@ -32,7 +32,7 @@ pub const BYTERANGES: Mime = Mime {
 
 /// `multipart/digest`
 ///
-/// Reference: \[RFC2046\]\[RFC2045\]
+/// Reference: \[RFC 2046\]; \[RFC 2045\]
 pub const DIGEST: Mime = Mime {
     ttype: "multipart",
     subtype: "digest",
@@ -40,7 +40,7 @@ pub const DIGEST: Mime = Mime {
 
 /// `multipart/encrypted`
 ///
-/// Reference: \[RFC1847\]
+/// Reference: \[RFC 1847\]
 pub const ENCRYPTED: Mime = Mime {
     ttype: "multipart",
     subtype: "encrypted",
@@ -48,7 +48,7 @@ pub const ENCRYPTED: Mime = Mime {
 
 /// `multipart/example`
 ///
-/// Reference: \[RFC4735\]
+/// Reference: \[RFC 4735\]
 pub const EXAMPLE: Mime = Mime {
     ttype: "multipart",
     subtype: "example",
@@ -56,7 +56,7 @@ pub const EXAMPLE: Mime = Mime {
 
 /// `multipart/form-data`
 ///
-/// Reference: \[RFC7578\]
+/// Reference: \[RFC 7578\]
 pub const FORM_DATA: Mime = Mime {
     ttype: "multipart",
     subtype: "form-data",
@@ -72,7 +72,7 @@ pub const HEADER_SET: Mime = Mime {
 
 /// `multipart/mixed`
 ///
-/// Reference: \[RFC2046\]\[RFC2045\]
+/// Reference: \[RFC 2046\]; \[RFC 2045\]
 pub const MIXED: Mime = Mime {
     ttype: "multipart",
     subtype: "mixed",
@@ -80,7 +80,7 @@ pub const MIXED: Mime = Mime {
 
 /// `multipart/multilingual`
 ///
-/// Reference: \[RFC8255\]
+/// Reference: \[RFC 8255\]
 pub const MULTILINGUAL: Mime = Mime {
     ttype: "multipart",
     subtype: "multilingual",
@@ -88,7 +88,7 @@ pub const MULTILINGUAL: Mime = Mime {
 
 /// `multipart/parallel`
 ///
-/// Reference: \[RFC2046\]\[RFC2045\]
+/// Reference: \[RFC 2046\]; \[RFC 2045\]
 pub const PARALLEL: Mime = Mime {
     ttype: "multipart",
     subtype: "parallel",
@@ -96,7 +96,7 @@ pub const PARALLEL: Mime = Mime {
 
 /// `multipart/related`
 ///
-/// Reference: \[RFC2387\]
+/// Reference: \[RFC 2387\]
 pub const RELATED: Mime = Mime {
     ttype: "multipart",
     subtype: "related",
@@ -104,7 +104,7 @@ pub const RELATED: Mime = Mime {
 
 /// `multipart/report`
 ///
-/// Reference: \[RFC6522\]
+/// Reference: \[RFC 6522\]
 pub const REPORT: Mime = Mime {
     ttype: "multipart",
     subtype: "report",
@@ -112,7 +112,7 @@ pub const REPORT: Mime = Mime {
 
 /// `multipart/signed`
 ///
-/// Reference: \[RFC1847\]
+/// Reference: \[RFC 1847\]
 pub const SIGNED: Mime = Mime {
     ttype: "multipart",
     subtype: "signed",
@@ -128,7 +128,7 @@ pub const VND_BINT_MED_PLUS: Mime = Mime {
 
 /// `multipart/voice-message`
 ///
-/// Reference: \[RFC3801\]
+/// Reference: \[RFC 3801\]
 pub const VOICE_MESSAGE: Mime = Mime {
     ttype: "multipart",
     subtype: "voice-message",
@@ -136,7 +136,7 @@ pub const VOICE_MESSAGE: Mime = Mime {
 
 /// `multipart/x-mixed-replace`
 ///
-/// Reference: \[W3C\]\[Robin\_Berjon\]
+/// Reference: \[W3C\]; \[Robin\_Berjon\]
 pub const X_MIXED_REPLACE: Mime = Mime {
     ttype: "multipart",
     subtype: "x-mixed-replace",

@@ -8,7 +8,7 @@ use crate::Mime;
 
 /// `model/3mf`
 ///
-/// Reference: \[http://www.3mf.io/specification\]\[\_3MF\]\[Michael\_Sweet\]
+/// Reference: \[http://www.3mf.io/specification\]; \[\_3MF\]; \[Michael\_Sweet\]
 pub const _3MF: Mime = Mime {
     ttype: "model",
     subtype: "3mf",
@@ -24,7 +24,7 @@ pub const E57: Mime = Mime {
 
 /// `model/example`
 ///
-/// Reference: \[RFC4735\]
+/// Reference: \[RFC 4735\]
 pub const EXAMPLE: Mime = Mime {
     ttype: "model",
     subtype: "example",
@@ -32,7 +32,7 @@ pub const EXAMPLE: Mime = Mime {
 
 /// `model/gltf-binary`
 ///
-/// Reference: \[Khronos\]\[Saurabh\_Bhatia\]
+/// Reference: \[Khronos\]; \[Saurabh\_Bhatia\]
 pub const GLTF_BINARY: Mime = Mime {
     ttype: "model",
     subtype: "gltf-binary",
@@ -40,7 +40,7 @@ pub const GLTF_BINARY: Mime = Mime {
 
 /// `model/gltf+json`
 ///
-/// Reference: \[Khronos\]\[Uli\_Klumpp\]
+/// Reference: \[Khronos\]; \[Uli\_Klumpp\]
 pub const GLTF_JSON: Mime = Mime {
     ttype: "model",
     subtype: "gltf+json",
@@ -48,7 +48,7 @@ pub const GLTF_JSON: Mime = Mime {
 
 /// `model/JT`
 ///
-/// Reference: \[ISO-TC\_184-SC\_4\]\[Michael\_Zink\]
+/// Reference: \[ISO-TC\_184-SC\_4\]; \[Michael\_Zink\]
 pub const JT: Mime = Mime {
     ttype: "model",
     subtype: "JT",
@@ -64,7 +64,7 @@ pub const IGES: Mime = Mime {
 
 /// `model/mesh`
 ///
-/// Reference: \[RFC2077\]
+/// Reference: \[RFC 2077\]
 pub const MESH: Mime = Mime {
     ttype: "model",
     subtype: "mesh",
@@ -72,7 +72,7 @@ pub const MESH: Mime = Mime {
 
 /// `model/mtl`
 ///
-/// Reference: \[DICOM\_Standard\_Committee\]\[DICOM\_WG\_17\]\[Carolyn\_Hull\]
+/// Reference: \[DICOM\_Standard\_Committee\]; \[DICOM\_WG\_17\]; \[Carolyn\_Hull\]
 pub const MTL: Mime = Mime {
     ttype: "model",
     subtype: "mtl",
@@ -80,7 +80,7 @@ pub const MTL: Mime = Mime {
 
 /// `model/obj`
 ///
-/// Reference: \[DICOM\_Standard\_Committee\]\[DICOM\_WG\_17\]\[Carolyn\_Hull\]
+/// Reference: \[DICOM\_Standard\_Committee\]; \[DICOM\_WG\_17\]; \[Carolyn\_Hull\]
 pub const OBJ: Mime = Mime {
     ttype: "model",
     subtype: "obj",
@@ -88,7 +88,7 @@ pub const OBJ: Mime = Mime {
 
 /// `model/prc`
 ///
-/// Reference: \[ISO-TC\_171-SC\_2\]\[Betsy\_Fanning\]
+/// Reference: \[ISO-TC\_171-SC\_2\]; \[Betsy\_Fanning\]
 pub const PRC: Mime = Mime {
     ttype: "model",
     subtype: "prc",
@@ -96,7 +96,7 @@ pub const PRC: Mime = Mime {
 
 /// `model/step`
 ///
-/// Reference: \[ISO-TC\_184-SC\_4\]\[Dana\_Tripp\]
+/// Reference: \[ISO-TC\_184-SC\_4\]; \[Dana\_Tripp\]
 pub const STEP: Mime = Mime {
     ttype: "model",
     subtype: "step",
@@ -104,7 +104,7 @@ pub const STEP: Mime = Mime {
 
 /// `model/step+xml`
 ///
-/// Reference: \[ISO-TC\_184-SC\_4\]\[Dana\_Tripp\]
+/// Reference: \[ISO-TC\_184-SC\_4\]; \[Dana\_Tripp\]
 pub const STEP_XML: Mime = Mime {
     ttype: "model",
     subtype: "step+xml",
@@ -112,7 +112,7 @@ pub const STEP_XML: Mime = Mime {
 
 /// `model/step+zip`
 ///
-/// Reference: \[ISO-TC\_184-SC\_4\]\[Dana\_Tripp\]
+/// Reference: \[ISO-TC\_184-SC\_4\]; \[Dana\_Tripp\]
 pub const STEP_ZIP: Mime = Mime {
     ttype: "model",
     subtype: "step+zip",
@@ -120,7 +120,7 @@ pub const STEP_ZIP: Mime = Mime {
 
 /// `model/step-xml+zip`
 ///
-/// Reference: \[ISO-TC\_184-SC\_4\]\[Dana\_Tripp\]
+/// Reference: \[ISO-TC\_184-SC\_4\]; \[Dana\_Tripp\]
 pub const STEP_XML_ZIP: Mime = Mime {
     ttype: "model",
     subtype: "step-xml+zip",
@@ -128,7 +128,7 @@ pub const STEP_XML_ZIP: Mime = Mime {
 
 /// `model/stl`
 ///
-/// Reference: \[DICOM\_Standard\_Committee\]\[DICOM\_WG\_17\]\[Carolyn\_Hull\]
+/// Reference: \[DICOM\_Standard\_Committee\]; \[DICOM\_WG\_17\]; \[Carolyn\_Hull\]
 pub const STL: Mime = Mime {
     ttype: "model",
     subtype: "stl",
@@ -136,7 +136,7 @@ pub const STL: Mime = Mime {
 
 /// `model/u3d`
 ///
-/// Reference: \[PDF\_Association\]\[Peter\_Wyatt\]
+/// Reference: \[PDF\_Association\]; \[Peter\_Wyatt\]
 pub const U3D: Mime = Mime {
     ttype: "model",
     subtype: "u3d",
@@ -188,6 +188,22 @@ pub const VND_FLATLAND_3DML: Mime = Mime {
 pub const VND_GDL: Mime = Mime {
     ttype: "model",
     subtype: "vnd.gdl",
+};
+
+/// `model/vnd.godot.scene.binary`
+///
+/// Reference: \[Godot\_Foundation\]
+pub const VND_GODOT_SCENE_BINARY: Mime = Mime {
+    ttype: "model",
+    subtype: "vnd.godot.scene.binary",
+};
+
+/// `model/vnd.godot.scene.text`
+///
+/// Reference: \[Godot\_Foundation\]
+pub const VND_GODOT_SCENE_TEXT: Mime = Mime {
+    ttype: "model",
+    subtype: "vnd.godot.scene.text",
 };
 
 /// `model/vnd.gs-gdl`
@@ -246,6 +262,22 @@ pub const VND_PARASOLID_TRANSMIT_TEXT: Mime = Mime {
     subtype: "vnd.parasolid.transmit.text",
 };
 
+/// `model/vnd.pygrassreal.py3s`
+///
+/// Reference: \[Prachaya\_Buapad\]
+pub const VND_PYGRASSREAL_PY3S: Mime = Mime {
+    ttype: "model",
+    subtype: "vnd.pygrassreal.py3s",
+};
+
+/// `model/vnd.pygrassreal.py4s`
+///
+/// Reference: \[Prachaya\_Buapad\]
+pub const VND_PYGRASSREAL_PY4S: Mime = Mime {
+    ttype: "model",
+    subtype: "vnd.pygrassreal.py4s",
+};
+
 /// `model/vnd.pytha.pyox`
 ///
 /// Reference: \[Daniel\_Flassig\]
@@ -264,10 +296,18 @@ pub const VND_ROSETTE_ANNOTATED_DATA_MODEL: Mime = Mime {
 
 /// `model/vnd.sap.vds`
 ///
-/// Reference: \[SAP\_SE\]\[Igor\_Afanasyev\]
+/// Reference: \[SAP\_SE\]; \[Igor\_Afanasyev\]
 pub const VND_SAP_VDS: Mime = Mime {
     ttype: "model",
     subtype: "vnd.sap.vds",
+};
+
+/// `model/vnd.sdf3d.s3d`
+///
+/// Reference: \[ff6f8d68\]
+pub const VND_SDF3D_S3D: Mime = Mime {
+    ttype: "model",
+    subtype: "vnd.sdf3d.s3d",
 };
 
 /// `model/vnd.usda`
@@ -304,7 +344,7 @@ pub const VND_VTU: Mime = Mime {
 
 /// `model/vrml`
 ///
-/// Reference: \[RFC2077\]
+/// Reference: \[RFC 2077\]
 pub const VRML: Mime = Mime {
     ttype: "model",
     subtype: "vrml",
@@ -312,7 +352,7 @@ pub const VRML: Mime = Mime {
 
 /// `model/x3d-vrml`
 ///
-/// Reference: \[Web3D\]\[Web3D\_X3D\]
+/// Reference: \[Web3D\]; \[Web3D\_X3D\]
 pub const X3D_VRML: Mime = Mime {
     ttype: "model",
     subtype: "x3d-vrml",
@@ -328,7 +368,7 @@ pub const X3D_FASTINFOSET: Mime = Mime {
 
 /// `model/x3d+xml`
 ///
-/// Reference: \[Web3D\]\[Web3D\_X3D\]
+/// Reference: \[Web3D\]; \[Web3D\_X3D\]
 pub const X3D_XML: Mime = Mime {
     ttype: "model",
     subtype: "x3d+xml",

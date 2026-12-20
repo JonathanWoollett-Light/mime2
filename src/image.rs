@@ -8,7 +8,7 @@ use crate::Mime;
 
 /// `image/aces`
 ///
-/// Reference: \[SMPTE\]\[Howard\_Lukk\]
+/// Reference: \[SMPTE\]; \[Howard\_Lukk\]
 pub const ACES: Mime = Mime {
     ttype: "image",
     subtype: "aces",
@@ -16,7 +16,7 @@ pub const ACES: Mime = Mime {
 
 /// `image/apng`
 ///
-/// Reference: \[W3C\]\[W3C\_PNG\_Working\_Group\]
+/// Reference: \[W3C\]; \[W3C\_PNG\_WG\]
 pub const APNG: Mime = Mime {
     ttype: "image",
     subtype: "apng",
@@ -24,7 +24,7 @@ pub const APNG: Mime = Mime {
 
 /// `image/avci`
 ///
-/// Reference: \[ISO-IEC\_JTC\_1\]\[David\_Singer\]
+/// Reference: \[ISO-IEC\_JTC\_1\]; \[David\_Singer\]
 pub const AVCI: Mime = Mime {
     ttype: "image",
     subtype: "avci",
@@ -32,7 +32,7 @@ pub const AVCI: Mime = Mime {
 
 /// `image/avcs`
 ///
-/// Reference: \[ISO-IEC\_JTC\_1\]\[David\_Singer\]
+/// Reference: \[ISO-IEC\_JTC\_1\]; \[David\_Singer\]
 pub const AVCS: Mime = Mime {
     ttype: "image",
     subtype: "avcs",
@@ -40,7 +40,7 @@ pub const AVCS: Mime = Mime {
 
 /// `image/avif`
 ///
-/// Reference: \[Alliance\_for\_Open\_Media\]\[Cyril\_Concolato\]
+/// Reference: \[Alliance\_for\_Open\_Media\]; \[Cyril\_Concolato\]
 pub const AVIF: Mime = Mime {
     ttype: "image",
     subtype: "avif",
@@ -48,7 +48,7 @@ pub const AVIF: Mime = Mime {
 
 /// `image/bmp`
 ///
-/// Reference: \[RFC7903\]
+/// Reference: \[RFC 7903\]
 pub const BMP: Mime = Mime {
     ttype: "image",
     subtype: "bmp",
@@ -64,7 +64,7 @@ pub const CGM: Mime = Mime {
 
 /// `image/dicom-rle`
 ///
-/// Reference: \[DICOM\_Standard\_Committee\]\[David\_Clunie\]
+/// Reference: \[DICOM\_Standard\_Committee\]; \[David\_Clunie\]
 pub const DICOM_RLE: Mime = Mime {
     ttype: "image",
     subtype: "dicom-rle",
@@ -72,7 +72,7 @@ pub const DICOM_RLE: Mime = Mime {
 
 /// `image/dpx`
 ///
-/// Reference: \[SMPTE\]\[SMPTE\_Director\_of\_Standards\_Development\]
+/// Reference: \[SMPTE\]; \[SMPTE\_Director\_of\_Standards\_Development\]
 pub const DPX: Mime = Mime {
     ttype: "image",
     subtype: "dpx",
@@ -80,7 +80,7 @@ pub const DPX: Mime = Mime {
 
 /// `image/emf`
 ///
-/// Reference: \[RFC7903\]
+/// Reference: \[RFC 7903\]
 pub const EMF: Mime = Mime {
     ttype: "image",
     subtype: "emf",
@@ -88,7 +88,7 @@ pub const EMF: Mime = Mime {
 
 /// `image/example`
 ///
-/// Reference: \[RFC4735\]
+/// Reference: \[RFC 4735\]
 pub const EXAMPLE: Mime = Mime {
     ttype: "image",
     subtype: "example",
@@ -96,7 +96,7 @@ pub const EXAMPLE: Mime = Mime {
 
 /// `image/fits`
 ///
-/// Reference: \[RFC4047\]
+/// Reference: \[RFC 4047\]
 pub const FITS: Mime = Mime {
     ttype: "image",
     subtype: "fits",
@@ -104,7 +104,7 @@ pub const FITS: Mime = Mime {
 
 /// `image/g3fax`
 ///
-/// Reference: \[RFC1494\]
+/// Reference: \[RFC 1494\]
 pub const G3FAX: Mime = Mime {
     ttype: "image",
     subtype: "g3fax",
@@ -112,7 +112,7 @@ pub const G3FAX: Mime = Mime {
 
 /// `image/gif`
 ///
-/// Reference: \[RFC2045\]\[RFC2046\]
+/// Reference: \[RFC 2045\]; \[RFC 2046\]
 pub const GIF: Mime = Mime {
     ttype: "image",
     subtype: "gif",
@@ -120,7 +120,7 @@ pub const GIF: Mime = Mime {
 
 /// `image/heic`
 ///
-/// Reference: \[ISO-IEC\_JTC\_1\]\[David\_Singer\]
+/// Reference: \[ISO-IEC\_JTC\_1\]; \[David\_Singer\]
 pub const HEIC: Mime = Mime {
     ttype: "image",
     subtype: "heic",
@@ -128,7 +128,7 @@ pub const HEIC: Mime = Mime {
 
 /// `image/heic-sequence`
 ///
-/// Reference: \[ISO-IEC\_JTC\_1\]\[David\_Singer\]
+/// Reference: \[ISO-IEC\_JTC\_1\]; \[David\_Singer\]
 pub const HEIC_SEQUENCE: Mime = Mime {
     ttype: "image",
     subtype: "heic-sequence",
@@ -136,7 +136,7 @@ pub const HEIC_SEQUENCE: Mime = Mime {
 
 /// `image/heif`
 ///
-/// Reference: \[ISO-IEC\_JTC\_1\]\[David\_Singer\]
+/// Reference: \[ISO-IEC\_JTC\_1\]; \[David\_Singer\]
 pub const HEIF: Mime = Mime {
     ttype: "image",
     subtype: "heif",
@@ -144,7 +144,7 @@ pub const HEIF: Mime = Mime {
 
 /// `image/heif-sequence`
 ///
-/// Reference: \[ISO-IEC\_JTC\_1\]\[David\_Singer\]
+/// Reference: \[ISO-IEC\_JTC\_1\]; \[David\_Singer\]
 pub const HEIF_SEQUENCE: Mime = Mime {
     ttype: "image",
     subtype: "heif-sequence",
@@ -152,7 +152,7 @@ pub const HEIF_SEQUENCE: Mime = Mime {
 
 /// `image/hej2k`
 ///
-/// Reference: \[ISO-IEC\_JTC\_1\]\[ITU-T\]
+/// Reference: \[ISO-IEC\_JTC\_1\]; \[ITU-T\]
 pub const HEJ2K: Mime = Mime {
     ttype: "image",
     subtype: "hej2k",
@@ -160,7 +160,9 @@ pub const HEJ2K: Mime = Mime {
 
 /// `image/hsj2`
 ///
-/// Reference: \[ISO-IEC\_JTC\_1\]\[ITU-T\]
+/// hsj2 (OBSOLETE)
+///
+/// Reference: \[ISO-IEC\_JTC\_1\]; \[ITU-T\]
 pub const HSJ2: Mime = Mime {
     ttype: "image",
     subtype: "hsj2",
@@ -168,7 +170,7 @@ pub const HSJ2: Mime = Mime {
 
 /// `image/ief`
 ///
-/// Reference: \[RFC1314\]
+/// Reference: \[RFC 1314\]
 pub const IEF: Mime = Mime {
     ttype: "image",
     subtype: "ief",
@@ -176,15 +178,31 @@ pub const IEF: Mime = Mime {
 
 /// `image/j2c`
 ///
-/// Reference: \[ISO-IEC\_JTC\_1\_SC\_29\_WG\_1\]\[ISO-IEC\_JTC\_1\]\[ITU-T\]
+/// Reference: \[ISO-IEC\_JTC\_1\_SC\_29\_WG\_1\]; \[ISO-IEC\_JTC\_1\]; \[ITU-T\]
 pub const J2C: Mime = Mime {
     ttype: "image",
     subtype: "j2c",
 };
 
+/// `image/jaii`
+///
+/// Reference: \[ISO-IEC\_JTC\_1\_SC\_29\_WG\_1\]; \[Ye-Kui\_Wang\]
+pub const JAII: Mime = Mime {
+    ttype: "image",
+    subtype: "jaii",
+};
+
+/// `image/jais`
+///
+/// Reference: \[ISO-IEC\_JTC\_1\_SC\_29\_WG\_1\]; \[Ye-Kui\_Wang\]
+pub const JAIS: Mime = Mime {
+    ttype: "image",
+    subtype: "jais",
+};
+
 /// `image/jls`
 ///
-/// Reference: \[DICOM\_Standard\_Committee\]\[David\_Clunie\]
+/// Reference: \[DICOM\_Standard\_Committee\]; \[David\_Clunie\]
 pub const JLS: Mime = Mime {
     ttype: "image",
     subtype: "jls",
@@ -192,7 +210,7 @@ pub const JLS: Mime = Mime {
 
 /// `image/jp2`
 ///
-/// Reference: \[RFC3745\]
+/// Reference: \[RFC 3745\]
 pub const JP2: Mime = Mime {
     ttype: "image",
     subtype: "jp2",
@@ -200,7 +218,7 @@ pub const JP2: Mime = Mime {
 
 /// `image/jpeg`
 ///
-/// Reference: \[RFC2045\]\[RFC2046\]
+/// Reference: \[RFC 2045\]; \[RFC 2046\]
 pub const JPEG: Mime = Mime {
     ttype: "image",
     subtype: "jpeg",
@@ -208,7 +226,7 @@ pub const JPEG: Mime = Mime {
 
 /// `image/jph`
 ///
-/// Reference: \[ISO-IEC\_JTC\_1\]\[ITU-T\]
+/// Reference: \[ISO-IEC\_JTC\_1\]; \[ITU-T\]
 pub const JPH: Mime = Mime {
     ttype: "image",
     subtype: "jph",
@@ -216,7 +234,7 @@ pub const JPH: Mime = Mime {
 
 /// `image/jphc`
 ///
-/// Reference: \[ISO-IEC\_JTC\_1\]\[ITU-T\]
+/// Reference: \[ISO-IEC\_JTC\_1\]; \[ITU-T\]
 pub const JPHC: Mime = Mime {
     ttype: "image",
     subtype: "jphc",
@@ -224,7 +242,7 @@ pub const JPHC: Mime = Mime {
 
 /// `image/jpm`
 ///
-/// Reference: \[RFC3745\]
+/// Reference: \[RFC 3745\]
 pub const JPM: Mime = Mime {
     ttype: "image",
     subtype: "jpm",
@@ -232,7 +250,7 @@ pub const JPM: Mime = Mime {
 
 /// `image/jpx`
 ///
-/// Reference: \[RFC3745\]\[ISO-IEC\_JTC\_1\_SC\_29\_WG\_1\]
+/// Reference: \[RFC 3745\]; \[ISO-IEC\_JTC\_1\_SC\_29\_WG\_1\]
 pub const JPX: Mime = Mime {
     ttype: "image",
     subtype: "jpx",
@@ -240,7 +258,7 @@ pub const JPX: Mime = Mime {
 
 /// `image/jxl`
 ///
-/// Reference: \[ISO-IEC\_JTC\_1\_SC\_29\_WG\_1\]\[ISO-IEC\_JTC\_1\]
+/// Reference: \[ISO-IEC\_JTC\_1\_SC\_29\_WG\_1\]; \[ISO-IEC\_JTC\_1\]
 pub const JXL: Mime = Mime {
     ttype: "image",
     subtype: "jxl",
@@ -248,7 +266,7 @@ pub const JXL: Mime = Mime {
 
 /// `image/jxr`
 ///
-/// Reference: \[ISO-IEC\_JTC\_1\]\[ITU-T\]
+/// Reference: \[ISO-IEC\_JTC\_1\]; \[ITU-T\]
 pub const JXR: Mime = Mime {
     ttype: "image",
     subtype: "jxr",
@@ -256,7 +274,7 @@ pub const JXR: Mime = Mime {
 
 /// `image/jxrA`
 ///
-/// Reference: \[ISO-IEC\_JTC\_1\]\[ITU-T\]
+/// Reference: \[ISO-IEC\_JTC\_1\]; \[ITU-T\]
 pub const JXRA: Mime = Mime {
     ttype: "image",
     subtype: "jxrA",
@@ -264,7 +282,7 @@ pub const JXRA: Mime = Mime {
 
 /// `image/jxrS`
 ///
-/// Reference: \[ISO-IEC\_JTC\_1\]\[ITU-T\]
+/// Reference: \[ISO-IEC\_JTC\_1\]; \[ITU-T\]
 pub const JXRS: Mime = Mime {
     ttype: "image",
     subtype: "jxrS",
@@ -304,7 +322,7 @@ pub const JXSS: Mime = Mime {
 
 /// `image/ktx`
 ///
-/// Reference: \[Khronos\]\[Mark\_Callow\]
+/// Reference: \[Khronos\]; \[Mark\_Callow\]
 pub const KTX: Mime = Mime {
     ttype: "image",
     subtype: "ktx",
@@ -312,7 +330,7 @@ pub const KTX: Mime = Mime {
 
 /// `image/ktx2`
 ///
-/// Reference: \[Khronos\]\[Mark\_Callow\]
+/// Reference: \[Khronos\]; \[Mark\_Callow\]
 pub const KTX2: Mime = Mime {
     ttype: "image",
     subtype: "ktx2",
@@ -328,10 +346,18 @@ pub const NAPLPS: Mime = Mime {
 
 /// `image/png`
 ///
-/// Reference: \[W3C\]\[PNG\_Working\_Group\]
+/// Reference: \[W3C\]; \[PNG\_WG\]; \[PNG\]
 pub const PNG: Mime = Mime {
     ttype: "image",
     subtype: "png",
+};
+
+/// `image/prs.aimg`
+///
+/// Reference: \[Ai\_Media\_Format\]
+pub const PRS_AIMG: Mime = Mime {
+    ttype: "image",
+    subtype: "prs.aimg",
 };
 
 /// `image/prs.btif`
@@ -360,7 +386,7 @@ pub const PWG_RASTER: Mime = Mime {
 
 /// `image/svg+xml`
 ///
-/// Reference: \[W3C\]\[http://www.w3.org/TR/SVG/mimereg.html\]
+/// Reference: \[W3C\]; \[http://www.w3.org/TR/SVG/mimereg.html\]
 pub const SVG_XML: Mime = Mime {
     ttype: "image",
     subtype: "svg+xml",
@@ -368,7 +394,7 @@ pub const SVG_XML: Mime = Mime {
 
 /// `image/t38`
 ///
-/// Reference: \[RFC3362\]
+/// Reference: \[RFC 3362\]
 pub const T38: Mime = Mime {
     ttype: "image",
     subtype: "t38",
@@ -376,7 +402,7 @@ pub const T38: Mime = Mime {
 
 /// `image/tiff`
 ///
-/// Reference: \[RFC3302\]
+/// Reference: \[RFC 3302\]
 pub const TIFF: Mime = Mime {
     ttype: "image",
     subtype: "tiff",
@@ -384,7 +410,7 @@ pub const TIFF: Mime = Mime {
 
 /// `image/tiff-fx`
 ///
-/// Reference: \[RFC3950\]
+/// Reference: \[RFC 3950\]
 pub const TIFF_FX: Mime = Mime {
     ttype: "image",
     subtype: "tiff-fx",
@@ -404,6 +430,22 @@ pub const VND_ADOBE_PHOTOSHOP: Mime = Mime {
 pub const VND_AIRZIP_ACCELERATOR_AZV: Mime = Mime {
     ttype: "image",
     subtype: "vnd.airzip.accelerator.azv",
+};
+
+/// `image/vnd.blockfact.facti`
+///
+/// Reference: \[Egbert\_von\_Frankenberg\]
+pub const VND_BLOCKFACT_FACTI: Mime = Mime {
+    ttype: "image",
+    subtype: "vnd.blockfact.facti",
+};
+
+/// `image/vnd.clip`
+///
+/// Reference: \[Ryo\_Inaba\]
+pub const VND_CLIP: Mime = Mime {
+    ttype: "image",
+    subtype: "vnd.clip",
 };
 
 /// `image/vnd.cns.inf2`
@@ -448,10 +490,18 @@ pub const VND_DXF: Mime = Mime {
 
 /// `image/vnd.dvb.subtitle`
 ///
-/// Reference: \[Peter\_Siebert\]\[Michael\_Lagally\]
+/// Reference: \[Peter\_Siebert\]; \[Michael\_Lagally\]
 pub const VND_DVB_SUBTITLE: Mime = Mime {
     ttype: "image",
     subtype: "vnd.dvb.subtitle",
+};
+
+/// `image/vnd.fabrictd.fraw`
+///
+/// Reference: \[Fabrizio\_Piovano\]
+pub const VND_FABRICTD_FRAW: Mime = Mime {
+    ttype: "image",
+    subtype: "vnd.fabrictd.fraw",
 };
 
 /// `image/vnd.fastbidsheet`
@@ -502,6 +552,14 @@ pub const VND_GLOBALGRAPHICS_PGB: Mime = Mime {
     subtype: "vnd.globalgraphics.pgb",
 };
 
+/// `image/vnd.imgformats.ssimf`
+///
+/// Reference: \[Ahmad\_NoorMohammed\_Athania\]
+pub const VND_IMGFORMATS_SSIMF: Mime = Mime {
+    ttype: "image",
+    subtype: "vnd.imgformats.ssimf",
+};
+
 /// `image/vnd.microsoft.icon`
 ///
 /// Reference: \[Simon\_Butcher\]
@@ -544,7 +602,7 @@ pub const VND_NET_FPX: Mime = Mime {
 
 /// `image/vnd.pco.b16`
 ///
-/// Reference: \[PCO\_AG\]\[Jan\_Zeman\]
+/// Reference: \[PCO\_AG\]; \[Jan\_Zeman\]
 pub const VND_PCO_B16: Mime = Mime {
     ttype: "image",
     subtype: "vnd.pco.b16",
@@ -552,7 +610,7 @@ pub const VND_PCO_B16: Mime = Mime {
 
 /// `image/vnd.radiance`
 ///
-/// Reference: \[Randolph\_Fritz\]\[Greg\_Ward\]
+/// Reference: \[Randolph\_Fritz\]; \[Greg\_Ward\]
 pub const VND_RADIANCE: Mime = Mime {
     ttype: "image",
     subtype: "vnd.radiance",
@@ -572,6 +630,14 @@ pub const VND_SEALED_PNG: Mime = Mime {
 pub const VND_SEALEDMEDIA_SOFTSEAL_GIF: Mime = Mime {
     ttype: "image",
     subtype: "vnd.sealedmedia.softseal.gif",
+};
+
+/// `image/vnd.sld`
+///
+/// Reference: \[Gareth\_Davidson\]
+pub const VND_SLD: Mime = Mime {
+    ttype: "image",
+    subtype: "vnd.sld",
 };
 
 /// `image/vnd.sealedmedia.softseal.jpg`
@@ -632,7 +698,7 @@ pub const VND_ZBRUSH_PCX: Mime = Mime {
 
 /// `image/webp`
 ///
-/// Reference: \[RFC-zern-webp-15\]
+/// Reference: \[RFC 9649\]
 pub const WEBP: Mime = Mime {
     ttype: "image",
     subtype: "webp",
@@ -640,7 +706,7 @@ pub const WEBP: Mime = Mime {
 
 /// `image/wmf`
 ///
-/// Reference: \[RFC7903\]
+/// Reference: \[RFC 7903\]
 pub const WMF: Mime = Mime {
     ttype: "image",
     subtype: "wmf",
@@ -650,7 +716,7 @@ pub const WMF: Mime = Mime {
 ///
 /// x-emf - DEPRECATED in favor of image/emf
 ///
-/// Reference: \[RFC7903\]
+/// Reference: \[RFC 7903\]
 pub const X_EMF: Mime = Mime {
     ttype: "image",
     subtype: "x-emf",
@@ -660,7 +726,7 @@ pub const X_EMF: Mime = Mime {
 ///
 /// x-wmf - DEPRECATED in favor of image/wmf
 ///
-/// Reference: \[RFC7903\]
+/// Reference: \[RFC 7903\]
 pub const X_WMF: Mime = Mime {
     ttype: "image",
     subtype: "x-wmf",
