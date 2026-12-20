@@ -1,0 +1,118 @@
+name: update-media-types
+
+# Every week, downloads IANA's media types registry and regenerates src/ from
+# it (`cargo xtask update`: docs/development.md's "The media types"). If
+# anything changed, it pushes the result to the branch update-media-types and
+# opens a pull request, or updates the open one, with auto-merge on: once the
+# checks pass, GitHub merges it, and ci.yml's release jobs release it.
+#
+# The run fails, changing nothing, if IANA can't be reached, lists a new
+# top-level type, or no longer has a media type, as removing its constant is a
+# breaking change. A failed scheduled run is emailed to whoever last changed the
+# schedule.
+
+on:
+  schedule:
+    - cron: "30 5 * * 1" # Mondays, 05:30 UTC
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
+
+# As in ci.yml.
+env:
+  CARGO_INCREMENTAL: 0
+  CARGO_TERM_COLOR: always
+  RUSTUP_PERMIT_COPY_RENAME: 1
+  BRANCH: update-media-types
+
+jobs:
+  update:
+    name: Update media types
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Install Rust
+        run: rustup toolchain install --no-self-update
+
+      # Its summary, the media types added and removed, is the pull request's
+      # description.
+      - name: cargo xtask update
+        run: |
+          cargo xtask update > "$RUNNER_TEMP/summary.md"
+          tee --append "$GITHUB_STEP_SUMMARY" < "$RUNNER_TEMP/summary.md"
+
+      # Nothing to do if the registry hasn't changed, or if the open pull
+      # request already has exactly this change on the current master.
+      - name: Look for changes
+        id: changes
+        run: |
+          git add --all -- assets src
+          if git diff --cached --quiet; then
+            echo "IANA's registry hasn't changed"
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          elif git fetch --quiet origin "$BRANCH" 2>/dev/null \
+            && [ "$(git write-tree)" = "$(git rev-parse 'FETCH_HEAD^{tree}')" ] \
+            && [ "$(git rev-parse FETCH_HEAD^)" = "$(git rev-parse HEAD)" ]; then
+            echo "The branch $BRANCH already has these changes"
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git diff --cached --stat
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      # With the repository's GitHub App token (secrets BOT_CLIENT_ID and
+      # BOT_PRIVATE_KEY), not GITHUB_TOKEN: GitHub starts no workflows for a
+      # push made with GITHUB_TOKEN, so the pull request would get no checks
+      # and could never merge, and its merge wouldn't run ci.yml to release it.
+      - name: Get a GitHub App token
+        id: app-token
+        if: steps.changes.outputs.changed == 'true'
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        with:
+          client-id: ${{ secrets.BOT_CLIENT_ID }}
+          private-key: ${{ secrets.BOT_PRIVATE_KEY }}
+          permission-contents: write
+          permission-pull-requests: write
+
+      # A feat commit, so release-plz releases it (release_commits in
+      # release-plz.toml), made by the App's bot account. Force-pushed: the
+      # branch is always one commit on the current master. Rebase: the only
+      # merge method the master ruleset allows.
+      - name: Push and open the pull request
+        if: steps.changes.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+          APP_SLUG: ${{ steps.app-token.outputs.app-slug }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          bot="${APP_SLUG}[bot]"
+          bot_id="$(gh api "/users/${bot}" --jq .id)"
+          git config user.name "$bot"
+          git config user.email "${bot_id}+${bot}@users.noreply.github.com"
+          title="feat: update the media types from IANA's registry"
+          git commit --quiet --message "$title" --message "$(head -n 1 "$RUNNER_TEMP/summary.md")"
+
+          gh auth setup-git
+          git push --force origin "HEAD:refs/heads/$BRANCH"
+
+          body="$RUNNER_TEMP/body.md"
+          {
+            echo "IANA's [media types registry](https://www.iana.org/assignments/media-types/media-types.xhtml) has changed, from \`cargo xtask update\` in [this run]($RUN_URL)."
+            echo
+            head -c 60000 "$RUNNER_TEMP/summary.md"
+          } > "$body"
+          pr="$(gh pr list --head "$BRANCH" --base master --state open --json url --jq '.[0].url // empty')"
+          if [ -z "$pr" ]; then
+            pr="$(gh pr create --head "$BRANCH" --base master --title "$title" --body-file "$body")"
+          else
+            gh pr edit "$pr" --title "$title" --body-file "$body"
+          fi
+          gh pr merge --auto --rebase "$pr"
