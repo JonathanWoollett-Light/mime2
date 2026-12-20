@@ -26,6 +26,7 @@ extern crate alloc;
 mod lookup;
 
 pub mod application;
+pub mod audio;
 pub mod font;
 pub mod haptics;
 pub mod image;
