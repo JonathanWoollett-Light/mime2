@@ -8,7 +8,7 @@ use crate::Mime;
 
 /// `haptics/ivs`
 ///
-/// Reference: \[RFC-ietf-mediaman-haptics-05\]
+/// Reference: \[RFC 9695\]
 pub const IVS: Mime = Mime {
     ttype: "haptics",
     subtype: "ivs",
@@ -16,7 +16,7 @@ pub const IVS: Mime = Mime {
 
 /// `haptics/hjif`
 ///
-/// Reference: \[RFC-ietf-mediaman-haptics-05\]
+/// Reference: \[RFC 9695\]
 pub const HJIF: Mime = Mime {
     ttype: "haptics",
     subtype: "hjif",
@@ -24,7 +24,7 @@ pub const HJIF: Mime = Mime {
 
 /// `haptics/hmpg`
 ///
-/// Reference: \[RFC-ietf-mediaman-haptics-05\]
+/// Reference: \[RFC 9695\]; \[RFC 9993\]
 pub const HMPG: Mime = Mime {
     ttype: "haptics",
     subtype: "hmpg",

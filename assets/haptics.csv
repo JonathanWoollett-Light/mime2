@@ -1,4 +1,4 @@
 Name,Template,Reference
-ivs,haptics/ivs,[RFC-ietf-mediaman-haptics-05]
-hjif,haptics/hjif,[RFC-ietf-mediaman-haptics-05]
-hmpg,haptics/hmpg,[RFC-ietf-mediaman-haptics-05]
+ivs,haptics/ivs,[RFC 9695]
+hjif,haptics/hjif,[RFC 9695]
+hmpg,haptics/hmpg,[RFC 9695]; [RFC 9993]
