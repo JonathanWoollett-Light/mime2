@@ -63,6 +63,12 @@ jobs:
       - name: cargo test
         run: cargo test --workspace --locked --all-features
 
+      # mime2 is no_std: it builds for a target with no standard library.
+      - name: cargo build (no_std)
+        run: |
+          rustup target add thumbv7em-none-eabihf
+          cargo build --locked --target thumbv7em-none-eabihf
+
       # src/ is what `cargo xtask generate` writes from assets/, so neither a
       # hand edit nor a change to the generator can leave them out of step.
       - name: src/ is generated from assets/

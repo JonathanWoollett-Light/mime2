@@ -3,13 +3,14 @@ name = "mime2"
 version = "0.1.8"
 edition = "2021"
 # The oldest Rust that builds mime2, checked by the MSRV job in ci.yml: the
-# oldest whose Cargo reads Cargo.lock's version 4.
-rust-version = "1.78"
+# first with core::error::Error, for no_std.
+rust-version = "1.81"
 description = "MIME types that are up to date."
 license = "Apache-2.0"
 
 repository = "https://github.com/JonathanWoollett-Light/mime2"
 keywords = ["mime", "media-extensions", "media-types"]
+categories = ["no-std", "no-std::no-alloc", "web-programming"]
 documentation = "https://docs.rs/mime2/"
 readme = "./README.md"
 # Read on GitHub, not needed to build or test: the development guide, the
