@@ -11,7 +11,6 @@ use crate::Mime;
 /// Reference: \[RFC 9292\]
 pub const BHTTP: Mime = Mime {
     essence: "message/bhttp",
-    slash: 7,
 };
 
 /// `message/CPIM`
@@ -19,7 +18,6 @@ pub const BHTTP: Mime = Mime {
 /// Reference: \[RFC 3862\]
 pub const CPIM: Mime = Mime {
     essence: "message/CPIM",
-    slash: 7,
 };
 
 /// `message/delivery-status`
@@ -27,7 +25,6 @@ pub const CPIM: Mime = Mime {
 /// Reference: \[RFC 1894\]
 pub const DELIVERY_STATUS: Mime = Mime {
     essence: "message/delivery-status",
-    slash: 7,
 };
 
 /// `message/disposition-notification`
@@ -35,7 +32,6 @@ pub const DELIVERY_STATUS: Mime = Mime {
 /// Reference: \[RFC 8098\]
 pub const DISPOSITION_NOTIFICATION: Mime = Mime {
     essence: "message/disposition-notification",
-    slash: 7,
 };
 
 /// `message/example`
@@ -43,7 +39,6 @@ pub const DISPOSITION_NOTIFICATION: Mime = Mime {
 /// Reference: \[RFC 4735\]
 pub const EXAMPLE: Mime = Mime {
     essence: "message/example",
-    slash: 7,
 };
 
 /// `message/external-body`
@@ -51,7 +46,6 @@ pub const EXAMPLE: Mime = Mime {
 /// Reference: \[RFC 2045\]; \[RFC 2046\]
 pub const EXTERNAL_BODY: Mime = Mime {
     essence: "message/external-body",
-    slash: 7,
 };
 
 /// `message/feedback-report`
@@ -59,7 +53,6 @@ pub const EXTERNAL_BODY: Mime = Mime {
 /// Reference: \[RFC 5965\]
 pub const FEEDBACK_REPORT: Mime = Mime {
     essence: "message/feedback-report",
-    slash: 7,
 };
 
 /// `message/global`
@@ -67,7 +60,6 @@ pub const FEEDBACK_REPORT: Mime = Mime {
 /// Reference: \[RFC 6532\]
 pub const GLOBAL: Mime = Mime {
     essence: "message/global",
-    slash: 7,
 };
 
 /// `message/global-delivery-status`
@@ -75,7 +67,6 @@ pub const GLOBAL: Mime = Mime {
 /// Reference: \[RFC 6533\]
 pub const GLOBAL_DELIVERY_STATUS: Mime = Mime {
     essence: "message/global-delivery-status",
-    slash: 7,
 };
 
 /// `message/global-disposition-notification`
@@ -83,7 +74,6 @@ pub const GLOBAL_DELIVERY_STATUS: Mime = Mime {
 /// Reference: \[RFC 6533\]
 pub const GLOBAL_DISPOSITION_NOTIFICATION: Mime = Mime {
     essence: "message/global-disposition-notification",
-    slash: 7,
 };
 
 /// `message/global-headers`
@@ -91,7 +81,6 @@ pub const GLOBAL_DISPOSITION_NOTIFICATION: Mime = Mime {
 /// Reference: \[RFC 6533\]
 pub const GLOBAL_HEADERS: Mime = Mime {
     essence: "message/global-headers",
-    slash: 7,
 };
 
 /// `message/http`
@@ -99,7 +88,6 @@ pub const GLOBAL_HEADERS: Mime = Mime {
 /// Reference: \[RFC 9112\]
 pub const HTTP: Mime = Mime {
     essence: "message/http",
-    slash: 7,
 };
 
 /// `message/imdn+xml`
@@ -107,7 +95,6 @@ pub const HTTP: Mime = Mime {
 /// Reference: \[RFC 5438\]
 pub const IMDN_XML: Mime = Mime {
     essence: "message/imdn+xml",
-    slash: 7,
 };
 
 /// `message/mls`
@@ -115,7 +102,6 @@ pub const IMDN_XML: Mime = Mime {
 /// Reference: \[RFC 9420\]
 pub const MLS: Mime = Mime {
     essence: "message/mls",
-    slash: 7,
 };
 
 /// `message/news`
@@ -125,7 +111,6 @@ pub const MLS: Mime = Mime {
 /// Reference: \[RFC 5537\]; \[Henry\_Spencer\]
 pub const NEWS: Mime = Mime {
     essence: "message/news",
-    slash: 7,
 };
 
 /// `message/ohttp-chunked-req`
@@ -133,7 +118,6 @@ pub const NEWS: Mime = Mime {
 /// Reference: \[RFC-ietf-ohai-chunked-ohttp-08\]
 pub const OHTTP_CHUNKED_REQ: Mime = Mime {
     essence: "message/ohttp-chunked-req",
-    slash: 7,
 };
 
 /// `message/ohttp-chunked-res`
@@ -141,7 +125,6 @@ pub const OHTTP_CHUNKED_REQ: Mime = Mime {
 /// Reference: \[RFC-ietf-ohai-chunked-ohttp-08\]
 pub const OHTTP_CHUNKED_RES: Mime = Mime {
     essence: "message/ohttp-chunked-res",
-    slash: 7,
 };
 
 /// `message/ohttp-req`
@@ -149,7 +132,6 @@ pub const OHTTP_CHUNKED_RES: Mime = Mime {
 /// Reference: \[RFC 9458\]
 pub const OHTTP_REQ: Mime = Mime {
     essence: "message/ohttp-req",
-    slash: 7,
 };
 
 /// `message/ohttp-res`
@@ -157,7 +139,6 @@ pub const OHTTP_REQ: Mime = Mime {
 /// Reference: \[RFC 9458\]
 pub const OHTTP_RES: Mime = Mime {
     essence: "message/ohttp-res",
-    slash: 7,
 };
 
 /// `message/partial`
@@ -165,7 +146,6 @@ pub const OHTTP_RES: Mime = Mime {
 /// Reference: \[RFC 2045\]; \[RFC 2046\]
 pub const PARTIAL: Mime = Mime {
     essence: "message/partial",
-    slash: 7,
 };
 
 /// `message/rfc822`
@@ -173,7 +153,6 @@ pub const PARTIAL: Mime = Mime {
 /// Reference: \[RFC 2045\]; \[RFC 2046\]
 pub const RFC822: Mime = Mime {
     essence: "message/rfc822",
-    slash: 7,
 };
 
 /// `message/s-http`
@@ -183,7 +162,6 @@ pub const RFC822: Mime = Mime {
 /// Reference: \[RFC 2660\]; \[Status change of HTTP experiments to Historic\]
 pub const S_HTTP: Mime = Mime {
     essence: "message/s-http",
-    slash: 7,
 };
 
 /// `message/sip`
@@ -191,7 +169,6 @@ pub const S_HTTP: Mime = Mime {
 /// Reference: \[RFC 3261\]
 pub const SIP: Mime = Mime {
     essence: "message/sip",
-    slash: 7,
 };
 
 /// `message/sipfrag`
@@ -199,7 +176,6 @@ pub const SIP: Mime = Mime {
 /// Reference: \[RFC 3420\]
 pub const SIPFRAG: Mime = Mime {
     essence: "message/sipfrag",
-    slash: 7,
 };
 
 /// `message/tracking-status`
@@ -207,7 +183,6 @@ pub const SIPFRAG: Mime = Mime {
 /// Reference: \[RFC 3886\]
 pub const TRACKING_STATUS: Mime = Mime {
     essence: "message/tracking-status",
-    slash: 7,
 };
 
 /// `message/vnd.si.simp`
@@ -217,7 +192,6 @@ pub const TRACKING_STATUS: Mime = Mime {
 /// Reference: \[Nicholas\_Parks\_Young\]
 pub const VND_SI_SIMP: Mime = Mime {
     essence: "message/vnd.si.simp",
-    slash: 7,
 };
 
 /// `message/vnd.wfa.wsc`
@@ -225,5 +199,4 @@ pub const VND_SI_SIMP: Mime = Mime {
 /// Reference: \[Mick\_Conley\]
 pub const VND_WFA_WSC: Mime = Mime {
     essence: "message/vnd.wfa.wsc",
-    slash: 7,
 };

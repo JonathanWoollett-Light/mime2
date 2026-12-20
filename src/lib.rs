@@ -87,9 +87,10 @@ pub mod video;
 #[derive(Clone, Copy, PartialEq, Eq, Hash)]
 pub struct Mime {
     /// `type/subtype`: two valid names (RFC 6838's restricted-name) joined by
-    /// a `/`, at `slash`.
+    /// a `/`. Just the string, so a `Mime` is the size of a `&str`: `type_` and
+    /// `subtype` find the `/`, which is at most 127 bytes in, and in the
+    /// registry 11.
     essence: &'static str,
-    slash: usize,
 }
 
 /// Whether `bytes` is an RFC 6838 restricted-name: up to 127 letters, digits
@@ -156,7 +157,7 @@ impl Mime {
         let (ttype, rest) = bytes.split_at(slash);
         let (_, subtype) = rest.split_at(1);
         if is_name(ttype) && is_name(subtype) {
-            Ok(Mime { essence, slash })
+            Ok(Mime { essence })
         } else {
             Err(ParseMimeError)
         }
@@ -181,17 +182,27 @@ impl Mime {
         }
     }
 
+    /// Where the `/` is.
+    const fn slash(&self) -> usize {
+        let bytes = self.essence.as_bytes();
+        let mut slash = 0;
+        while bytes[slash] != b'/' {
+            slash += 1;
+        }
+        slash
+    }
+
     /// The type, such as `text` in `text/plain`.
     #[must_use]
     pub const fn type_(&self) -> &'static str {
-        ascii(self.essence.as_bytes().split_at(self.slash).0)
+        ascii(self.essence.as_bytes().split_at(self.slash()).0)
     }
 
     /// The subtype, such as `plain` in `text/plain`, or `svg+xml` in
     /// `image/svg+xml`, with its suffix.
     #[must_use]
     pub const fn subtype(&self) -> &'static str {
-        ascii(self.essence.as_bytes().split_at(self.slash + 1).1)
+        ascii(self.essence.as_bytes().split_at(self.slash() + 1).1)
     }
 
     /// The structured syntax suffix, such as `xml` in `image/svg+xml`: what
@@ -228,12 +239,38 @@ impl Mime {
     }
 }
 
-/// The registry's media type `essence`, ignoring case.
+/// FNV-1a of `bytes`, ASCII-lowercased: the generator has the same function.
+fn hash(bytes: &[u8]) -> u64 {
+    let mut hash: u64 = 0xcbf2_9ce4_8422_2325;
+    for &byte in bytes {
+        hash ^= u64::from(byte.to_ascii_lowercase());
+        hash = hash.wrapping_mul(0x0100_0000_01b3);
+    }
+    hash
+}
+
+/// splitmix64's finaliser, as in the generator.
+const fn mix(mut x: u64) -> u64 {
+    x = (x ^ (x >> 30)).wrapping_mul(0xbf58_476d_1ce4_e5b9);
+    x = (x ^ (x >> 27)).wrapping_mul(0x94d0_49bb_1331_11eb);
+    x ^ (x >> 31)
+}
+
+/// The registry's media type `essence`, ignoring case, by the perfect hash
+/// the generator made of [`ALL`]: the hash's upper half picks a bucket, whose
+/// displacement picks the slot of the only media type `essence` can be. It
+/// reads `essence` twice, to hash and compare, whatever the registry's size.
+// The bucket and slot are below their tables' lengths, so the casts lose
+// nothing.
+#[allow(clippy::cast_possible_truncation)]
 fn find(essence: &str) -> Option<Mime> {
-    let index = ALL
-        .binary_search_by(|mime| cmp_ignore_case(mime.essence, essence))
-        .ok()?;
-    Some(ALL[index])
+    let hash = hash(essence.as_bytes());
+    let displacement = registry::DISPLACEMENTS[((hash >> 32) % registry::BUCKETS) as usize];
+    let mask = registry::SLOTS.len() as u64 - 1;
+    let slot = registry::SLOTS[(mix(hash ^ u64::from(displacement)) & mask) as usize];
+    // An empty slot is u16::MAX, past ALL's end.
+    let mime = *ALL.get(usize::from(slot))?;
+    mime.essence.eq_ignore_ascii_case(essence).then_some(mime)
 }
 
 impl fmt::Display for Mime {
@@ -360,6 +397,7 @@ mod tests {
         assert_eq!(Mime::from_str("Text/PLAIN"), Ok(crate::text::PLAIN));
         assert_eq!(Mime::from_str("audio/amr"), Ok(crate::audio::AMR));
         for invalid in [
+            "",
             "text",
             "text/",
             "/plain",
@@ -379,6 +417,15 @@ mod tests {
         ] {
             assert_eq!(Mime::new(invalid), Err(ParseMimeError), "{invalid}");
         }
+    }
+
+    #[test]
+    fn size() {
+        assert_eq!(core::mem::size_of::<Mime>(), core::mem::size_of::<&str>());
+        assert_eq!(
+            core::mem::size_of::<Option<Mime>>(),
+            core::mem::size_of::<&str>()
+        );
     }
 
     #[test]

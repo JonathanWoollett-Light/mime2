@@ -11,7 +11,6 @@ use crate::Mime;
 /// Reference: \[RFC 8081\]
 pub const COLLECTION: Mime = Mime {
     essence: "font/collection",
-    slash: 4,
 };
 
 /// `font/otf`
@@ -19,7 +18,6 @@ pub const COLLECTION: Mime = Mime {
 /// Reference: \[RFC 8081\]
 pub const OTF: Mime = Mime {
     essence: "font/otf",
-    slash: 4,
 };
 
 /// `font/sfnt`
@@ -27,7 +25,6 @@ pub const OTF: Mime = Mime {
 /// Reference: \[RFC 8081\]
 pub const SFNT: Mime = Mime {
     essence: "font/sfnt",
-    slash: 4,
 };
 
 /// `font/ttf`
@@ -35,7 +32,6 @@ pub const SFNT: Mime = Mime {
 /// Reference: \[RFC 8081\]
 pub const TTF: Mime = Mime {
     essence: "font/ttf",
-    slash: 4,
 };
 
 /// `font/woff`
@@ -43,7 +39,6 @@ pub const TTF: Mime = Mime {
 /// Reference: \[RFC 8081\]
 pub const WOFF: Mime = Mime {
     essence: "font/woff",
-    slash: 4,
 };
 
 /// `font/woff2`
@@ -51,5 +46,4 @@ pub const WOFF: Mime = Mime {
 /// Reference: \[RFC 8081\]
 pub const WOFF2: Mime = Mime {
     essence: "font/woff2",
-    slash: 4,
 };

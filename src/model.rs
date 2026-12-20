@@ -11,7 +11,6 @@ use crate::Mime;
 /// Reference: \[http://www.3mf.io/specification\]; \[\_3MF\]; \[Michael\_Sweet\]
 pub const _3MF: Mime = Mime {
     essence: "model/3mf",
-    slash: 5,
 };
 
 /// `model/e57`
@@ -19,7 +18,6 @@ pub const _3MF: Mime = Mime {
 /// Reference: \[ASTM\]
 pub const E57: Mime = Mime {
     essence: "model/e57",
-    slash: 5,
 };
 
 /// `model/example`
@@ -27,7 +25,6 @@ pub const E57: Mime = Mime {
 /// Reference: \[RFC 4735\]
 pub const EXAMPLE: Mime = Mime {
     essence: "model/example",
-    slash: 5,
 };
 
 /// `model/gltf-binary`
@@ -35,7 +32,6 @@ pub const EXAMPLE: Mime = Mime {
 /// Reference: \[Khronos\]; \[Saurabh\_Bhatia\]
 pub const GLTF_BINARY: Mime = Mime {
     essence: "model/gltf-binary",
-    slash: 5,
 };
 
 /// `model/gltf+json`
@@ -43,7 +39,6 @@ pub const GLTF_BINARY: Mime = Mime {
 /// Reference: \[Khronos\]; \[Uli\_Klumpp\]
 pub const GLTF_JSON: Mime = Mime {
     essence: "model/gltf+json",
-    slash: 5,
 };
 
 /// `model/JT`
@@ -51,7 +46,6 @@ pub const GLTF_JSON: Mime = Mime {
 /// Reference: \[ISO-TC\_184-SC\_4\]; \[Michael\_Zink\]
 pub const JT: Mime = Mime {
     essence: "model/JT",
-    slash: 5,
 };
 
 /// `model/iges`
@@ -59,7 +53,6 @@ pub const JT: Mime = Mime {
 /// Reference: \[Curtis\_Parks\]
 pub const IGES: Mime = Mime {
     essence: "model/iges",
-    slash: 5,
 };
 
 /// `model/mesh`
@@ -67,7 +60,6 @@ pub const IGES: Mime = Mime {
 /// Reference: \[RFC 2077\]
 pub const MESH: Mime = Mime {
     essence: "model/mesh",
-    slash: 5,
 };
 
 /// `model/mtl`
@@ -75,7 +67,6 @@ pub const MESH: Mime = Mime {
 /// Reference: \[DICOM\_Standard\_Committee\]; \[DICOM\_WG\_17\]; \[Carolyn\_Hull\]
 pub const MTL: Mime = Mime {
     essence: "model/mtl",
-    slash: 5,
 };
 
 /// `model/obj`
@@ -83,7 +74,6 @@ pub const MTL: Mime = Mime {
 /// Reference: \[DICOM\_Standard\_Committee\]; \[DICOM\_WG\_17\]; \[Carolyn\_Hull\]
 pub const OBJ: Mime = Mime {
     essence: "model/obj",
-    slash: 5,
 };
 
 /// `model/prc`
@@ -91,7 +81,6 @@ pub const OBJ: Mime = Mime {
 /// Reference: \[ISO-TC\_171-SC\_2\]; \[Betsy\_Fanning\]
 pub const PRC: Mime = Mime {
     essence: "model/prc",
-    slash: 5,
 };
 
 /// `model/step`
@@ -99,7 +88,6 @@ pub const PRC: Mime = Mime {
 /// Reference: \[ISO-TC\_184-SC\_4\]; \[Dana\_Tripp\]
 pub const STEP: Mime = Mime {
     essence: "model/step",
-    slash: 5,
 };
 
 /// `model/step+xml`
@@ -107,7 +95,6 @@ pub const STEP: Mime = Mime {
 /// Reference: \[ISO-TC\_184-SC\_4\]; \[Dana\_Tripp\]
 pub const STEP_XML: Mime = Mime {
     essence: "model/step+xml",
-    slash: 5,
 };
 
 /// `model/step+zip`
@@ -115,7 +102,6 @@ pub const STEP_XML: Mime = Mime {
 /// Reference: \[ISO-TC\_184-SC\_4\]; \[Dana\_Tripp\]
 pub const STEP_ZIP: Mime = Mime {
     essence: "model/step+zip",
-    slash: 5,
 };
 
 /// `model/step-xml+zip`
@@ -123,7 +109,6 @@ pub const STEP_ZIP: Mime = Mime {
 /// Reference: \[ISO-TC\_184-SC\_4\]; \[Dana\_Tripp\]
 pub const STEP_XML_ZIP: Mime = Mime {
     essence: "model/step-xml+zip",
-    slash: 5,
 };
 
 /// `model/stl`
@@ -131,7 +116,6 @@ pub const STEP_XML_ZIP: Mime = Mime {
 /// Reference: \[DICOM\_Standard\_Committee\]; \[DICOM\_WG\_17\]; \[Carolyn\_Hull\]
 pub const STL: Mime = Mime {
     essence: "model/stl",
-    slash: 5,
 };
 
 /// `model/u3d`
@@ -139,7 +123,6 @@ pub const STL: Mime = Mime {
 /// Reference: \[PDF\_Association\]; \[Peter\_Wyatt\]
 pub const U3D: Mime = Mime {
     essence: "model/u3d",
-    slash: 5,
 };
 
 /// `model/vnd.bary`
@@ -147,7 +130,6 @@ pub const U3D: Mime = Mime {
 /// Reference: \[Displaced\_Micro-Mesh\_SDK\_Support\]
 pub const VND_BARY: Mime = Mime {
     essence: "model/vnd.bary",
-    slash: 5,
 };
 
 /// `model/vnd.cld`
@@ -155,7 +137,6 @@ pub const VND_BARY: Mime = Mime {
 /// Reference: \[Robert\_Monaghan\]
 pub const VND_CLD: Mime = Mime {
     essence: "model/vnd.cld",
-    slash: 5,
 };
 
 /// `model/vnd.collada+xml`
@@ -163,7 +144,6 @@ pub const VND_CLD: Mime = Mime {
 /// Reference: \[James\_Riordon\]
 pub const VND_COLLADA_XML: Mime = Mime {
     essence: "model/vnd.collada+xml",
-    slash: 5,
 };
 
 /// `model/vnd.dwf`
@@ -171,7 +151,6 @@ pub const VND_COLLADA_XML: Mime = Mime {
 /// Reference: \[Jason\_Pratt\]
 pub const VND_DWF: Mime = Mime {
     essence: "model/vnd.dwf",
-    slash: 5,
 };
 
 /// `model/vnd.flatland.3dml`
@@ -179,7 +158,6 @@ pub const VND_DWF: Mime = Mime {
 /// Reference: \[Michael\_Powers\]
 pub const VND_FLATLAND_3DML: Mime = Mime {
     essence: "model/vnd.flatland.3dml",
-    slash: 5,
 };
 
 /// `model/vnd.gdl`
@@ -187,7 +165,6 @@ pub const VND_FLATLAND_3DML: Mime = Mime {
 /// Reference: \[Attila\_Babits\]
 pub const VND_GDL: Mime = Mime {
     essence: "model/vnd.gdl",
-    slash: 5,
 };
 
 /// `model/vnd.godot.scene.binary`
@@ -195,7 +172,6 @@ pub const VND_GDL: Mime = Mime {
 /// Reference: \[Godot\_Foundation\]
 pub const VND_GODOT_SCENE_BINARY: Mime = Mime {
     essence: "model/vnd.godot.scene.binary",
-    slash: 5,
 };
 
 /// `model/vnd.godot.scene.text`
@@ -203,7 +179,6 @@ pub const VND_GODOT_SCENE_BINARY: Mime = Mime {
 /// Reference: \[Godot\_Foundation\]
 pub const VND_GODOT_SCENE_TEXT: Mime = Mime {
     essence: "model/vnd.godot.scene.text",
-    slash: 5,
 };
 
 /// `model/vnd.gs-gdl`
@@ -211,7 +186,6 @@ pub const VND_GODOT_SCENE_TEXT: Mime = Mime {
 /// Reference: \[Attila\_Babits\]
 pub const VND_GS_GDL: Mime = Mime {
     essence: "model/vnd.gs-gdl",
-    slash: 5,
 };
 
 /// `model/vnd.gtw`
@@ -219,7 +193,6 @@ pub const VND_GS_GDL: Mime = Mime {
 /// Reference: \[Yutaka\_Ozaki\]
 pub const VND_GTW: Mime = Mime {
     essence: "model/vnd.gtw",
-    slash: 5,
 };
 
 /// `model/vnd.moml+xml`
@@ -227,7 +200,6 @@ pub const VND_GTW: Mime = Mime {
 /// Reference: \[Christopher\_Brooks\]
 pub const VND_MOML_XML: Mime = Mime {
     essence: "model/vnd.moml+xml",
-    slash: 5,
 };
 
 /// `model/vnd.mts`
@@ -235,7 +207,6 @@ pub const VND_MOML_XML: Mime = Mime {
 /// Reference: \[Boris\_Rabinovitch\]
 pub const VND_MTS: Mime = Mime {
     essence: "model/vnd.mts",
-    slash: 5,
 };
 
 /// `model/vnd.opengex`
@@ -243,7 +214,6 @@ pub const VND_MTS: Mime = Mime {
 /// Reference: \[Eric\_Lengyel\]
 pub const VND_OPENGEX: Mime = Mime {
     essence: "model/vnd.opengex",
-    slash: 5,
 };
 
 /// `model/vnd.parasolid.transmit.binary`
@@ -251,7 +221,6 @@ pub const VND_OPENGEX: Mime = Mime {
 /// Reference: \[Parasolid\]
 pub const VND_PARASOLID_TRANSMIT_BINARY: Mime = Mime {
     essence: "model/vnd.parasolid.transmit.binary",
-    slash: 5,
 };
 
 /// `model/vnd.parasolid.transmit.text`
@@ -259,7 +228,6 @@ pub const VND_PARASOLID_TRANSMIT_BINARY: Mime = Mime {
 /// Reference: \[Parasolid\]
 pub const VND_PARASOLID_TRANSMIT_TEXT: Mime = Mime {
     essence: "model/vnd.parasolid.transmit.text",
-    slash: 5,
 };
 
 /// `model/vnd.pygrassreal.py3s`
@@ -267,7 +235,6 @@ pub const VND_PARASOLID_TRANSMIT_TEXT: Mime = Mime {
 /// Reference: \[Prachaya\_Buapad\]
 pub const VND_PYGRASSREAL_PY3S: Mime = Mime {
     essence: "model/vnd.pygrassreal.py3s",
-    slash: 5,
 };
 
 /// `model/vnd.pygrassreal.py4s`
@@ -275,7 +242,6 @@ pub const VND_PYGRASSREAL_PY3S: Mime = Mime {
 /// Reference: \[Prachaya\_Buapad\]
 pub const VND_PYGRASSREAL_PY4S: Mime = Mime {
     essence: "model/vnd.pygrassreal.py4s",
-    slash: 5,
 };
 
 /// `model/vnd.pytha.pyox`
@@ -283,7 +249,6 @@ pub const VND_PYGRASSREAL_PY4S: Mime = Mime {
 /// Reference: \[Daniel\_Flassig\]
 pub const VND_PYTHA_PYOX: Mime = Mime {
     essence: "model/vnd.pytha.pyox",
-    slash: 5,
 };
 
 /// `model/vnd.rosette.annotated-data-model`
@@ -291,7 +256,6 @@ pub const VND_PYTHA_PYOX: Mime = Mime {
 /// Reference: \[Benson\_Margulies\]
 pub const VND_ROSETTE_ANNOTATED_DATA_MODEL: Mime = Mime {
     essence: "model/vnd.rosette.annotated-data-model",
-    slash: 5,
 };
 
 /// `model/vnd.sap.vds`
@@ -299,7 +263,6 @@ pub const VND_ROSETTE_ANNOTATED_DATA_MODEL: Mime = Mime {
 /// Reference: \[SAP\_SE\]; \[Igor\_Afanasyev\]
 pub const VND_SAP_VDS: Mime = Mime {
     essence: "model/vnd.sap.vds",
-    slash: 5,
 };
 
 /// `model/vnd.sdf3d.s3d`
@@ -307,7 +270,6 @@ pub const VND_SAP_VDS: Mime = Mime {
 /// Reference: \[ff6f8d68\]
 pub const VND_SDF3D_S3D: Mime = Mime {
     essence: "model/vnd.sdf3d.s3d",
-    slash: 5,
 };
 
 /// `model/vnd.usda`
@@ -315,7 +277,6 @@ pub const VND_SDF3D_S3D: Mime = Mime {
 /// Reference: \[Sebastian\_Grassia\]
 pub const VND_USDA: Mime = Mime {
     essence: "model/vnd.usda",
-    slash: 5,
 };
 
 /// `model/vnd.usdz+zip`
@@ -323,7 +284,6 @@ pub const VND_USDA: Mime = Mime {
 /// Reference: \[Sebastian\_Grassia\]
 pub const VND_USDZ_ZIP: Mime = Mime {
     essence: "model/vnd.usdz+zip",
-    slash: 5,
 };
 
 /// `model/vnd.valve.source.compiled-map`
@@ -331,7 +291,6 @@ pub const VND_USDZ_ZIP: Mime = Mime {
 /// Reference: \[Henrik\_Andersson\]
 pub const VND_VALVE_SOURCE_COMPILED_MAP: Mime = Mime {
     essence: "model/vnd.valve.source.compiled-map",
-    slash: 5,
 };
 
 /// `model/vnd.vtu`
@@ -339,7 +298,6 @@ pub const VND_VALVE_SOURCE_COMPILED_MAP: Mime = Mime {
 /// Reference: \[Boris\_Rabinovitch\]
 pub const VND_VTU: Mime = Mime {
     essence: "model/vnd.vtu",
-    slash: 5,
 };
 
 /// `model/vrml`
@@ -347,7 +305,6 @@ pub const VND_VTU: Mime = Mime {
 /// Reference: \[RFC 2077\]
 pub const VRML: Mime = Mime {
     essence: "model/vrml",
-    slash: 5,
 };
 
 /// `model/x3d-vrml`
@@ -355,7 +312,6 @@ pub const VRML: Mime = Mime {
 /// Reference: \[Web3D\]; \[Web3D\_X3D\]
 pub const X3D_VRML: Mime = Mime {
     essence: "model/x3d-vrml",
-    slash: 5,
 };
 
 /// `model/x3d+fastinfoset`
@@ -363,7 +319,6 @@ pub const X3D_VRML: Mime = Mime {
 /// Reference: \[Web3D\_X3D\]
 pub const X3D_FASTINFOSET: Mime = Mime {
     essence: "model/x3d+fastinfoset",
-    slash: 5,
 };
 
 /// `model/x3d+xml`
@@ -371,5 +326,4 @@ pub const X3D_FASTINFOSET: Mime = Mime {
 /// Reference: \[Web3D\]; \[Web3D\_X3D\]
 pub const X3D_XML: Mime = Mime {
     essence: "model/x3d+xml",
-    slash: 5,
 };

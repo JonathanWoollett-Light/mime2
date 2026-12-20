@@ -11,7 +11,6 @@ use crate::Mime;
 /// Reference: \[RFC 6015\]
 pub const _1D_INTERLEAVED_PARITYFEC: Mime = Mime {
     essence: "text/1d-interleaved-parityfec",
-    slash: 4,
 };
 
 /// `text/cache-manifest`
@@ -19,7 +18,6 @@ pub const _1D_INTERLEAVED_PARITYFEC: Mime = Mime {
 /// Reference: \[W3C\]; \[Robin\_Berjon\]
 pub const CACHE_MANIFEST: Mime = Mime {
     essence: "text/cache-manifest",
-    slash: 4,
 };
 
 /// `text/calendar`
@@ -27,7 +25,6 @@ pub const CACHE_MANIFEST: Mime = Mime {
 /// Reference: \[RFC 5545\]
 pub const CALENDAR: Mime = Mime {
     essence: "text/calendar",
-    slash: 4,
 };
 
 /// `text/cql`
@@ -35,7 +32,6 @@ pub const CALENDAR: Mime = Mime {
 /// Reference: \[HL7\]; \[Bryn\_Rhodes\]
 pub const CQL: Mime = Mime {
     essence: "text/cql",
-    slash: 4,
 };
 
 /// `text/cql-expression`
@@ -43,7 +39,6 @@ pub const CQL: Mime = Mime {
 /// Reference: \[HL7\]; \[Bryn\_Rhodes\]
 pub const CQL_EXPRESSION: Mime = Mime {
     essence: "text/cql-expression",
-    slash: 4,
 };
 
 /// `text/cql-identifier`
@@ -51,7 +46,6 @@ pub const CQL_EXPRESSION: Mime = Mime {
 /// Reference: \[HL7\]; \[Bryn\_Rhodes\]
 pub const CQL_IDENTIFIER: Mime = Mime {
     essence: "text/cql-identifier",
-    slash: 4,
 };
 
 /// `text/css`
@@ -59,7 +53,6 @@ pub const CQL_IDENTIFIER: Mime = Mime {
 /// Reference: \[W3C\]; \[https://www.w3.org/TR/css\]
 pub const CSS: Mime = Mime {
     essence: "text/css",
-    slash: 4,
 };
 
 /// `text/csv`
@@ -67,7 +60,6 @@ pub const CSS: Mime = Mime {
 /// Reference: \[RFC 4180\]; \[RFC 7111\]
 pub const CSV: Mime = Mime {
     essence: "text/csv",
-    slash: 4,
 };
 
 /// `text/csv-schema`
@@ -75,7 +67,6 @@ pub const CSV: Mime = Mime {
 /// Reference: \[National\_Archives\_UK\]; \[David\_Underdown\]
 pub const CSV_SCHEMA: Mime = Mime {
     essence: "text/csv-schema",
-    slash: 4,
 };
 
 /// `text/directory`
@@ -85,7 +76,6 @@ pub const CSV_SCHEMA: Mime = Mime {
 /// Reference: \[RFC 2425\]; \[RFC 6350\]
 pub const DIRECTORY: Mime = Mime {
     essence: "text/directory",
-    slash: 4,
 };
 
 /// `text/dns`
@@ -93,7 +83,6 @@ pub const DIRECTORY: Mime = Mime {
 /// Reference: \[RFC 4027\]
 pub const DNS: Mime = Mime {
     essence: "text/dns",
-    slash: 4,
 };
 
 /// `text/ecmascript`
@@ -103,7 +92,6 @@ pub const DNS: Mime = Mime {
 /// Reference: \[RFC 9239\]
 pub const ECMASCRIPT: Mime = Mime {
     essence: "text/ecmascript",
-    slash: 4,
 };
 
 /// `text/encaprtp`
@@ -111,7 +99,6 @@ pub const ECMASCRIPT: Mime = Mime {
 /// Reference: \[RFC 6849\]
 pub const ENCAPRTP: Mime = Mime {
     essence: "text/encaprtp",
-    slash: 4,
 };
 
 /// `text/enriched`
@@ -119,7 +106,6 @@ pub const ENCAPRTP: Mime = Mime {
 /// Reference: \[RFC 1896\]
 pub const ENRICHED: Mime = Mime {
     essence: "text/enriched",
-    slash: 4,
 };
 
 /// `text/example`
@@ -127,7 +113,6 @@ pub const ENRICHED: Mime = Mime {
 /// Reference: \[RFC 4735\]
 pub const EXAMPLE: Mime = Mime {
     essence: "text/example",
-    slash: 4,
 };
 
 /// `text/fhirpath`
@@ -135,7 +120,6 @@ pub const EXAMPLE: Mime = Mime {
 /// Reference: \[HL7\]; \[Bryn\_Rhodes\]
 pub const FHIRPATH: Mime = Mime {
     essence: "text/fhirpath",
-    slash: 4,
 };
 
 /// `text/flexfec`
@@ -143,7 +127,6 @@ pub const FHIRPATH: Mime = Mime {
 /// Reference: \[RFC 8627\]
 pub const FLEXFEC: Mime = Mime {
     essence: "text/flexfec",
-    slash: 4,
 };
 
 /// `text/fwdred`
@@ -151,7 +134,6 @@ pub const FLEXFEC: Mime = Mime {
 /// Reference: \[RFC 6354\]
 pub const FWDRED: Mime = Mime {
     essence: "text/fwdred",
-    slash: 4,
 };
 
 /// `text/gff3`
@@ -159,7 +141,6 @@ pub const FWDRED: Mime = Mime {
 /// Reference: \[Sequence\_Ontology\]
 pub const GFF3: Mime = Mime {
     essence: "text/gff3",
-    slash: 4,
 };
 
 /// `text/grammar-ref-list`
@@ -167,7 +148,6 @@ pub const GFF3: Mime = Mime {
 /// Reference: \[RFC 6787\]
 pub const GRAMMAR_REF_LIST: Mime = Mime {
     essence: "text/grammar-ref-list",
-    slash: 4,
 };
 
 /// `text/hl7v2`
@@ -175,7 +155,6 @@ pub const GRAMMAR_REF_LIST: Mime = Mime {
 /// Reference: \[HL7\]; \[Marc\_Duteau\]
 pub const HL7V2: Mime = Mime {
     essence: "text/hl7v2",
-    slash: 4,
 };
 
 /// `text/html`
@@ -183,7 +162,6 @@ pub const HL7V2: Mime = Mime {
 /// Reference: \[W3C\]; \[Robin\_Berjon\]
 pub const HTML: Mime = Mime {
     essence: "text/html",
-    slash: 4,
 };
 
 /// `text/javascript`
@@ -191,7 +169,6 @@ pub const HTML: Mime = Mime {
 /// Reference: \[RFC 9239\]
 pub const JAVASCRIPT: Mime = Mime {
     essence: "text/javascript",
-    slash: 4,
 };
 
 /// `text/jcr-cnd`
@@ -199,7 +176,6 @@ pub const JAVASCRIPT: Mime = Mime {
 /// Reference: \[Peeter\_Piegaze\]
 pub const JCR_CND: Mime = Mime {
     essence: "text/jcr-cnd",
-    slash: 4,
 };
 
 /// `text/markdown`
@@ -207,7 +183,6 @@ pub const JCR_CND: Mime = Mime {
 /// Reference: \[RFC 7763\]
 pub const MARKDOWN: Mime = Mime {
     essence: "text/markdown",
-    slash: 4,
 };
 
 /// `text/mizar`
@@ -215,23 +190,18 @@ pub const MARKDOWN: Mime = Mime {
 /// Reference: \[Jesse\_Alama\]
 pub const MIZAR: Mime = Mime {
     essence: "text/mizar",
-    slash: 4,
 };
 
 /// `text/n3`
 ///
 /// Reference: \[W3C\]; \[Eric\_Prudhommeaux\]
-pub const N3: Mime = Mime {
-    essence: "text/n3",
-    slash: 4,
-};
+pub const N3: Mime = Mime { essence: "text/n3" };
 
 /// `text/org`
 ///
 /// Reference: \[Org\_Mode\]; \[Jeffrey\_Gipson\]\[4\]
 pub const ORG: Mime = Mime {
     essence: "text/org",
-    slash: 4,
 };
 
 /// `text/parameters`
@@ -239,7 +209,6 @@ pub const ORG: Mime = Mime {
 /// Reference: \[RFC 7826\]
 pub const PARAMETERS: Mime = Mime {
     essence: "text/parameters",
-    slash: 4,
 };
 
 /// `text/parityfec`
@@ -247,7 +216,6 @@ pub const PARAMETERS: Mime = Mime {
 /// Reference: \[RFC 3009\]
 pub const PARITYFEC: Mime = Mime {
     essence: "text/parityfec",
-    slash: 4,
 };
 
 /// `text/plain`
@@ -255,7 +223,6 @@ pub const PARITYFEC: Mime = Mime {
 /// Reference: \[RFC 2046\]; \[RFC 3676\]; \[RFC 5147\]
 pub const PLAIN: Mime = Mime {
     essence: "text/plain",
-    slash: 4,
 };
 
 /// `text/provenance-notation`
@@ -263,7 +230,6 @@ pub const PLAIN: Mime = Mime {
 /// Reference: \[W3C\]; \[Ivan\_Herman\]
 pub const PROVENANCE_NOTATION: Mime = Mime {
     essence: "text/provenance-notation",
-    slash: 4,
 };
 
 /// `text/prs.fallenstein.rst`
@@ -271,7 +237,6 @@ pub const PROVENANCE_NOTATION: Mime = Mime {
 /// Reference: \[Benja\_Fallenstein\]
 pub const PRS_FALLENSTEIN_RST: Mime = Mime {
     essence: "text/prs.fallenstein.rst",
-    slash: 4,
 };
 
 /// `text/prs.lines.tag`
@@ -279,7 +244,6 @@ pub const PRS_FALLENSTEIN_RST: Mime = Mime {
 /// Reference: \[John\_Lines\]
 pub const PRS_LINES_TAG: Mime = Mime {
     essence: "text/prs.lines.tag",
-    slash: 4,
 };
 
 /// `text/prs.mtsv`
@@ -287,7 +251,6 @@ pub const PRS_LINES_TAG: Mime = Mime {
 /// Reference: \[draft-demosra-mtsv-01\]
 pub const PRS_MTSV: Mime = Mime {
     essence: "text/prs.mtsv",
-    slash: 4,
 };
 
 /// `text/prs.prop.logic`
@@ -295,7 +258,6 @@ pub const PRS_MTSV: Mime = Mime {
 /// Reference: \[Hans-Dieter\_A.\_Hiep\]
 pub const PRS_PROP_LOGIC: Mime = Mime {
     essence: "text/prs.prop.logic",
-    slash: 4,
 };
 
 /// `text/prs.rowih`
@@ -303,7 +265,6 @@ pub const PRS_PROP_LOGIC: Mime = Mime {
 /// Reference: \[William\_Short\]
 pub const PRS_ROWIH: Mime = Mime {
     essence: "text/prs.rowih",
-    slash: 4,
 };
 
 /// `text/prs.texi`
@@ -311,7 +272,6 @@ pub const PRS_ROWIH: Mime = Mime {
 /// Reference: \[Matin\_Bavardi\]
 pub const PRS_TEXI: Mime = Mime {
     essence: "text/prs.texi",
-    slash: 4,
 };
 
 /// `text/qml`
@@ -319,7 +279,6 @@ pub const PRS_TEXI: Mime = Mime {
 /// Reference: \[Qt\]\[7\]
 pub const QML: Mime = Mime {
     essence: "text/qml",
-    slash: 4,
 };
 
 /// `text/raptorfec`
@@ -327,7 +286,6 @@ pub const QML: Mime = Mime {
 /// Reference: \[RFC 6682\]
 pub const RAPTORFEC: Mime = Mime {
     essence: "text/raptorfec",
-    slash: 4,
 };
 
 /// `text/RED`
@@ -335,7 +293,6 @@ pub const RAPTORFEC: Mime = Mime {
 /// Reference: \[RFC 4102\]
 pub const RED: Mime = Mime {
     essence: "text/RED",
-    slash: 4,
 };
 
 /// `text/rfc822-headers`
@@ -343,7 +300,6 @@ pub const RED: Mime = Mime {
 /// Reference: \[RFC 6522\]
 pub const RFC822_HEADERS: Mime = Mime {
     essence: "text/rfc822-headers",
-    slash: 4,
 };
 
 /// `text/richtext`
@@ -351,7 +307,6 @@ pub const RFC822_HEADERS: Mime = Mime {
 /// Reference: \[RFC 2045\]; \[RFC 2046\]
 pub const RICHTEXT: Mime = Mime {
     essence: "text/richtext",
-    slash: 4,
 };
 
 /// `text/rtf`
@@ -359,7 +314,6 @@ pub const RICHTEXT: Mime = Mime {
 /// Reference: \[Paul\_Lindner\]
 pub const RTF: Mime = Mime {
     essence: "text/rtf",
-    slash: 4,
 };
 
 /// `text/rtp-enc-aescm128`
@@ -367,7 +321,6 @@ pub const RTF: Mime = Mime {
 /// Reference: \[\_3GPP\]
 pub const RTP_ENC_AESCM128: Mime = Mime {
     essence: "text/rtp-enc-aescm128",
-    slash: 4,
 };
 
 /// `text/rtploopback`
@@ -375,7 +328,6 @@ pub const RTP_ENC_AESCM128: Mime = Mime {
 /// Reference: \[RFC 6849\]
 pub const RTPLOOPBACK: Mime = Mime {
     essence: "text/rtploopback",
-    slash: 4,
 };
 
 /// `text/rtx`
@@ -383,7 +335,6 @@ pub const RTPLOOPBACK: Mime = Mime {
 /// Reference: \[RFC 4588\]
 pub const RTX: Mime = Mime {
     essence: "text/rtx",
-    slash: 4,
 };
 
 /// `text/SGML`
@@ -391,7 +342,6 @@ pub const RTX: Mime = Mime {
 /// Reference: \[RFC 1874\]
 pub const SGML: Mime = Mime {
     essence: "text/SGML",
-    slash: 4,
 };
 
 /// `text/shaclc`
@@ -399,7 +349,6 @@ pub const SGML: Mime = Mime {
 /// Reference: \[W3C\_SHACL\_Community\_Group\]; \[Vladimir\_Alexiev\]
 pub const SHACLC: Mime = Mime {
     essence: "text/shaclc",
-    slash: 4,
 };
 
 /// `text/shex`
@@ -407,7 +356,6 @@ pub const SHACLC: Mime = Mime {
 /// Reference: \[W3C\]; \[Eric\_Prudhommeaux\]
 pub const SHEX: Mime = Mime {
     essence: "text/shex",
-    slash: 4,
 };
 
 /// `text/spdx`
@@ -415,7 +363,6 @@ pub const SHEX: Mime = Mime {
 /// Reference: \[Linux\_Foundation\]; \[Rose\_Judge\]
 pub const SPDX: Mime = Mime {
     essence: "text/spdx",
-    slash: 4,
 };
 
 /// `text/strings`
@@ -423,7 +370,6 @@ pub const SPDX: Mime = Mime {
 /// Reference: \[IEEE-ISTO-PWG-PPP\]
 pub const STRINGS: Mime = Mime {
     essence: "text/strings",
-    slash: 4,
 };
 
 /// `text/t140`
@@ -431,7 +377,6 @@ pub const STRINGS: Mime = Mime {
 /// Reference: \[RFC 4103\]
 pub const T140: Mime = Mime {
     essence: "text/t140",
-    slash: 4,
 };
 
 /// `text/tab-separated-values`
@@ -439,7 +384,6 @@ pub const T140: Mime = Mime {
 /// Reference: \[Paul\_Lindner\]
 pub const TAB_SEPARATED_VALUES: Mime = Mime {
     essence: "text/tab-separated-values",
-    slash: 4,
 };
 
 /// `text/troff`
@@ -447,7 +391,6 @@ pub const TAB_SEPARATED_VALUES: Mime = Mime {
 /// Reference: \[RFC 4263\]
 pub const TROFF: Mime = Mime {
     essence: "text/troff",
-    slash: 4,
 };
 
 /// `text/turtle`
@@ -455,7 +398,6 @@ pub const TROFF: Mime = Mime {
 /// Reference: \[W3C\]; \[Eric\_Prudhommeaux\]
 pub const TURTLE: Mime = Mime {
     essence: "text/turtle",
-    slash: 4,
 };
 
 /// `text/ulpfec`
@@ -463,7 +405,6 @@ pub const TURTLE: Mime = Mime {
 /// Reference: \[RFC 5109\]
 pub const ULPFEC: Mime = Mime {
     essence: "text/ulpfec",
-    slash: 4,
 };
 
 /// `text/uri-list`
@@ -471,7 +412,6 @@ pub const ULPFEC: Mime = Mime {
 /// Reference: \[RFC 2483\]
 pub const URI_LIST: Mime = Mime {
     essence: "text/uri-list",
-    slash: 4,
 };
 
 /// `text/vcard`
@@ -479,7 +419,6 @@ pub const URI_LIST: Mime = Mime {
 /// Reference: \[RFC 6350\]
 pub const VCARD: Mime = Mime {
     essence: "text/vcard",
-    slash: 4,
 };
 
 /// `text/vnd.a`
@@ -487,7 +426,6 @@ pub const VCARD: Mime = Mime {
 /// Reference: \[Regis\_Dehoux\]
 pub const VND_A: Mime = Mime {
     essence: "text/vnd.a",
-    slash: 4,
 };
 
 /// `text/vnd.abc`
@@ -495,7 +433,6 @@ pub const VND_A: Mime = Mime {
 /// Reference: \[Steve\_Allen\]
 pub const VND_ABC: Mime = Mime {
     essence: "text/vnd.abc",
-    slash: 4,
 };
 
 /// `text/vnd.ascii-art`
@@ -503,7 +440,6 @@ pub const VND_ABC: Mime = Mime {
 /// Reference: \[Kim\_Scarborough\]
 pub const VND_ASCII_ART: Mime = Mime {
     essence: "text/vnd.ascii-art",
-    slash: 4,
 };
 
 /// `text/vnd.bovnar`
@@ -511,7 +447,6 @@ pub const VND_ASCII_ART: Mime = Mime {
 /// Reference: \[Janos\_Sonntag\]
 pub const VND_BOVNAR: Mime = Mime {
     essence: "text/vnd.bovnar",
-    slash: 4,
 };
 
 /// `text/vnd.curl`
@@ -519,7 +454,6 @@ pub const VND_BOVNAR: Mime = Mime {
 /// Reference: \[Robert\_Byrnes\]
 pub const VND_CURL: Mime = Mime {
     essence: "text/vnd.curl",
-    slash: 4,
 };
 
 /// `text/vnd.debian.copyright`
@@ -527,7 +461,6 @@ pub const VND_CURL: Mime = Mime {
 /// Reference: \[Charles\_Plessy\]
 pub const VND_DEBIAN_COPYRIGHT: Mime = Mime {
     essence: "text/vnd.debian.copyright",
-    slash: 4,
 };
 
 /// `text/vnd.DMClientScript`
@@ -535,7 +468,6 @@ pub const VND_DEBIAN_COPYRIGHT: Mime = Mime {
 /// Reference: \[Dan\_Bradley\]
 pub const VND_DMCLIENTSCRIPT: Mime = Mime {
     essence: "text/vnd.DMClientScript",
-    slash: 4,
 };
 
 /// `text/vnd.dvb.subtitle`
@@ -543,7 +475,6 @@ pub const VND_DMCLIENTSCRIPT: Mime = Mime {
 /// Reference: \[Peter\_Siebert\]; \[Michael\_Lagally\]
 pub const VND_DVB_SUBTITLE: Mime = Mime {
     essence: "text/vnd.dvb.subtitle",
-    slash: 4,
 };
 
 /// `text/vnd.esmertec.theme-descriptor`
@@ -551,7 +482,6 @@ pub const VND_DVB_SUBTITLE: Mime = Mime {
 /// Reference: \[Stefan\_Eilemann\]
 pub const VND_ESMERTEC_THEME_DESCRIPTOR: Mime = Mime {
     essence: "text/vnd.esmertec.theme-descriptor",
-    slash: 4,
 };
 
 /// `text/vnd.exchangeable`
@@ -559,7 +489,6 @@ pub const VND_ESMERTEC_THEME_DESCRIPTOR: Mime = Mime {
 /// Reference: \[Martin\_Cizek\]
 pub const VND_EXCHANGEABLE: Mime = Mime {
     essence: "text/vnd.exchangeable",
-    slash: 4,
 };
 
 /// `text/vnd.familysearch.gedcom`
@@ -567,7 +496,6 @@ pub const VND_EXCHANGEABLE: Mime = Mime {
 /// Reference: \[Gordon\_Clarke\]
 pub const VND_FAMILYSEARCH_GEDCOM: Mime = Mime {
     essence: "text/vnd.familysearch.gedcom",
-    slash: 4,
 };
 
 /// `text/vnd.ficlab.flt`
@@ -575,7 +503,6 @@ pub const VND_FAMILYSEARCH_GEDCOM: Mime = Mime {
 /// Reference: \[Steve\_Gilberd\]
 pub const VND_FICLAB_FLT: Mime = Mime {
     essence: "text/vnd.ficlab.flt",
-    slash: 4,
 };
 
 /// `text/vnd.fly`
@@ -583,7 +510,6 @@ pub const VND_FICLAB_FLT: Mime = Mime {
 /// Reference: \[John-Mark\_Gurney\]
 pub const VND_FLY: Mime = Mime {
     essence: "text/vnd.fly",
-    slash: 4,
 };
 
 /// `text/vnd.fmi.flexstor`
@@ -591,7 +517,6 @@ pub const VND_FLY: Mime = Mime {
 /// Reference: \[Kari\_E.\_Hurtta\]
 pub const VND_FMI_FLEXSTOR: Mime = Mime {
     essence: "text/vnd.fmi.flexstor",
-    slash: 4,
 };
 
 /// `text/vnd.geml`
@@ -599,7 +524,6 @@ pub const VND_FMI_FLEXSTOR: Mime = Mime {
 /// Reference: \[Jieying\_Xiong\]
 pub const VND_GEML: Mime = Mime {
     essence: "text/vnd.geml",
-    slash: 4,
 };
 
 /// `text/vnd.gist.mx`
@@ -607,7 +531,6 @@ pub const VND_GEML: Mime = Mime {
 /// Reference: \[Sachin\_Nagda\]
 pub const VND_GIST_MX: Mime = Mime {
     essence: "text/vnd.gist.mx",
-    slash: 4,
 };
 
 /// `text/vnd.gml`
@@ -615,7 +538,6 @@ pub const VND_GIST_MX: Mime = Mime {
 /// Reference: \[Mi\_Tar\]
 pub const VND_GML: Mime = Mime {
     essence: "text/vnd.gml",
-    slash: 4,
 };
 
 /// `text/vnd.godot.gdscript`
@@ -623,7 +545,6 @@ pub const VND_GML: Mime = Mime {
 /// Reference: \[Godot\_Foundation\]
 pub const VND_GODOT_GDSCRIPT: Mime = Mime {
     essence: "text/vnd.godot.gdscript",
-    slash: 4,
 };
 
 /// `text/vnd.godot.gdshader`
@@ -631,7 +552,6 @@ pub const VND_GODOT_GDSCRIPT: Mime = Mime {
 /// Reference: \[Godot\_Foundation\]
 pub const VND_GODOT_GDSHADER: Mime = Mime {
     essence: "text/vnd.godot.gdshader",
-    slash: 4,
 };
 
 /// `text/vnd.graphviz`
@@ -639,7 +559,6 @@ pub const VND_GODOT_GDSHADER: Mime = Mime {
 /// Reference: \[John\_Ellson\]
 pub const VND_GRAPHVIZ: Mime = Mime {
     essence: "text/vnd.graphviz",
-    slash: 4,
 };
 
 /// `text/vnd.hans`
@@ -647,7 +566,6 @@ pub const VND_GRAPHVIZ: Mime = Mime {
 /// Reference: \[Hill\_Hanxv\]
 pub const VND_HANS: Mime = Mime {
     essence: "text/vnd.hans",
-    slash: 4,
 };
 
 /// `text/vnd.hekaya`
@@ -655,7 +573,6 @@ pub const VND_HANS: Mime = Mime {
 /// Reference: \[Michael\_K\_Malak\]
 pub const VND_HEKAYA: Mime = Mime {
     essence: "text/vnd.hekaya",
-    slash: 4,
 };
 
 /// `text/vnd.hgl`
@@ -663,7 +580,6 @@ pub const VND_HEKAYA: Mime = Mime {
 /// Reference: \[Heungsub\_Lee\]
 pub const VND_HGL: Mime = Mime {
     essence: "text/vnd.hgl",
-    slash: 4,
 };
 
 /// `text/vnd.in3d.3dml`
@@ -671,7 +587,6 @@ pub const VND_HGL: Mime = Mime {
 /// Reference: \[Michael\_Powers\]
 pub const VND_IN3D_3DML: Mime = Mime {
     essence: "text/vnd.in3d.3dml",
-    slash: 4,
 };
 
 /// `text/vnd.in3d.spot`
@@ -679,7 +594,6 @@ pub const VND_IN3D_3DML: Mime = Mime {
 /// Reference: \[Michael\_Powers\]
 pub const VND_IN3D_SPOT: Mime = Mime {
     essence: "text/vnd.in3d.spot",
-    slash: 4,
 };
 
 /// `text/vnd.IPTC.NewsML`
@@ -687,7 +601,6 @@ pub const VND_IN3D_SPOT: Mime = Mime {
 /// Reference: \[IPTC\]
 pub const VND_IPTC_NEWSML: Mime = Mime {
     essence: "text/vnd.IPTC.NewsML",
-    slash: 4,
 };
 
 /// `text/vnd.IPTC.NITF`
@@ -695,7 +608,6 @@ pub const VND_IPTC_NEWSML: Mime = Mime {
 /// Reference: \[IPTC\]
 pub const VND_IPTC_NITF: Mime = Mime {
     essence: "text/vnd.IPTC.NITF",
-    slash: 4,
 };
 
 /// `text/vnd.latex-z`
@@ -703,7 +615,6 @@ pub const VND_IPTC_NITF: Mime = Mime {
 /// Reference: \[Mikusiak\_Lubos\]
 pub const VND_LATEX_Z: Mime = Mime {
     essence: "text/vnd.latex-z",
-    slash: 4,
 };
 
 /// `text/vnd.longform`
@@ -711,7 +622,6 @@ pub const VND_LATEX_Z: Mime = Mime {
 /// Reference: \[Matthew\_Quinn\]
 pub const VND_LONGFORM: Mime = Mime {
     essence: "text/vnd.longform",
-    slash: 4,
 };
 
 /// `text/vnd.motorola.reflex`
@@ -719,7 +629,6 @@ pub const VND_LONGFORM: Mime = Mime {
 /// Reference: \[Mark\_Patton\]
 pub const VND_MOTOROLA_REFLEX: Mime = Mime {
     essence: "text/vnd.motorola.reflex",
-    slash: 4,
 };
 
 /// `text/vnd.ms-mediapackage`
@@ -727,7 +636,6 @@ pub const VND_MOTOROLA_REFLEX: Mime = Mime {
 /// Reference: \[Jan\_Nelson\]
 pub const VND_MS_MEDIAPACKAGE: Mime = Mime {
     essence: "text/vnd.ms-mediapackage",
-    slash: 4,
 };
 
 /// `text/vnd.net2phone.commcenter.command`
@@ -735,7 +643,6 @@ pub const VND_MS_MEDIAPACKAGE: Mime = Mime {
 /// Reference: \[Feiyu\_Xie\]
 pub const VND_NET2PHONE_COMMCENTER_COMMAND: Mime = Mime {
     essence: "text/vnd.net2phone.commcenter.command",
-    slash: 4,
 };
 
 /// `text/vnd.radisys.msml-basic-layout`
@@ -743,7 +650,6 @@ pub const VND_NET2PHONE_COMMCENTER_COMMAND: Mime = Mime {
 /// Reference: \[RFC 5707\]
 pub const VND_RADISYS_MSML_BASIC_LAYOUT: Mime = Mime {
     essence: "text/vnd.radisys.msml-basic-layout",
-    slash: 4,
 };
 
 /// `text/vnd.senx.warpscript`
@@ -751,7 +657,6 @@ pub const VND_RADISYS_MSML_BASIC_LAYOUT: Mime = Mime {
 /// Reference: \[Pierre\_Papin\]
 pub const VND_SENX_WARPSCRIPT: Mime = Mime {
     essence: "text/vnd.senx.warpscript",
-    slash: 4,
 };
 
 /// `text/vnd.si.uricatalogue`
@@ -761,7 +666,6 @@ pub const VND_SENX_WARPSCRIPT: Mime = Mime {
 /// Reference: \[Nicholas\_Parks\_Young\]
 pub const VND_SI_URICATALOGUE: Mime = Mime {
     essence: "text/vnd.si.uricatalogue",
-    slash: 4,
 };
 
 /// `text/vnd.sun.j2me.app-descriptor`
@@ -769,7 +673,6 @@ pub const VND_SI_URICATALOGUE: Mime = Mime {
 /// Reference: \[Gary\_Adams\]
 pub const VND_SUN_J2ME_APP_DESCRIPTOR: Mime = Mime {
     essence: "text/vnd.sun.j2me.app-descriptor",
-    slash: 4,
 };
 
 /// `text/vnd.sosi`
@@ -777,7 +680,6 @@ pub const VND_SUN_J2ME_APP_DESCRIPTOR: Mime = Mime {
 /// Reference: \[Petter\_Reinholdtsen\]
 pub const VND_SOSI: Mime = Mime {
     essence: "text/vnd.sosi",
-    slash: 4,
 };
 
 /// `text/vnd.tps`
@@ -785,7 +687,6 @@ pub const VND_SOSI: Mime = Mime {
 /// Reference: \[Konstantin\_Semenenko\]
 pub const VND_TPS: Mime = Mime {
     essence: "text/vnd.tps",
-    slash: 4,
 };
 
 /// `text/vnd.typst`
@@ -793,7 +694,6 @@ pub const VND_TPS: Mime = Mime {
 /// Reference: \[Martin\_Haug\]
 pub const VND_TYPST: Mime = Mime {
     essence: "text/vnd.typst",
-    slash: 4,
 };
 
 /// `text/vnd.trolltech.linguist`
@@ -801,7 +701,6 @@ pub const VND_TYPST: Mime = Mime {
 /// Reference: \[David\_Lee\_Lambert\]
 pub const VND_TROLLTECH_LINGUIST: Mime = Mime {
     essence: "text/vnd.trolltech.linguist",
-    slash: 4,
 };
 
 /// `text/vnd.vcf`
@@ -809,7 +708,6 @@ pub const VND_TROLLTECH_LINGUIST: Mime = Mime {
 /// Reference: \[Anand\_Jahagirdar\]
 pub const VND_VCF: Mime = Mime {
     essence: "text/vnd.vcf",
-    slash: 4,
 };
 
 /// `text/vnd.vri`
@@ -817,7 +715,6 @@ pub const VND_VCF: Mime = Mime {
 /// Reference: \[Huynh\_Canh\_Duongh\]
 pub const VND_VRI: Mime = Mime {
     essence: "text/vnd.vri",
-    slash: 4,
 };
 
 /// `text/vnd.wap.si`
@@ -825,7 +722,6 @@ pub const VND_VRI: Mime = Mime {
 /// Reference: \[WAP-Forum\]
 pub const VND_WAP_SI: Mime = Mime {
     essence: "text/vnd.wap.si",
-    slash: 4,
 };
 
 /// `text/vnd.wap.sl`
@@ -833,7 +729,6 @@ pub const VND_WAP_SI: Mime = Mime {
 /// Reference: \[WAP-Forum\]
 pub const VND_WAP_SL: Mime = Mime {
     essence: "text/vnd.wap.sl",
-    slash: 4,
 };
 
 /// `text/vnd.wap.wml`
@@ -841,7 +736,6 @@ pub const VND_WAP_SL: Mime = Mime {
 /// Reference: \[Peter\_Stark\]
 pub const VND_WAP_WML: Mime = Mime {
     essence: "text/vnd.wap.wml",
-    slash: 4,
 };
 
 /// `text/vnd.wap.wmlscript`
@@ -849,7 +743,6 @@ pub const VND_WAP_WML: Mime = Mime {
 /// Reference: \[Peter\_Stark\]
 pub const VND_WAP_WMLSCRIPT: Mime = Mime {
     essence: "text/vnd.wap.wmlscript",
-    slash: 4,
 };
 
 /// `text/vnd.zoo.kcl`
@@ -857,7 +750,6 @@ pub const VND_WAP_WMLSCRIPT: Mime = Mime {
 /// Reference: \[Jessie\_Frazelle\]
 pub const VND_ZOO_KCL: Mime = Mime {
     essence: "text/vnd.zoo.kcl",
-    slash: 4,
 };
 
 /// `text/vtt`
@@ -865,7 +757,6 @@ pub const VND_ZOO_KCL: Mime = Mime {
 /// Reference: \[W3C\]; \[Silvia\_Pfeiffer\]
 pub const VTT: Mime = Mime {
     essence: "text/vtt",
-    slash: 4,
 };
 
 /// `text/wgsl`
@@ -873,7 +764,6 @@ pub const VTT: Mime = Mime {
 /// Reference: \[W3C\]; \[David\_Neto\]
 pub const WGSL: Mime = Mime {
     essence: "text/wgsl",
-    slash: 4,
 };
 
 /// `text/xml`
@@ -881,7 +771,6 @@ pub const WGSL: Mime = Mime {
 /// Reference: \[RFC 7303\]
 pub const XML: Mime = Mime {
     essence: "text/xml",
-    slash: 4,
 };
 
 /// `text/xml-external-parsed-entity`
@@ -889,5 +778,4 @@ pub const XML: Mime = Mime {
 /// Reference: \[RFC 7303\]
 pub const XML_EXTERNAL_PARSED_ENTITY: Mime = Mime {
     essence: "text/xml-external-parsed-entity",
-    slash: 4,
 };
