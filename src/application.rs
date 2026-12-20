@@ -1747,7 +1747,7 @@ pub const JWK_SET_JSON: Mime = Mime {
 /// application/jwk-set+jwt
 ///
 /// Reference: \[OpenID\_Foundation\_Artifact\_Binding\_WG\]
-pub const APPLICATION_JWK_SET_JWT: Mime = Mime {
+pub const JWK_SET_JWT: Mime = Mime {
     ttype: "application",
     subtype: "jwk-set+jwt",
 };
@@ -2983,7 +2983,7 @@ pub const REPUTON_JSON: Mime = Mime {
 /// application/resolve-response+jwt
 ///
 /// Reference: \[OpenID\_Foundation\_Artifact\_Binding\_WG\]
-pub const APPLICATION_RESOLVE_RESPONSE_JWT: Mime = Mime {
+pub const RESOLVE_RESPONSE_JWT: Mime = Mime {
     ttype: "application",
     subtype: "resolve-response+jwt",
 };
@@ -3811,7 +3811,7 @@ pub const TRIG: Mime = Mime {
 /// application/trust-chain+json
 ///
 /// Reference: \[OpenID\_Foundation\_Artifact\_Binding\_WG\]
-pub const APPLICATION_TRUST_CHAIN_JSON: Mime = Mime {
+pub const TRUST_CHAIN_JSON: Mime = Mime {
     ttype: "application",
     subtype: "trust-chain+json",
 };
@@ -3821,7 +3821,7 @@ pub const APPLICATION_TRUST_CHAIN_JSON: Mime = Mime {
 /// application/trust-mark+jwt
 ///
 /// Reference: \[OpenID\_Foundation\_Artifact\_Binding\_WG\]
-pub const APPLICATION_TRUST_MARK_JWT: Mime = Mime {
+pub const TRUST_MARK_JWT: Mime = Mime {
     ttype: "application",
     subtype: "trust-mark+jwt",
 };
@@ -3831,7 +3831,7 @@ pub const APPLICATION_TRUST_MARK_JWT: Mime = Mime {
 /// application/trust-mark-delegation+jwt
 ///
 /// Reference: \[OpenID\_Foundation\_Artifact\_Binding\_WG\]
-pub const APPLICATION_TRUST_MARK_DELEGATION_JWT: Mime = Mime {
+pub const TRUST_MARK_DELEGATION_JWT: Mime = Mime {
     ttype: "application",
     subtype: "trust-mark-delegation+jwt",
 };
@@ -12983,3 +12983,23 @@ pub const ZSTD: Mime = Mime {
     ttype: "application",
     subtype: "zstd",
 };
+
+/// The old name of [`JWK_SET_JWT`].
+#[deprecated(note = "renamed to JWK_SET_JWT")]
+pub const APPLICATION_JWK_SET_JWT: Mime = JWK_SET_JWT;
+
+/// The old name of [`RESOLVE_RESPONSE_JWT`].
+#[deprecated(note = "renamed to RESOLVE_RESPONSE_JWT")]
+pub const APPLICATION_RESOLVE_RESPONSE_JWT: Mime = RESOLVE_RESPONSE_JWT;
+
+/// The old name of [`TRUST_CHAIN_JSON`].
+#[deprecated(note = "renamed to TRUST_CHAIN_JSON")]
+pub const APPLICATION_TRUST_CHAIN_JSON: Mime = TRUST_CHAIN_JSON;
+
+/// The old name of [`TRUST_MARK_DELEGATION_JWT`].
+#[deprecated(note = "renamed to TRUST_MARK_DELEGATION_JWT")]
+pub const APPLICATION_TRUST_MARK_DELEGATION_JWT: Mime = TRUST_MARK_DELEGATION_JWT;
+
+/// The old name of [`TRUST_MARK_JWT`].
+#[deprecated(note = "renamed to TRUST_MARK_JWT")]
+pub const APPLICATION_TRUST_MARK_JWT: Mime = TRUST_MARK_JWT;

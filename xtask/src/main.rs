@@ -37,6 +37,35 @@ const TYPES: &[&str] = &[
 /// for documentation (RFC 4735).
 const NOT_GENERATED: &[&str] = &["example"];
 
+/// Constants whose name changed, kept as deprecated aliases so code using the
+/// old name still builds: (type, old name, subtype). Constants were once named
+/// from IANA's Name column, which IANA corrected for these from
+/// `application/jwk-set+jwt` to `jwk-set+jwt`; they're now named from the
+/// subtype, which IANA doesn't change.
+const RENAMED: &[(&str, &str, &str)] = &[
+    ("application", "APPLICATION_JWK_SET_JWT", "jwk-set+jwt"),
+    (
+        "application",
+        "APPLICATION_RESOLVE_RESPONSE_JWT",
+        "resolve-response+jwt",
+    ),
+    (
+        "application",
+        "APPLICATION_TRUST_CHAIN_JSON",
+        "trust-chain+json",
+    ),
+    (
+        "application",
+        "APPLICATION_TRUST_MARK_DELEGATION_JWT",
+        "trust-mark-delegation+jwt",
+    ),
+    (
+        "application",
+        "APPLICATION_TRUST_MARK_JWT",
+        "trust-mark+jwt",
+    ),
+];
+
 const REGISTRY: &str = "https://www.iana.org/assignments/media-types/";
 
 /// IANA once refused requests without a User-Agent, so `fetch` always sends one.
@@ -147,16 +176,12 @@ struct Entry {
     identifier: String,
 }
 
-/// The name of a media type's constant: `vnd.ms-excel` is `VND_MS_EXCEL`.
-/// Anything after a space (`font-woff - DEPRECATED in favor of font/woff`) is a
-/// note and left out.
-fn identifier(name: &str) -> String {
-    let mut identifier = name
-        .split(' ')
-        .next()
-        .unwrap_or_default()
-        .replace(['+', '/', '-', '.'], "_")
-        .to_uppercase();
+/// The name of a media type's constant, from its subtype: `vnd.ms-excel` is
+/// `VND_MS_EXCEL`. Not from IANA's Name column, which can carry notes, such as
+/// `font-woff - DEPRECATED in favor of font/woff`, and which IANA sometimes
+/// corrects.
+fn identifier(subtype: &str) -> String {
+    let mut identifier = subtype.replace(['+', '/', '-', '.'], "_").to_uppercase();
     if identifier.starts_with(|c: char| c.is_ascii_digit()) {
         identifier.insert(0, '_');
     }
@@ -209,7 +234,7 @@ fn read_entries(ttype: &str, path: &Path) -> Result<Vec<Entry>, String> {
         if subtype.is_empty() || subtype.contains(['/', '"', '\\']) {
             return Err(format!("{}: unexpected subtype {subtype:?}", context()));
         }
-        let identifier = identifier(&name);
+        let identifier = identifier(subtype);
         let valid = identifier.starts_with(|c: char| c.is_ascii_alphabetic() || c == '_')
             && identifier
                 .chars()
@@ -242,6 +267,17 @@ fn read_entries(ttype: &str, path: &Path) -> Result<Vec<Entry>, String> {
     Ok(entries)
 }
 
+/// The subtypes of a generated module in `src/` now.
+fn existing_subtypes(path: &Path) -> BTreeSet<String> {
+    fs::read_to_string(path)
+        .unwrap_or_default()
+        .lines()
+        .filter_map(|line| line.trim().strip_prefix("subtype: \""))
+        .filter_map(|rest| rest.strip_suffix("\","))
+        .map(str::to_string)
+        .collect()
+}
+
 /// The constants a generated module in `src/` has now.
 fn existing_identifiers(path: &Path) -> BTreeSet<String> {
     fs::read_to_string(path)
@@ -253,8 +289,9 @@ fn existing_identifiers(path: &Path) -> BTreeSet<String> {
         .collect()
 }
 
-/// A type's module: a constant for each media type.
-fn module(ttype: &str, entries: &[Entry]) -> String {
+/// A type's module: a constant for each media type, then the deprecated
+/// aliases, (old name, constant), of those `RENAMED`.
+fn module(ttype: &str, entries: &[Entry], aliases: &[(&str, &str)]) -> String {
     let mut out = format!(
         "//! Media types for the {ttype} type.\n\
          //!\n\
@@ -282,6 +319,14 @@ fn module(ttype: &str, entries: &[Entry]) -> String {
         let _ = writeln!(
             out,
             "pub const {identifier}: Mime = Mime {{ ttype: {ttype:?}, subtype: {subtype:?} }};"
+        );
+    }
+    for (old, new) in aliases {
+        let _ = write!(
+            out,
+            "\n/// The old name of [`{new}`].\n\
+             #[deprecated(note = \"renamed to {new}\")]\n\
+             pub const {old}: Mime = {new};\n"
         );
     }
     out
@@ -362,6 +407,7 @@ fn generate(allow_removals: bool) -> Result<(), String> {
     let lib = fs::read_to_string(src.join("lib.rs")).map_err(|e| format!("src/lib.rs: {e}"))?;
 
     let mut types = BTreeMap::new();
+    let mut aliases = BTreeMap::new();
     let mut added = Vec::new();
     let mut removed = Vec::new();
     for &ttype in TYPES {
@@ -369,10 +415,23 @@ fn generate(allow_removals: bool) -> Result<(), String> {
             return Err(format!("src/lib.rs doesn't declare `pub mod {ttype};`"));
         }
         let entries = read_entries(ttype, &root.join("assets").join(format!("{ttype}.csv")))?;
-        let before = existing_identifiers(&src.join(format!("{ttype}.rs")));
-        let after: BTreeSet<&str> = entries.iter().map(|e| e.identifier.as_str()).collect();
+        let module_path = src.join(format!("{ttype}.rs"));
+        let before = existing_identifiers(&module_path);
+        let subtypes_before = existing_subtypes(&module_path);
+        let mut after: BTreeSet<&str> = entries.iter().map(|e| e.identifier.as_str()).collect();
+        // A renamed constant's alias, while its media type is registered.
+        let mut type_aliases = Vec::new();
+        for &(_, old, subtype) in RENAMED.iter().filter(|(t, ..)| *t == ttype) {
+            if let Some(entry) = entries.iter().find(|e| e.subtype == subtype) {
+                if !after.insert(old) {
+                    return Err(format!("RENAMED's {ttype}::{old} is a media type's name"));
+                }
+                type_aliases.push((old, entry.identifier.clone()));
+            }
+        }
+        aliases.insert(ttype, type_aliases);
         for entry in &entries {
-            if !before.contains(&entry.identifier) {
+            if !subtypes_before.contains(&entry.subtype) {
                 added.push(format!("{ttype}/{}", entry.subtype));
             }
         }
@@ -394,7 +453,12 @@ fn generate(allow_removals: bool) -> Result<(), String> {
     // Every file is formatted before any is written, so a failure changes nothing.
     let mut files = Vec::new();
     for (ttype, entries) in &types {
-        files.push((format!("{ttype}.rs"), rustfmt(&module(ttype, entries))?));
+        let type_aliases: Vec<(&str, &str)> = aliases[ttype]
+            .iter()
+            .map(|(old, new)| (*old, new.as_str()))
+            .collect();
+        let code = module(ttype, entries, &type_aliases);
+        files.push((format!("{ttype}.rs"), rustfmt(&code)?));
     }
     files.push(("lookup.rs".to_string(), rustfmt(&lookup(&types))?));
     for (name, code) in files {
