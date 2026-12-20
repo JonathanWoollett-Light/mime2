@@ -156,7 +156,9 @@ fn fetch() -> Result<(), String> {
                 "{url} doesn't start with {HEADER:?}, so it isn't IANA's CSV: {first:?}"
             ));
         }
-        csvs.push((ttype, body));
+        // IANA's CSVs end their lines with CRLF: LF, as the repository's other
+        // files, so the CSVs don't change with the platform they're fetched on.
+        csvs.push((ttype, body.replace("\r\n", "\n")));
     }
     let assets = root().join("assets");
     fs::create_dir_all(&assets).map_err(|e| e.to_string())?;
