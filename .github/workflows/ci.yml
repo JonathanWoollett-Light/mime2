@@ -100,7 +100,7 @@ jobs:
       # With the runner's stable, rather than install rust-toolchain.toml's.
       - name: Read rust-version from Cargo.toml
         id: msrv
-        run: echo "version=$(cargo metadata --no-deps --format-version 1 | jq --raw-output '.packages[0].rust_version')" >> "$GITHUB_OUTPUT"
+        run: echo "version=$(cargo metadata --no-deps --format-version 1 | jq --raw-output '.packages[] | select(.name == "mime2") | .rust_version')" >> "$GITHUB_OUTPUT"
         env:
           RUSTUP_TOOLCHAIN: stable
 
