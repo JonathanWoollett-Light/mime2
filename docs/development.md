@@ -24,6 +24,8 @@ cargo xtask update    # both
 
 `fetch` needs curl. It fails, changing nothing, if a download fails or doesn't look like IANA's CSV, or if IANA lists a top-level type that isn't in `TYPES` in `xtask/src/main.rs`: add it there and as a `pub mod` in `src/lib.rs`. `generate` fails if a name doesn't make a Rust identifier or two make the same one, or if a media type `src/` has is gone from `assets/`, since removing its constant is a breaking change: `--allow-removals` removes them.
 
+`.github/workflows/update-media-types.yml` runs `cargo xtask update` every Monday, and can be run from the Actions tab. If anything changed, it pushes the result, one `feat` commit on master, to the branch `update-media-types`, and opens a pull request, or updates the open one, with auto-merge on, as for Dependabot's: once the checks pass, it merges and is released (see Releasing). When the run fails, nothing changes and GitHub emails whoever last changed its schedule: for a removed media type, run `cargo xtask update --allow-removals` and commit the breaking change by hand. GitHub turns off a scheduled workflow after 60 days with no commits to the repository, which the updates themselves and Dependabot's usually prevent; if it does, turn it on again in the Actions tab.
+
 `src/lib.rs` is written by hand; the type modules and `src/lookup.rs` are generated, so change them in `xtask/src/main.rs` and regenerate, rather than editing them. The CI job checks `src/` is what `cargo xtask generate` writes.
 
 ## Releasing
