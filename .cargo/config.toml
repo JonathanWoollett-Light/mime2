@@ -1,0 +1,3 @@
+# `cargo xtask <task>` runs mime2's development tasks (xtask/src/main.rs).
+[alias]
+xtask = "run --quiet --package xtask --"
