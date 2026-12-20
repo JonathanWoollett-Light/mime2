@@ -10,46 +10,46 @@ use crate::Mime;
 ///
 /// Reference: \[RFC 8081\]
 pub const COLLECTION: Mime = Mime {
-    ttype: "font",
-    subtype: "collection",
+    essence: "font/collection",
+    slash: 4,
 };
 
 /// `font/otf`
 ///
 /// Reference: \[RFC 8081\]
 pub const OTF: Mime = Mime {
-    ttype: "font",
-    subtype: "otf",
+    essence: "font/otf",
+    slash: 4,
 };
 
 /// `font/sfnt`
 ///
 /// Reference: \[RFC 8081\]
 pub const SFNT: Mime = Mime {
-    ttype: "font",
-    subtype: "sfnt",
+    essence: "font/sfnt",
+    slash: 4,
 };
 
 /// `font/ttf`
 ///
 /// Reference: \[RFC 8081\]
 pub const TTF: Mime = Mime {
-    ttype: "font",
-    subtype: "ttf",
+    essence: "font/ttf",
+    slash: 4,
 };
 
 /// `font/woff`
 ///
 /// Reference: \[RFC 8081\]
 pub const WOFF: Mime = Mime {
-    ttype: "font",
-    subtype: "woff",
+    essence: "font/woff",
+    slash: 4,
 };
 
 /// `font/woff2`
 ///
 /// Reference: \[RFC 8081\]
 pub const WOFF2: Mime = Mime {
-    ttype: "font",
-    subtype: "woff2",
+    essence: "font/woff2",
+    slash: 4,
 };

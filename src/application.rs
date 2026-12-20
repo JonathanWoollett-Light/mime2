@@ -10,1280 +10,1280 @@ use crate::Mime;
 ///
 /// Reference: \[RFC 6015\]
 pub const _1D_INTERLEAVED_PARITYFEC: Mime = Mime {
-    ttype: "application",
-    subtype: "1d-interleaved-parityfec",
+    essence: "application/1d-interleaved-parityfec",
+    slash: 11,
 };
 
 /// `application/3gpdash-qoe-report+xml`
 ///
 /// Reference: \[\_3GPP\]; \[Ozgur\_Oyman\]
 pub const _3GPDASH_QOE_REPORT_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "3gpdash-qoe-report+xml",
+    essence: "application/3gpdash-qoe-report+xml",
+    slash: 11,
 };
 
 /// `application/3gpp-ims+xml`
 ///
 /// Reference: \[\_3GPP\]; \[Dongwook\_Kim\]
 pub const _3GPP_IMS_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "3gpp-ims+xml",
+    essence: "application/3gpp-ims+xml",
+    slash: 11,
 };
 
 /// `application/3gpp-mbs-object-manifest+json`
 ///
 /// Reference: \[\_3GPP\_TSG\_SA\_WG4\]; \[Dongwook\_Kim\]
 pub const _3GPP_MBS_OBJECT_MANIFEST_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "3gpp-mbs-object-manifest+json",
+    essence: "application/3gpp-mbs-object-manifest+json",
+    slash: 11,
 };
 
 /// `application/3gpp-mbs-user-service-descriptions+json`
 ///
 /// Reference: \[\_3GPP\_TSG\_SA\_WG4\]; \[Dongwook\_Kim\]
 pub const _3GPP_MBS_USER_SERVICE_DESCRIPTIONS_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "3gpp-mbs-user-service-descriptions+json",
+    essence: "application/3gpp-mbs-user-service-descriptions+json",
+    slash: 11,
 };
 
 /// `application/3gpp-media-delivery-metrics-report+json`
 ///
 /// Reference: \[\_3GPP\_TSG\_SA\_WG4\]; \[Dongwook\_Kim\]
 pub const _3GPP_MEDIA_DELIVERY_METRICS_REPORT_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "3gpp-media-delivery-metrics-report+json",
+    essence: "application/3gpp-media-delivery-metrics-report+json",
+    slash: 11,
 };
 
 /// `application/3gppHal+json`
 ///
 /// Reference: \[\_3GPP\]; \[Dongwook\_Kim\]
 pub const _3GPPHAL_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "3gppHal+json",
+    essence: "application/3gppHal+json",
+    slash: 11,
 };
 
 /// `application/3gppHalForms+json`
 ///
 /// Reference: \[\_3GPP\]; \[Dongwook\_Kim\]
 pub const _3GPPHALFORMS_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "3gppHalForms+json",
+    essence: "application/3gppHalForms+json",
+    slash: 11,
 };
 
 /// `application/aas+zip`
 ///
 /// Reference: \[Industrial\_Digital\_Twin\_Association\]; \[Sandeep\_Rudra\]
 pub const AAS_ZIP: Mime = Mime {
-    ttype: "application",
-    subtype: "aas+zip",
+    essence: "application/aas+zip",
+    slash: 11,
 };
 
 /// `application/A2L`
 ///
 /// Reference: \[ASAM\]; \[Bernd\_Wenzel\]
 pub const A2L: Mime = Mime {
-    ttype: "application",
-    subtype: "A2L",
+    essence: "application/A2L",
+    slash: 11,
 };
 
 /// `application/ace-groupcomm+cbor`
 ///
 /// Reference: \[RFC 9594\]
 pub const ACE_GROUPCOMM_CBOR: Mime = Mime {
-    ttype: "application",
-    subtype: "ace-groupcomm+cbor",
+    essence: "application/ace-groupcomm+cbor",
+    slash: 11,
 };
 
 /// `application/ace-trl+cbor`
 ///
 /// Reference: \[RFC 9770\]
 pub const ACE_TRL_CBOR: Mime = Mime {
-    ttype: "application",
-    subtype: "ace-trl+cbor",
+    essence: "application/ace-trl+cbor",
+    slash: 11,
 };
 
 /// `application/ace+cbor`
 ///
 /// Reference: \[RFC 9200\]
 pub const ACE_CBOR: Mime = Mime {
-    ttype: "application",
-    subtype: "ace+cbor",
+    essence: "application/ace+cbor",
+    slash: 11,
 };
 
 /// `application/ace+json`
 ///
 /// Reference: \[RFC 9431\]
 pub const ACE_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "ace+json",
+    essence: "application/ace+json",
+    slash: 11,
 };
 
 /// `application/activemessage`
 ///
 /// Reference: \[Ehud\_Shapiro\]
 pub const ACTIVEMESSAGE: Mime = Mime {
-    ttype: "application",
-    subtype: "activemessage",
+    essence: "application/activemessage",
+    slash: 11,
 };
 
 /// `application/activity+json`
 ///
 /// Reference: \[W3C\]; \[Benjamin\_Goering\]
 pub const ACTIVITY_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "activity+json",
+    essence: "application/activity+json",
+    slash: 11,
 };
 
 /// `application/aif+cbor`
 ///
 /// Reference: \[RFC 9237\]
 pub const AIF_CBOR: Mime = Mime {
-    ttype: "application",
-    subtype: "aif+cbor",
+    essence: "application/aif+cbor",
+    slash: 11,
 };
 
 /// `application/aif+json`
 ///
 /// Reference: \[RFC 9237\]
 pub const AIF_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "aif+json",
+    essence: "application/aif+json",
+    slash: 11,
 };
 
 /// `application/alto-cdni+json`
 ///
 /// Reference: \[RFC 9241\]
 pub const ALTO_CDNI_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "alto-cdni+json",
+    essence: "application/alto-cdni+json",
+    slash: 11,
 };
 
 /// `application/alto-cdnifilter+json`
 ///
 /// Reference: \[RFC 9241\]
 pub const ALTO_CDNIFILTER_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "alto-cdnifilter+json",
+    essence: "application/alto-cdnifilter+json",
+    slash: 11,
 };
 
 /// `application/alto-costmap+json`
 ///
 /// Reference: \[RFC 7285\]
 pub const ALTO_COSTMAP_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "alto-costmap+json",
+    essence: "application/alto-costmap+json",
+    slash: 11,
 };
 
 /// `application/alto-costmapfilter+json`
 ///
 /// Reference: \[RFC 7285\]
 pub const ALTO_COSTMAPFILTER_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "alto-costmapfilter+json",
+    essence: "application/alto-costmapfilter+json",
+    slash: 11,
 };
 
 /// `application/alto-directory+json`
 ///
 /// Reference: \[RFC 7285\]
 pub const ALTO_DIRECTORY_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "alto-directory+json",
+    essence: "application/alto-directory+json",
+    slash: 11,
 };
 
 /// `application/alto-endpointprop+json`
 ///
 /// Reference: \[RFC 7285\]
 pub const ALTO_ENDPOINTPROP_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "alto-endpointprop+json",
+    essence: "application/alto-endpointprop+json",
+    slash: 11,
 };
 
 /// `application/alto-endpointpropparams+json`
 ///
 /// Reference: \[RFC 7285\]
 pub const ALTO_ENDPOINTPROPPARAMS_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "alto-endpointpropparams+json",
+    essence: "application/alto-endpointpropparams+json",
+    slash: 11,
 };
 
 /// `application/alto-endpointcost+json`
 ///
 /// Reference: \[RFC 7285\]
 pub const ALTO_ENDPOINTCOST_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "alto-endpointcost+json",
+    essence: "application/alto-endpointcost+json",
+    slash: 11,
 };
 
 /// `application/alto-endpointcostparams+json`
 ///
 /// Reference: \[RFC 7285\]
 pub const ALTO_ENDPOINTCOSTPARAMS_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "alto-endpointcostparams+json",
+    essence: "application/alto-endpointcostparams+json",
+    slash: 11,
 };
 
 /// `application/alto-error+json`
 ///
 /// Reference: \[RFC 7285\]
 pub const ALTO_ERROR_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "alto-error+json",
+    essence: "application/alto-error+json",
+    slash: 11,
 };
 
 /// `application/alto-networkmapfilter+json`
 ///
 /// Reference: \[RFC 7285\]
 pub const ALTO_NETWORKMAPFILTER_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "alto-networkmapfilter+json",
+    essence: "application/alto-networkmapfilter+json",
+    slash: 11,
 };
 
 /// `application/alto-networkmap+json`
 ///
 /// Reference: \[RFC 7285\]
 pub const ALTO_NETWORKMAP_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "alto-networkmap+json",
+    essence: "application/alto-networkmap+json",
+    slash: 11,
 };
 
 /// `application/alto-propmap+json`
 ///
 /// Reference: \[RFC 9240\]
 pub const ALTO_PROPMAP_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "alto-propmap+json",
+    essence: "application/alto-propmap+json",
+    slash: 11,
 };
 
 /// `application/alto-propmapparams+json`
 ///
 /// Reference: \[RFC 9240\]
 pub const ALTO_PROPMAPPARAMS_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "alto-propmapparams+json",
+    essence: "application/alto-propmapparams+json",
+    slash: 11,
 };
 
 /// `application/alto-tips+json`
 ///
 /// Reference: \[RFC 9569\]
 pub const ALTO_TIPS_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "alto-tips+json",
+    essence: "application/alto-tips+json",
+    slash: 11,
 };
 
 /// `application/alto-tipsparams+json`
 ///
 /// Reference: \[RFC 9569\]
 pub const ALTO_TIPSPARAMS_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "alto-tipsparams+json",
+    essence: "application/alto-tipsparams+json",
+    slash: 11,
 };
 
 /// `application/alto-updatestreamcontrol+json`
 ///
 /// Reference: \[RFC 8895\]
 pub const ALTO_UPDATESTREAMCONTROL_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "alto-updatestreamcontrol+json",
+    essence: "application/alto-updatestreamcontrol+json",
+    slash: 11,
 };
 
 /// `application/alto-updatestreamparams+json`
 ///
 /// Reference: \[RFC 8895\]
 pub const ALTO_UPDATESTREAMPARAMS_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "alto-updatestreamparams+json",
+    essence: "application/alto-updatestreamparams+json",
+    slash: 11,
 };
 
 /// `application/AML`
 ///
 /// Reference: \[ASAM\]; \[Bernd\_Wenzel\]
 pub const AML: Mime = Mime {
-    ttype: "application",
-    subtype: "AML",
+    essence: "application/AML",
+    slash: 11,
 };
 
 /// `application/andrew-inset`
 ///
 /// Reference: \[Nathaniel\_Borenstein\]
 pub const ANDREW_INSET: Mime = Mime {
-    ttype: "application",
-    subtype: "andrew-inset",
+    essence: "application/andrew-inset",
+    slash: 11,
 };
 
 /// `application/applefile`
 ///
 /// Reference: \[Patrik\_Faltstrom\]
 pub const APPLEFILE: Mime = Mime {
-    ttype: "application",
-    subtype: "applefile",
+    essence: "application/applefile",
+    slash: 11,
 };
 
 /// `application/asyncapi+json`
 ///
 /// Reference: \[Linux\_Foundation\]; \[AsyncAPI\_Initiative\]
 pub const ASYNCAPI_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "asyncapi+json",
+    essence: "application/asyncapi+json",
+    slash: 11,
 };
 
 /// `application/asyncapi+yaml`
 ///
 /// Reference: \[Linux\_Foundation\]; \[AsyncAPI\_Initiative\]
 pub const ASYNCAPI_YAML: Mime = Mime {
-    ttype: "application",
-    subtype: "asyncapi+yaml",
+    essence: "application/asyncapi+yaml",
+    slash: 11,
 };
 
 /// `application/at+jwt`
 ///
 /// Reference: \[RFC 9068\]
 pub const AT_JWT: Mime = Mime {
-    ttype: "application",
-    subtype: "at+jwt",
+    essence: "application/at+jwt",
+    slash: 11,
 };
 
 /// `application/ATF`
 ///
 /// Reference: \[ASAM\]; \[Bernd\_Wenzel\]
 pub const ATF: Mime = Mime {
-    ttype: "application",
-    subtype: "ATF",
+    essence: "application/ATF",
+    slash: 11,
 };
 
 /// `application/ATFX`
 ///
 /// Reference: \[ASAM\]; \[Bernd\_Wenzel\]
 pub const ATFX: Mime = Mime {
-    ttype: "application",
-    subtype: "ATFX",
+    essence: "application/ATFX",
+    slash: 11,
 };
 
 /// `application/atom+xml`
 ///
 /// Reference: \[RFC 4287\]; \[RFC 5023\]
 pub const ATOM_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "atom+xml",
+    essence: "application/atom+xml",
+    slash: 11,
 };
 
 /// `application/atomcat+xml`
 ///
 /// Reference: \[RFC 5023\]
 pub const ATOMCAT_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "atomcat+xml",
+    essence: "application/atomcat+xml",
+    slash: 11,
 };
 
 /// `application/atomdeleted+xml`
 ///
 /// Reference: \[RFC 6721\]
 pub const ATOMDELETED_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "atomdeleted+xml",
+    essence: "application/atomdeleted+xml",
+    slash: 11,
 };
 
 /// `application/atomicmail`
 ///
 /// Reference: \[Nathaniel\_Borenstein\]
 pub const ATOMICMAIL: Mime = Mime {
-    ttype: "application",
-    subtype: "atomicmail",
+    essence: "application/atomicmail",
+    slash: 11,
 };
 
 /// `application/atomsvc+xml`
 ///
 /// Reference: \[RFC 5023\]
 pub const ATOMSVC_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "atomsvc+xml",
+    essence: "application/atomsvc+xml",
+    slash: 11,
 };
 
 /// `application/atsc-dwd+xml`
 ///
 /// Reference: \[ATSC\]
 pub const ATSC_DWD_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "atsc-dwd+xml",
+    essence: "application/atsc-dwd+xml",
+    slash: 11,
 };
 
 /// `application/atsc-dynamic-event-message`
 ///
 /// Reference: \[ATSC\]
 pub const ATSC_DYNAMIC_EVENT_MESSAGE: Mime = Mime {
-    ttype: "application",
-    subtype: "atsc-dynamic-event-message",
+    essence: "application/atsc-dynamic-event-message",
+    slash: 11,
 };
 
 /// `application/atsc-held+xml`
 ///
 /// Reference: \[ATSC\]
 pub const ATSC_HELD_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "atsc-held+xml",
+    essence: "application/atsc-held+xml",
+    slash: 11,
 };
 
 /// `application/atsc-rdt+json`
 ///
 /// Reference: \[ATSC\]
 pub const ATSC_RDT_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "atsc-rdt+json",
+    essence: "application/atsc-rdt+json",
+    slash: 11,
 };
 
 /// `application/atsc-rsat+xml`
 ///
 /// Reference: \[ATSC\]
 pub const ATSC_RSAT_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "atsc-rsat+xml",
+    essence: "application/atsc-rsat+xml",
+    slash: 11,
 };
 
 /// `application/ATXML`
 ///
 /// Reference: \[ASAM\]; \[Bernd\_Wenzel\]
 pub const ATXML: Mime = Mime {
-    ttype: "application",
-    subtype: "ATXML",
+    essence: "application/ATXML",
+    slash: 11,
 };
 
 /// `application/auth-policy+xml`
 ///
 /// Reference: \[RFC 4745\]
 pub const AUTH_POLICY_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "auth-policy+xml",
+    essence: "application/auth-policy+xml",
+    slash: 11,
 };
 
 /// `application/automationml-aml+xml`
 ///
 /// Reference: \[AutomationML\_e.V.\]
 pub const AUTOMATIONML_AML_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "automationml-aml+xml",
+    essence: "application/automationml-aml+xml",
+    slash: 11,
 };
 
 /// `application/automationml-amlx+zip`
 ///
 /// Reference: \[AutomationML\_e.V.\]
 pub const AUTOMATIONML_AMLX_ZIP: Mime = Mime {
-    ttype: "application",
-    subtype: "automationml-amlx+zip",
+    essence: "application/automationml-amlx+zip",
+    slash: 11,
 };
 
 /// `application/bacnet-xdd+zip`
 ///
 /// Reference: \[ASHRAE\]; \[Dave\_Robin\]
 pub const BACNET_XDD_ZIP: Mime = Mime {
-    ttype: "application",
-    subtype: "bacnet-xdd+zip",
+    essence: "application/bacnet-xdd+zip",
+    slash: 11,
 };
 
 /// `application/batch-SMTP`
 ///
 /// Reference: \[RFC 2442\]
 pub const BATCH_SMTP: Mime = Mime {
-    ttype: "application",
-    subtype: "batch-SMTP",
+    essence: "application/batch-SMTP",
+    slash: 11,
 };
 
 /// `application/beep+xml`
 ///
 /// Reference: \[RFC 3080\]
 pub const BEEP_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "beep+xml",
+    essence: "application/beep+xml",
+    slash: 11,
 };
 
 /// `application/bufr`
 ///
 /// Reference: \[World\_Meterological\_Organization\]; \[Anna\_Milan\]
 pub const BUFR: Mime = Mime {
-    ttype: "application",
-    subtype: "bufr",
+    essence: "application/bufr",
+    slash: 11,
 };
 
 /// `application/c2pa`
 ///
 /// Reference: \[C2PA\]; \[Leonard\_Rosenthol\]
 pub const C2PA: Mime = Mime {
-    ttype: "application",
-    subtype: "c2pa",
+    essence: "application/c2pa",
+    slash: 11,
 };
 
 /// `application/calendar+json`
 ///
 /// Reference: \[RFC 7265\]
 pub const CALENDAR_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "calendar+json",
+    essence: "application/calendar+json",
+    slash: 11,
 };
 
 /// `application/calendar+xml`
 ///
 /// Reference: \[RFC 6321\]
 pub const CALENDAR_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "calendar+xml",
+    essence: "application/calendar+xml",
+    slash: 11,
 };
 
 /// `application/call-completion`
 ///
 /// Reference: \[RFC 6910\]
 pub const CALL_COMPLETION: Mime = Mime {
-    ttype: "application",
-    subtype: "call-completion",
+    essence: "application/call-completion",
+    slash: 11,
 };
 
 /// `application/CALS-1840`
 ///
 /// Reference: \[RFC 1895\]
 pub const CALS_1840: Mime = Mime {
-    ttype: "application",
-    subtype: "CALS-1840",
+    essence: "application/CALS-1840",
+    slash: 11,
 };
 
 /// `application/captive+json`
 ///
 /// Reference: \[RFC 8908\]
 pub const CAPTIVE_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "captive+json",
+    essence: "application/captive+json",
+    slash: 11,
 };
 
 /// `application/cbor`
 ///
 /// Reference: \[RFC 8949\]
 pub const CBOR: Mime = Mime {
-    ttype: "application",
-    subtype: "cbor",
+    essence: "application/cbor",
+    slash: 11,
 };
 
 /// `application/cbor-seq`
 ///
 /// Reference: \[RFC 8742\]
 pub const CBOR_SEQ: Mime = Mime {
-    ttype: "application",
-    subtype: "cbor-seq",
+    essence: "application/cbor-seq",
+    slash: 11,
 };
 
 /// `application/cccex`
 ///
 /// Reference: \[\_3GPP\]
 pub const CCCEX: Mime = Mime {
-    ttype: "application",
-    subtype: "cccex",
+    essence: "application/cccex",
+    slash: 11,
 };
 
 /// `application/ccmp+xml`
 ///
 /// Reference: \[RFC 6503\]
 pub const CCMP_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "ccmp+xml",
+    essence: "application/ccmp+xml",
+    slash: 11,
 };
 
 /// `application/ccxml+xml`
 ///
 /// Reference: \[RFC 4267\]
 pub const CCXML_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "ccxml+xml",
+    essence: "application/ccxml+xml",
+    slash: 11,
 };
 
 /// `application/cda+xml`
 ///
 /// Reference: \[HL7\]; \[Marc\_Duteau\]
 pub const CDA_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "cda+xml",
+    essence: "application/cda+xml",
+    slash: 11,
 };
 
 /// `application/CDFX+XML`
 ///
 /// Reference: \[ASAM\]; \[Bernd\_Wenzel\]
 pub const CDFX_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "CDFX+XML",
+    essence: "application/CDFX+XML",
+    slash: 11,
 };
 
 /// `application/cdmi-capability`
 ///
 /// Reference: \[RFC 6208\]
 pub const CDMI_CAPABILITY: Mime = Mime {
-    ttype: "application",
-    subtype: "cdmi-capability",
+    essence: "application/cdmi-capability",
+    slash: 11,
 };
 
 /// `application/cdmi-container`
 ///
 /// Reference: \[RFC 6208\]
 pub const CDMI_CONTAINER: Mime = Mime {
-    ttype: "application",
-    subtype: "cdmi-container",
+    essence: "application/cdmi-container",
+    slash: 11,
 };
 
 /// `application/cdmi-domain`
 ///
 /// Reference: \[RFC 6208\]
 pub const CDMI_DOMAIN: Mime = Mime {
-    ttype: "application",
-    subtype: "cdmi-domain",
+    essence: "application/cdmi-domain",
+    slash: 11,
 };
 
 /// `application/cdmi-object`
 ///
 /// Reference: \[RFC 6208\]
 pub const CDMI_OBJECT: Mime = Mime {
-    ttype: "application",
-    subtype: "cdmi-object",
+    essence: "application/cdmi-object",
+    slash: 11,
 };
 
 /// `application/cdmi-queue`
 ///
 /// Reference: \[RFC 6208\]
 pub const CDMI_QUEUE: Mime = Mime {
-    ttype: "application",
-    subtype: "cdmi-queue",
+    essence: "application/cdmi-queue",
+    slash: 11,
 };
 
 /// `application/cdni`
 ///
 /// Reference: \[RFC 7736\]
 pub const CDNI: Mime = Mime {
-    ttype: "application",
-    subtype: "cdni",
+    essence: "application/cdni",
+    slash: 11,
 };
 
 /// `application/ce+cbor`
 ///
 /// Reference: \[TCG DICE\]; \[TCG\_DICE\_WG\]; \[Ned\_M.\_Smith\]
 pub const CE_CBOR: Mime = Mime {
-    ttype: "application",
-    subtype: "ce+cbor",
+    essence: "application/ce+cbor",
+    slash: 11,
 };
 
 /// `application/CEA`
 ///
 /// Reference: \[ASAM\]; \[Bernd\_Wenzel\]
 pub const CEA: Mime = Mime {
-    ttype: "application",
-    subtype: "CEA",
+    essence: "application/CEA",
+    slash: 11,
 };
 
 /// `application/cea-2018+xml`
 ///
 /// Reference: \[Gottfried\_Zimmermann\]
 pub const CEA_2018_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "cea-2018+xml",
+    essence: "application/cea-2018+xml",
+    slash: 11,
 };
 
 /// `application/cellml+xml`
 ///
 /// Reference: \[RFC 4708\]
 pub const CELLML_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "cellml+xml",
+    essence: "application/cellml+xml",
+    slash: 11,
 };
 
 /// `application/cfw`
 ///
 /// Reference: \[RFC 6230\]
 pub const CFW: Mime = Mime {
-    ttype: "application",
-    subtype: "cfw",
+    essence: "application/cfw",
+    slash: 11,
 };
 
 /// `application/cid`
 ///
 /// Reference: \[W3C\_Verifiable\_Credentials\_WG\]; \[Michael\_B\_Jones\]
 pub const CID: Mime = Mime {
-    ttype: "application",
-    subtype: "cid",
+    essence: "application/cid",
+    slash: 11,
 };
 
 /// `application/cid-edhoc+cbor-seq`
 ///
 /// Reference: \[RFC 9528\]
 pub const CID_EDHOC_CBOR_SEQ: Mime = Mime {
-    ttype: "application",
-    subtype: "cid-edhoc+cbor-seq",
+    essence: "application/cid-edhoc+cbor-seq",
+    slash: 11,
 };
 
 /// `application/city+json`
 ///
 /// Reference: \[OGC\]; \[Scott\_Simmons\]
 pub const CITY_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "city+json",
+    essence: "application/city+json",
+    slash: 11,
 };
 
 /// `application/city+json-seq`
 ///
 /// Reference: \[OGC\]; \[Scott\_Simmons\]
 pub const CITY_JSON_SEQ: Mime = Mime {
-    ttype: "application",
-    subtype: "city+json-seq",
+    essence: "application/city+json-seq",
+    slash: 11,
 };
 
 /// `application/client-authentication+jwt`
 ///
 /// Reference: \[RFC 10070\]
 pub const CLIENT_AUTHENTICATION_JWT: Mime = Mime {
-    ttype: "application",
-    subtype: "client-authentication+jwt",
+    essence: "application/client-authentication+jwt",
+    slash: 11,
 };
 
 /// `application/cloudevents-batch+json`
 ///
 /// Reference: \[Linux\_Foundation\]; \[CloudEvents\_Maintainers\]
 pub const CLOUDEVENTS_BATCH_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "cloudevents-batch+json",
+    essence: "application/cloudevents-batch+json",
+    slash: 11,
 };
 
 /// `application/cloudevents+json`
 ///
 /// Reference: \[Linux\_Foundation\]; \[CloudEvents\_Maintainers\]
 pub const CLOUDEVENTS_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "cloudevents+json",
+    essence: "application/cloudevents+json",
+    slash: 11,
 };
 
 /// `application/clr`
 ///
 /// Reference: \[IMS\_Global\]; \[Andy\_Miller\]
 pub const CLR: Mime = Mime {
-    ttype: "application",
-    subtype: "clr",
+    essence: "application/clr",
+    slash: 11,
 };
 
 /// `application/clue_info+xml`
 ///
 /// Reference: \[RFC 8846\]
 pub const CLUE_INFO_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "clue_info+xml",
+    essence: "application/clue_info+xml",
+    slash: 11,
 };
 
 /// `application/clue+xml`
 ///
 /// Reference: \[RFC 8847\]
 pub const CLUE_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "clue+xml",
+    essence: "application/clue+xml",
+    slash: 11,
 };
 
 /// `application/cmcd`
 ///
 /// Reference: \[CTA\]; \[Alexandra\_Blasgen\]
 pub const CMCD: Mime = Mime {
-    ttype: "application",
-    subtype: "cmcd",
+    essence: "application/cmcd",
+    slash: 11,
 };
 
 /// `application/cms`
 ///
 /// Reference: \[RFC 7193\]
 pub const CMS: Mime = Mime {
-    ttype: "application",
-    subtype: "cms",
+    essence: "application/cms",
+    slash: 11,
 };
 
 /// `application/cmw+cbor`
 ///
 /// Reference: \[RFC 9999, Section 3.1, 3.2, 3.3\]
 pub const CMW_CBOR: Mime = Mime {
-    ttype: "application",
-    subtype: "cmw+cbor",
+    essence: "application/cmw+cbor",
+    slash: 11,
 };
 
 /// `application/cmw+cose`
 ///
 /// Reference: \[RFC 9999, Section 4.1\]
 pub const CMW_COSE: Mime = Mime {
-    ttype: "application",
-    subtype: "cmw+cose",
+    essence: "application/cmw+cose",
+    slash: 11,
 };
 
 /// `application/cmw+json`
 ///
 /// Reference: \[RFC 9999, Section 3.1, 3.2\]
 pub const CMW_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "cmw+json",
+    essence: "application/cmw+json",
+    slash: 11,
 };
 
 /// `application/cmw+jws`
 ///
 /// Reference: \[RFC 9999, Section 4.2\]
 pub const CMW_JWS: Mime = Mime {
-    ttype: "application",
-    subtype: "cmw+jws",
+    essence: "application/cmw+jws",
+    slash: 11,
 };
 
 /// `application/cnrp+xml`
 ///
 /// Reference: \[RFC 3367\]
 pub const CNRP_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "cnrp+xml",
+    essence: "application/cnrp+xml",
+    slash: 11,
 };
 
 /// `application/coap-eap`
 ///
 /// Reference: \[RFC 9820\]
 pub const COAP_EAP: Mime = Mime {
-    ttype: "application",
-    subtype: "coap-eap",
+    essence: "application/coap-eap",
+    slash: 11,
 };
 
 /// `application/coap-group+json`
 ///
 /// Reference: \[RFC 7390\]
 pub const COAP_GROUP_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "coap-group+json",
+    essence: "application/coap-group+json",
+    slash: 11,
 };
 
 /// `application/coap-payload`
 ///
 /// Reference: \[RFC 8075\]
 pub const COAP_PAYLOAD: Mime = Mime {
-    ttype: "application",
-    subtype: "coap-payload",
+    essence: "application/coap-payload",
+    slash: 11,
 };
 
 /// `application/commonground`
 ///
 /// Reference: \[David\_Glazer\]
 pub const COMMONGROUND: Mime = Mime {
-    ttype: "application",
-    subtype: "commonground",
+    essence: "application/commonground",
+    slash: 11,
 };
 
 /// `application/concise-problem-details+cbor`
 ///
 /// Reference: \[RFC 9290, Section 6.3\]
 pub const CONCISE_PROBLEM_DETAILS_CBOR: Mime = Mime {
-    ttype: "application",
-    subtype: "concise-problem-details+cbor",
+    essence: "application/concise-problem-details+cbor",
+    slash: 11,
 };
 
 /// `application/conference-info+xml`
 ///
 /// Reference: \[RFC 4575\]
 pub const CONFERENCE_INFO_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "conference-info+xml",
+    essence: "application/conference-info+xml",
+    slash: 11,
 };
 
 /// `application/cpl+xml`
 ///
 /// Reference: \[RFC 3880\]
 pub const CPL_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "cpl+xml",
+    essence: "application/cpl+xml",
+    slash: 11,
 };
 
 /// `application/cose`
 ///
 /// Reference: \[RFC 9052\]
 pub const COSE: Mime = Mime {
-    ttype: "application",
-    subtype: "cose",
+    essence: "application/cose",
+    slash: 11,
 };
 
 /// `application/cose-c509+cbor`
 ///
 /// Reference: \[RFC-ietf-cose-cbor-encoded-cert-20\]
 pub const COSE_C509_CBOR: Mime = Mime {
-    ttype: "application",
-    subtype: "cose-c509+cbor",
+    essence: "application/cose-c509+cbor",
+    slash: 11,
 };
 
 /// `application/cose-c509-cert+cbor`
 ///
 /// Reference: \[RFC-ietf-cose-cbor-encoded-cert-20\]
 pub const COSE_C509_CERT_CBOR: Mime = Mime {
-    ttype: "application",
-    subtype: "cose-c509-cert+cbor",
+    essence: "application/cose-c509-cert+cbor",
+    slash: 11,
 };
 
 /// `application/cose-c509-crtemplate+cbor`
 ///
 /// Reference: \[RFC-ietf-cose-cbor-encoded-cert-20\]
 pub const COSE_C509_CRTEMPLATE_CBOR: Mime = Mime {
-    ttype: "application",
-    subtype: "cose-c509-crtemplate+cbor",
+    essence: "application/cose-c509-crtemplate+cbor",
+    slash: 11,
 };
 
 /// `application/cose-c509-pem+cbor`
 ///
 /// Reference: \[RFC-ietf-cose-cbor-encoded-cert-20\]
 pub const COSE_C509_PEM_CBOR: Mime = Mime {
-    ttype: "application",
-    subtype: "cose-c509-pem+cbor",
+    essence: "application/cose-c509-pem+cbor",
+    slash: 11,
 };
 
 /// `application/cose-c509-pkcs10+cbor`
 ///
 /// Reference: \[RFC-ietf-cose-cbor-encoded-cert-20\]
 pub const COSE_C509_PKCS10_CBOR: Mime = Mime {
-    ttype: "application",
-    subtype: "cose-c509-pkcs10+cbor",
+    essence: "application/cose-c509-pkcs10+cbor",
+    slash: 11,
 };
 
 /// `application/cose-c509-privkey+cbor`
 ///
 /// Reference: \[RFC-ietf-cose-cbor-encoded-cert-20\]
 pub const COSE_C509_PRIVKEY_CBOR: Mime = Mime {
-    ttype: "application",
-    subtype: "cose-c509-privkey+cbor",
+    essence: "application/cose-c509-privkey+cbor",
+    slash: 11,
 };
 
 /// `application/cose-certhash+cbor`
 ///
 /// Reference: \[RFC-ietf-cose-cbor-encoded-cert-20\]
 pub const COSE_CERTHASH_CBOR: Mime = Mime {
-    ttype: "application",
-    subtype: "cose-certhash+cbor",
+    essence: "application/cose-certhash+cbor",
+    slash: 11,
 };
 
 /// `application/cose-key`
 ///
 /// Reference: \[RFC 9052\]
 pub const COSE_KEY: Mime = Mime {
-    ttype: "application",
-    subtype: "cose-key",
+    essence: "application/cose-key",
+    slash: 11,
 };
 
 /// `application/cose-key-set`
 ///
 /// Reference: \[RFC 9052\]
 pub const COSE_KEY_SET: Mime = Mime {
-    ttype: "application",
-    subtype: "cose-key-set",
+    essence: "application/cose-key-set",
+    slash: 11,
 };
 
 /// `application/cose-x509`
 ///
 /// Reference: \[RFC 9360\]
 pub const COSE_X509: Mime = Mime {
-    ttype: "application",
-    subtype: "cose-x509",
+    essence: "application/cose-x509",
+    slash: 11,
 };
 
 /// `application/csrattrs`
 ///
 /// Reference: \[RFC 7030\]
 pub const CSRATTRS: Mime = Mime {
-    ttype: "application",
-    subtype: "csrattrs",
+    essence: "application/csrattrs",
+    slash: 11,
 };
 
 /// `application/csta+xml`
 ///
 /// Reference: \[Ecma\_International\_Helpdesk\]
 pub const CSTA_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "csta+xml",
+    essence: "application/csta+xml",
+    slash: 11,
 };
 
 /// `application/CSTAdata+xml`
 ///
 /// Reference: \[Ecma\_International\_Helpdesk\]
 pub const CSTADATA_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "CSTAdata+xml",
+    essence: "application/CSTAdata+xml",
+    slash: 11,
 };
 
 /// `application/csvm+json`
 ///
 /// Reference: \[W3C\]; \[Ivan\_Herman\]
 pub const CSVM_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "csvm+json",
+    essence: "application/csvm+json",
+    slash: 11,
 };
 
 /// `application/cwl`
 ///
 /// Reference: \[CWL\_Project\]; \[Michael\_R.\_Crusoe\]
 pub const CWL: Mime = Mime {
-    ttype: "application",
-    subtype: "cwl",
+    essence: "application/cwl",
+    slash: 11,
 };
 
 /// `application/cwl+json`
 ///
 /// Reference: \[CWL\_Project\]; \[Michael\_R.\_Crusoe\]
 pub const CWL_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "cwl+json",
+    essence: "application/cwl+json",
+    slash: 11,
 };
 
 /// `application/cwl+yaml`
 ///
 /// Reference: \[CWL\_Project\]; \[Michael\_R.\_Crusoe\]
 pub const CWL_YAML: Mime = Mime {
-    ttype: "application",
-    subtype: "cwl+yaml",
+    essence: "application/cwl+yaml",
+    slash: 11,
 };
 
 /// `application/cwt`
 ///
 /// Reference: \[RFC 8392\]
 pub const CWT: Mime = Mime {
-    ttype: "application",
-    subtype: "cwt",
+    essence: "application/cwt",
+    slash: 11,
 };
 
 /// `application/cybercash`
 ///
 /// Reference: \[Donald\_E.\_Eastlake\_3rd\]
 pub const CYBERCASH: Mime = Mime {
-    ttype: "application",
-    subtype: "cybercash",
+    essence: "application/cybercash",
+    slash: 11,
 };
 
 /// `application/dash+xml`
 ///
 /// Reference: \[ISO-IEC\_JTC\_1\]; \[Thomas\_Stockhammer\]
 pub const DASH_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "dash+xml",
+    essence: "application/dash+xml",
+    slash: 11,
 };
 
 /// `application/dash-patch+xml`
 ///
 /// Reference: \[ISO-IEC\_JTC\_1\]
 pub const DASH_PATCH_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "dash-patch+xml",
+    essence: "application/dash-patch+xml",
+    slash: 11,
 };
 
 /// `application/dashdelta`
 ///
 /// Reference: \[David\_Furbeck\]
 pub const DASHDELTA: Mime = Mime {
-    ttype: "application",
-    subtype: "dashdelta",
+    essence: "application/dashdelta",
+    slash: 11,
 };
 
 /// `application/davmount+xml`
 ///
 /// Reference: \[RFC 4709\]
 pub const DAVMOUNT_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "davmount+xml",
+    essence: "application/davmount+xml",
+    slash: 11,
 };
 
 /// `application/dc+sd-jwt`
 ///
 /// Reference: \[RFC-ietf-oauth-sd-jwt-vc-28\]
 pub const DC_SD_JWT: Mime = Mime {
-    ttype: "application",
-    subtype: "dc+sd-jwt",
+    essence: "application/dc+sd-jwt",
+    slash: 11,
 };
 
 /// `application/dca-rft`
 ///
 /// Reference: \[Larry\_Campbell\]
 pub const DCA_RFT: Mime = Mime {
-    ttype: "application",
-    subtype: "dca-rft",
+    essence: "application/dca-rft",
+    slash: 11,
 };
 
 /// `application/DCD`
 ///
 /// Reference: \[ASAM\]; \[Bernd\_Wenzel\]
 pub const DCD: Mime = Mime {
-    ttype: "application",
-    subtype: "DCD",
+    essence: "application/DCD",
+    slash: 11,
 };
 
 /// `application/dec-dx`
 ///
 /// Reference: \[Larry\_Campbell\]
 pub const DEC_DX: Mime = Mime {
-    ttype: "application",
-    subtype: "dec-dx",
+    essence: "application/dec-dx",
+    slash: 11,
 };
 
 /// `application/dialog-info+xml`
 ///
 /// Reference: \[RFC 4235\]
 pub const DIALOG_INFO_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "dialog-info+xml",
+    essence: "application/dialog-info+xml",
+    slash: 11,
 };
 
 /// `application/dicom`
 ///
 /// Reference: \[RFC 3240\]
 pub const DICOM: Mime = Mime {
-    ttype: "application",
-    subtype: "dicom",
+    essence: "application/dicom",
+    slash: 11,
 };
 
 /// `application/dicom+json`
 ///
 /// Reference: \[DICOM\_Standard\_Committee\]; \[David\_Clunie\]
 pub const DICOM_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "dicom+json",
+    essence: "application/dicom+json",
+    slash: 11,
 };
 
 /// `application/dicom+xml`
 ///
 /// Reference: \[DICOM\_Standard\_Committee\]; \[David\_Clunie\]
 pub const DICOM_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "dicom+xml",
+    essence: "application/dicom+xml",
+    slash: 11,
 };
 
 /// `application/did`
 ///
 /// Reference: \[W3C\_DID\_WG\]
 pub const DID: Mime = Mime {
-    ttype: "application",
-    subtype: "did",
+    essence: "application/did",
+    slash: 11,
 };
 
 /// `application/DII`
 ///
 /// Reference: \[ASAM\]; \[Bernd\_Wenzel\]
 pub const DII: Mime = Mime {
-    ttype: "application",
-    subtype: "DII",
+    essence: "application/DII",
+    slash: 11,
 };
 
 /// `application/DIT`
 ///
 /// Reference: \[ASAM\]; \[Bernd\_Wenzel\]
 pub const DIT: Mime = Mime {
-    ttype: "application",
-    subtype: "DIT",
+    essence: "application/DIT",
+    slash: 11,
 };
 
 /// `application/dns`
 ///
 /// Reference: \[RFC 4027\]
 pub const DNS: Mime = Mime {
-    ttype: "application",
-    subtype: "dns",
+    essence: "application/dns",
+    slash: 11,
 };
 
 /// `application/dns+json`
 ///
 /// Reference: \[RFC 8427\]
 pub const DNS_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "dns+json",
+    essence: "application/dns+json",
+    slash: 11,
 };
 
 /// `application/dns-message`
 ///
 /// Reference: \[RFC 8484\]
 pub const DNS_MESSAGE: Mime = Mime {
-    ttype: "application",
-    subtype: "dns-message",
+    essence: "application/dns-message",
+    slash: 11,
 };
 
 /// `application/dots+cbor`
 ///
 /// Reference: \[RFC 9132\]
 pub const DOTS_CBOR: Mime = Mime {
-    ttype: "application",
-    subtype: "dots+cbor",
+    essence: "application/dots+cbor",
+    slash: 11,
 };
 
 /// `application/dpop+jwt`
 ///
 /// Reference: \[RFC 9449\]
 pub const DPOP_JWT: Mime = Mime {
-    ttype: "application",
-    subtype: "dpop+jwt",
+    essence: "application/dpop+jwt",
+    slash: 11,
 };
 
 /// `application/dskpp+xml`
 ///
 /// Reference: \[RFC 6063\]
 pub const DSKPP_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "dskpp+xml",
+    essence: "application/dskpp+xml",
+    slash: 11,
 };
 
 /// `application/dssc+der`
 ///
 /// Reference: \[RFC 5698\]
 pub const DSSC_DER: Mime = Mime {
-    ttype: "application",
-    subtype: "dssc+der",
+    essence: "application/dssc+der",
+    slash: 11,
 };
 
 /// `application/dssc+xml`
 ///
 /// Reference: \[RFC 5698\]
 pub const DSSC_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "dssc+xml",
+    essence: "application/dssc+xml",
+    slash: 11,
 };
 
 /// `application/dvcs`
 ///
 /// Reference: \[RFC 3029\]
 pub const DVCS: Mime = Mime {
-    ttype: "application",
-    subtype: "dvcs",
+    essence: "application/dvcs",
+    slash: 11,
 };
 
 /// `application/eat+cwt`
 ///
 /// Reference: \[RFC 9782\]
 pub const EAT_CWT: Mime = Mime {
-    ttype: "application",
-    subtype: "eat+cwt",
+    essence: "application/eat+cwt",
+    slash: 11,
 };
 
 /// `application/eat+jwt`
 ///
 /// Reference: \[RFC 9782\]
 pub const EAT_JWT: Mime = Mime {
-    ttype: "application",
-    subtype: "eat+jwt",
+    essence: "application/eat+jwt",
+    slash: 11,
 };
 
 /// `application/eat-bun+cbor`
 ///
 /// Reference: \[RFC 9782\]
 pub const EAT_BUN_CBOR: Mime = Mime {
-    ttype: "application",
-    subtype: "eat-bun+cbor",
+    essence: "application/eat-bun+cbor",
+    slash: 11,
 };
 
 /// `application/eat-bun+json`
 ///
 /// Reference: \[RFC 9782\]
 pub const EAT_BUN_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "eat-bun+json",
+    essence: "application/eat-bun+json",
+    slash: 11,
 };
 
 /// `application/eat-ucs+cbor`
 ///
 /// Reference: \[RFC 9782\]
 pub const EAT_UCS_CBOR: Mime = Mime {
-    ttype: "application",
-    subtype: "eat-ucs+cbor",
+    essence: "application/eat-ucs+cbor",
+    slash: 11,
 };
 
 /// `application/eat-ucs+json`
 ///
 /// Reference: \[RFC 9782\]
 pub const EAT_UCS_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "eat-ucs+json",
+    essence: "application/eat-ucs+json",
+    slash: 11,
 };
 
 /// `application/ecmascript`
@@ -1292,304 +1292,304 @@ pub const EAT_UCS_JSON: Mime = Mime {
 ///
 /// Reference: \[RFC 4329\]; \[RFC 9239\]
 pub const ECMASCRIPT: Mime = Mime {
-    ttype: "application",
-    subtype: "ecmascript",
+    essence: "application/ecmascript",
+    slash: 11,
 };
 
 /// `application/edhoc+cbor-seq`
 ///
 /// Reference: \[RFC 9528\]
 pub const EDHOC_CBOR_SEQ: Mime = Mime {
-    ttype: "application",
-    subtype: "edhoc+cbor-seq",
+    essence: "application/edhoc+cbor-seq",
+    slash: 11,
 };
 
 /// `application/EDI-consent`
 ///
 /// Reference: \[RFC 1767\]
 pub const EDI_CONSENT: Mime = Mime {
-    ttype: "application",
-    subtype: "EDI-consent",
+    essence: "application/EDI-consent",
+    slash: 11,
 };
 
 /// `application/EDIFACT`
 ///
 /// Reference: \[RFC 1767\]
 pub const EDIFACT: Mime = Mime {
-    ttype: "application",
-    subtype: "EDIFACT",
+    essence: "application/EDIFACT",
+    slash: 11,
 };
 
 /// `application/EDI-X12`
 ///
 /// Reference: \[RFC 1767\]
 pub const EDI_X12: Mime = Mime {
-    ttype: "application",
-    subtype: "EDI-X12",
+    essence: "application/EDI-X12",
+    slash: 11,
 };
 
 /// `application/efi`
 ///
 /// Reference: \[UEFI\_Forum\]; \[Samer\_El-Haj-Mahmoud\]
 pub const EFI: Mime = Mime {
-    ttype: "application",
-    subtype: "efi",
+    essence: "application/efi",
+    slash: 11,
 };
 
 /// `application/elm+json`
 ///
 /// Reference: \[HL7\]; \[Bryn\_Rhodes\]
 pub const ELM_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "elm+json",
+    essence: "application/elm+json",
+    slash: 11,
 };
 
 /// `application/elm+xml`
 ///
 /// Reference: \[HL7\]; \[Bryn\_Rhodes\]
 pub const ELM_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "elm+xml",
+    essence: "application/elm+xml",
+    slash: 11,
 };
 
 /// `application/EmergencyCallData.cap+xml`
 ///
 /// Reference: \[RFC 8876\]
 pub const EMERGENCYCALLDATA_CAP_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "EmergencyCallData.cap+xml",
+    essence: "application/EmergencyCallData.cap+xml",
+    slash: 11,
 };
 
 /// `application/EmergencyCallData.Comment+xml`
 ///
 /// Reference: \[RFC 7852\]
 pub const EMERGENCYCALLDATA_COMMENT_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "EmergencyCallData.Comment+xml",
+    essence: "application/EmergencyCallData.Comment+xml",
+    slash: 11,
 };
 
 /// `application/EmergencyCallData.Control+xml`
 ///
 /// Reference: \[RFC 8147\]
 pub const EMERGENCYCALLDATA_CONTROL_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "EmergencyCallData.Control+xml",
+    essence: "application/EmergencyCallData.Control+xml",
+    slash: 11,
 };
 
 /// `application/EmergencyCallData.DeviceInfo+xml`
 ///
 /// Reference: \[RFC 7852\]
 pub const EMERGENCYCALLDATA_DEVICEINFO_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "EmergencyCallData.DeviceInfo+xml",
+    essence: "application/EmergencyCallData.DeviceInfo+xml",
+    slash: 11,
 };
 
 /// `application/EmergencyCallData.eCall.MSD`
 ///
 /// Reference: \[RFC 8147\]
 pub const EMERGENCYCALLDATA_ECALL_MSD: Mime = Mime {
-    ttype: "application",
-    subtype: "EmergencyCallData.eCall.MSD",
+    essence: "application/EmergencyCallData.eCall.MSD",
+    slash: 11,
 };
 
 /// `application/EmergencyCallData.LegacyESN+json`
 ///
 /// Reference: \[NENA\]; \[Randall\_Gellens\]
 pub const EMERGENCYCALLDATA_LEGACYESN_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "EmergencyCallData.LegacyESN+json",
+    essence: "application/EmergencyCallData.LegacyESN+json",
+    slash: 11,
 };
 
 /// `application/EmergencyCallData.ProviderInfo+xml`
 ///
 /// Reference: \[RFC 7852\]
 pub const EMERGENCYCALLDATA_PROVIDERINFO_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "EmergencyCallData.ProviderInfo+xml",
+    essence: "application/EmergencyCallData.ProviderInfo+xml",
+    slash: 11,
 };
 
 /// `application/EmergencyCallData.ServiceInfo+xml`
 ///
 /// Reference: \[RFC 7852\]
 pub const EMERGENCYCALLDATA_SERVICEINFO_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "EmergencyCallData.ServiceInfo+xml",
+    essence: "application/EmergencyCallData.ServiceInfo+xml",
+    slash: 11,
 };
 
 /// `application/EmergencyCallData.SubscriberInfo+xml`
 ///
 /// Reference: \[RFC 7852\]
 pub const EMERGENCYCALLDATA_SUBSCRIBERINFO_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "EmergencyCallData.SubscriberInfo+xml",
+    essence: "application/EmergencyCallData.SubscriberInfo+xml",
+    slash: 11,
 };
 
 /// `application/EmergencyCallData.VEDS+xml`
 ///
 /// Reference: \[RFC 8148\]; \[RFC Errata 6500\]
 pub const EMERGENCYCALLDATA_VEDS_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "EmergencyCallData.VEDS+xml",
+    essence: "application/EmergencyCallData.VEDS+xml",
+    slash: 11,
 };
 
 /// `application/emma+xml`
 ///
 /// Reference: \[W3C\]; \[http://www.w3.org/TR/2007/CR-emma-20071211/#media-type-registration\]; \[ISO-IEC\_JTC\_1\]
 pub const EMMA_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "emma+xml",
+    essence: "application/emma+xml",
+    slash: 11,
 };
 
 /// `application/emotionml+xml`
 ///
 /// Reference: \[W3C\]; \[Kazuyuki\_Ashimura\]
 pub const EMOTIONML_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "emotionml+xml",
+    essence: "application/emotionml+xml",
+    slash: 11,
 };
 
 /// `application/encaprtp`
 ///
 /// Reference: \[RFC 6849\]
 pub const ENCAPRTP: Mime = Mime {
-    ttype: "application",
-    subtype: "encaprtp",
+    essence: "application/encaprtp",
+    slash: 11,
 };
 
 /// `application/entity-statement+jwt`
 ///
 /// Reference: \[OpenID\_Foundation\_Artifact\_Binding\_WG\]
 pub const ENTITY_STATEMENT_JWT: Mime = Mime {
-    ttype: "application",
-    subtype: "entity-statement+jwt",
+    essence: "application/entity-statement+jwt",
+    slash: 11,
 };
 
 /// `application/epp+xml`
 ///
 /// Reference: \[RFC 5730\]
 pub const EPP_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "epp+xml",
+    essence: "application/epp+xml",
+    slash: 11,
 };
 
 /// `application/epub+zip`
 ///
 /// Reference: \[W3C\]; \[EPUB\_3\_WG\]
 pub const EPUB_ZIP: Mime = Mime {
-    ttype: "application",
-    subtype: "epub+zip",
+    essence: "application/epub+zip",
+    slash: 11,
 };
 
 /// `application/eshop`
 ///
 /// Reference: \[Steve\_Katz\]
 pub const ESHOP: Mime = Mime {
-    ttype: "application",
-    subtype: "eshop",
+    essence: "application/eshop",
+    slash: 11,
 };
 
 /// `application/example`
 ///
 /// Reference: \[RFC 4735\]
 pub const EXAMPLE: Mime = Mime {
-    ttype: "application",
-    subtype: "example",
+    essence: "application/example",
+    slash: 11,
 };
 
 /// `application/exi`
 ///
 /// Reference: \[W3C\]; \[http://www.w3.org/TR/2009/CR-exi-20091208/#mediaTypeRegistration\]
 pub const EXI: Mime = Mime {
-    ttype: "application",
-    subtype: "exi",
+    essence: "application/exi",
+    slash: 11,
 };
 
 /// `application/expect-ct-report+json`
 ///
 /// Reference: \[RFC 9163\]
 pub const EXPECT_CT_REPORT_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "expect-ct-report+json",
+    essence: "application/expect-ct-report+json",
+    slash: 11,
 };
 
 /// `application/explicit-registration-response+jwt`
 ///
 /// Reference: \[OpenID\_Foundation\_Artifact\_Binding\_WG\]; \[Michael\_B\_Jones\]
 pub const EXPLICIT_REGISTRATION_RESPONSE_JWT: Mime = Mime {
-    ttype: "application",
-    subtype: "explicit-registration-response+jwt",
+    essence: "application/explicit-registration-response+jwt",
+    slash: 11,
 };
 
 /// `application/express`
 ///
 /// Reference: \[ISO-TC\_184-SC\_4\]; \[Dana\_Tripp\]
 pub const EXPRESS: Mime = Mime {
-    ttype: "application",
-    subtype: "express",
+    essence: "application/express",
+    slash: 11,
 };
 
 /// `application/fastinfoset`
 ///
 /// Reference: \[ITU-T\_ASN.1\_Rapporteur\]; \[ISO-IEC\_JTC\_1\_SC\_6\_ASN.1\_Rapporteur\]
 pub const FASTINFOSET: Mime = Mime {
-    ttype: "application",
-    subtype: "fastinfoset",
+    essence: "application/fastinfoset",
+    slash: 11,
 };
 
 /// `application/fastsoap`
 ///
 /// Reference: \[ITU-T\_ASN.1\_Rapporteur\]; \[ISO-IEC\_JTC\_1\_SC\_6\_ASN.1\_Rapporteur\]
 pub const FASTSOAP: Mime = Mime {
-    ttype: "application",
-    subtype: "fastsoap",
+    essence: "application/fastsoap",
+    slash: 11,
 };
 
 /// `application/fdf`
 ///
 /// Reference: \[ISO-TC\_171-SC\_2\]; \[Betsy\_Fanning\]
 pub const FDF: Mime = Mime {
-    ttype: "application",
-    subtype: "fdf",
+    essence: "application/fdf",
+    slash: 11,
 };
 
 /// `application/fdt+xml`
 ///
 /// Reference: \[RFC 6726\]
 pub const FDT_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "fdt+xml",
+    essence: "application/fdt+xml",
+    slash: 11,
 };
 
 /// `application/fhir+json`
 ///
 /// Reference: \[HL7\]; \[Grahame\_Grieve\]
 pub const FHIR_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "fhir+json",
+    essence: "application/fhir+json",
+    slash: 11,
 };
 
 /// `application/fhir+xml`
 ///
 /// Reference: \[HL7\]; \[Grahame\_Grieve\]
 pub const FHIR_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "fhir+xml",
+    essence: "application/fhir+xml",
+    slash: 11,
 };
 
 /// `application/fits`
 ///
 /// Reference: \[RFC 4047\]
 pub const FITS: Mime = Mime {
-    ttype: "application",
-    subtype: "fits",
+    essence: "application/fits",
+    slash: 11,
 };
 
 /// `application/flexfec`
 ///
 /// Reference: \[RFC 8627\]
 pub const FLEXFEC: Mime = Mime {
-    ttype: "application",
-    subtype: "flexfec",
+    essence: "application/flexfec",
+    slash: 11,
 };
 
 /// `application/font-sfnt`
@@ -1598,16 +1598,16 @@ pub const FLEXFEC: Mime = Mime {
 ///
 /// Reference: \[Levantovsky\]; \[ISO-IEC\_JTC\_1\]; \[RFC 8081\]
 pub const FONT_SFNT: Mime = Mime {
-    ttype: "application",
-    subtype: "font-sfnt",
+    essence: "application/font-sfnt",
+    slash: 11,
 };
 
 /// `application/font-tdpfr`
 ///
 /// Reference: \[RFC 3073\]
 pub const FONT_TDPFR: Mime = Mime {
-    ttype: "application",
-    subtype: "font-tdpfr",
+    essence: "application/font-tdpfr",
+    slash: 11,
 };
 
 /// `application/font-woff`
@@ -1616,312 +1616,312 @@ pub const FONT_TDPFR: Mime = Mime {
 ///
 /// Reference: \[W3C\]; \[RFC 8081\]
 pub const FONT_WOFF: Mime = Mime {
-    ttype: "application",
-    subtype: "font-woff",
+    essence: "application/font-woff",
+    slash: 11,
 };
 
 /// `application/framework-attributes+xml`
 ///
 /// Reference: \[RFC 6230\]
 pub const FRAMEWORK_ATTRIBUTES_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "framework-attributes+xml",
+    essence: "application/framework-attributes+xml",
+    slash: 11,
 };
 
 /// `application/geo+json`
 ///
 /// Reference: \[RFC 7946\]
 pub const GEO_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "geo+json",
+    essence: "application/geo+json",
+    slash: 11,
 };
 
 /// `application/geo+json-seq`
 ///
 /// Reference: \[RFC 8142\]
 pub const GEO_JSON_SEQ: Mime = Mime {
-    ttype: "application",
-    subtype: "geo+json-seq",
+    essence: "application/geo+json-seq",
+    slash: 11,
 };
 
 /// `application/geofeed+csv`
 ///
 /// Reference: \[RFC 9877\]
 pub const GEOFEED_CSV: Mime = Mime {
-    ttype: "application",
-    subtype: "geofeed+csv",
+    essence: "application/geofeed+csv",
+    slash: 11,
 };
 
 /// `application/geopackage+sqlite3`
 ///
 /// Reference: \[OGC\]; \[Scott\_Simmons\]
 pub const GEOPACKAGE_SQLITE3: Mime = Mime {
-    ttype: "application",
-    subtype: "geopackage+sqlite3",
+    essence: "application/geopackage+sqlite3",
+    slash: 11,
 };
 
 /// `application/geopose+json`
 ///
 /// Reference: \[OGC\]; \[Scott\_Simmons\]
 pub const GEOPOSE_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "geopose+json",
+    essence: "application/geopose+json",
+    slash: 11,
 };
 
 /// `application/geoxacml+json`
 ///
 /// Reference: \[OGC\]; \[Scott\_Simmons\]
 pub const GEOXACML_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "geoxacml+json",
+    essence: "application/geoxacml+json",
+    slash: 11,
 };
 
 /// `application/geoxacml+xml`
 ///
 /// Reference: \[OGC\]; \[Scott\_Simmons\]
 pub const GEOXACML_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "geoxacml+xml",
+    essence: "application/geoxacml+xml",
+    slash: 11,
 };
 
 /// `application/gltf-buffer`
 ///
 /// Reference: \[Khronos\]; \[Saurabh\_Bhatia\]
 pub const GLTF_BUFFER: Mime = Mime {
-    ttype: "application",
-    subtype: "gltf-buffer",
+    essence: "application/gltf-buffer",
+    slash: 11,
 };
 
 /// `application/gml+xml`
 ///
 /// Reference: \[OGC\]; \[Clemens\_Portele\]
 pub const GML_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "gml+xml",
+    essence: "application/gml+xml",
+    slash: 11,
 };
 
 /// `application/gnap-binding-jws`
 ///
 /// Reference: \[RFC 9635\]
 pub const GNAP_BINDING_JWS: Mime = Mime {
-    ttype: "application",
-    subtype: "gnap-binding-jws",
+    essence: "application/gnap-binding-jws",
+    slash: 11,
 };
 
 /// `application/gnap-binding-jwsd`
 ///
 /// Reference: \[RFC 9635\]
 pub const GNAP_BINDING_JWSD: Mime = Mime {
-    ttype: "application",
-    subtype: "gnap-binding-jwsd",
+    essence: "application/gnap-binding-jwsd",
+    slash: 11,
 };
 
 /// `application/gnap-binding-rotation-jws`
 ///
 /// Reference: \[RFC 9635\]
 pub const GNAP_BINDING_ROTATION_JWS: Mime = Mime {
-    ttype: "application",
-    subtype: "gnap-binding-rotation-jws",
+    essence: "application/gnap-binding-rotation-jws",
+    slash: 11,
 };
 
 /// `application/gnap-binding-rotation-jwsd`
 ///
 /// Reference: \[RFC 9635\]
 pub const GNAP_BINDING_ROTATION_JWSD: Mime = Mime {
-    ttype: "application",
-    subtype: "gnap-binding-rotation-jwsd",
+    essence: "application/gnap-binding-rotation-jwsd",
+    slash: 11,
 };
 
 /// `application/grib`
 ///
 /// Reference: \[World\_Meterological\_Organization\]; \[Anna\_Milan\]
 pub const GRIB: Mime = Mime {
-    ttype: "application",
-    subtype: "grib",
+    essence: "application/grib",
+    slash: 11,
 };
 
 /// `application/gzip`
 ///
 /// Reference: \[RFC 6713\]
 pub const GZIP: Mime = Mime {
-    ttype: "application",
-    subtype: "gzip",
+    essence: "application/gzip",
+    slash: 11,
 };
 
 /// `application/H224`
 ///
 /// Reference: \[RFC 4573\]
 pub const H224: Mime = Mime {
-    ttype: "application",
-    subtype: "H224",
+    essence: "application/H224",
+    slash: 11,
 };
 
 /// `application/held+xml`
 ///
 /// Reference: \[RFC 5985\]
 pub const HELD_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "held+xml",
+    essence: "application/held+xml",
+    slash: 11,
 };
 
 /// `application/hl7v2+xml`
 ///
 /// Reference: \[HL7\]; \[Marc\_Duteau\]
 pub const HL7V2_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "hl7v2+xml",
+    essence: "application/hl7v2+xml",
+    slash: 11,
 };
 
 /// `application/http`
 ///
 /// Reference: \[RFC 9112\]
 pub const HTTP: Mime = Mime {
-    ttype: "application",
-    subtype: "http",
+    essence: "application/http",
+    slash: 11,
 };
 
 /// `application/hyperstudio`
 ///
 /// Reference: \[Michael\_Domino\]
 pub const HYPERSTUDIO: Mime = Mime {
-    ttype: "application",
-    subtype: "hyperstudio",
+    essence: "application/hyperstudio",
+    slash: 11,
 };
 
 /// `application/ibe-key-request+xml`
 ///
 /// Reference: \[RFC 5408\]
 pub const IBE_KEY_REQUEST_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "ibe-key-request+xml",
+    essence: "application/ibe-key-request+xml",
+    slash: 11,
 };
 
 /// `application/ibe-pkg-reply+xml`
 ///
 /// Reference: \[RFC 5408\]
 pub const IBE_PKG_REPLY_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "ibe-pkg-reply+xml",
+    essence: "application/ibe-pkg-reply+xml",
+    slash: 11,
 };
 
 /// `application/ibe-pp-data`
 ///
 /// Reference: \[RFC 5408\]
 pub const IBE_PP_DATA: Mime = Mime {
-    ttype: "application",
-    subtype: "ibe-pp-data",
+    essence: "application/ibe-pp-data",
+    slash: 11,
 };
 
 /// `application/iges`
 ///
 /// Reference: \[Curtis\_Parks\]
 pub const IGES: Mime = Mime {
-    ttype: "application",
-    subtype: "iges",
+    essence: "application/iges",
+    slash: 11,
 };
 
 /// `application/im-iscomposing+xml`
 ///
 /// Reference: \[RFC 3994\]
 pub const IM_ISCOMPOSING_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "im-iscomposing+xml",
+    essence: "application/im-iscomposing+xml",
+    slash: 11,
 };
 
 /// `application/index`
 ///
 /// Reference: \[RFC 2652\]
 pub const INDEX: Mime = Mime {
-    ttype: "application",
-    subtype: "index",
+    essence: "application/index",
+    slash: 11,
 };
 
 /// `application/index.cmd`
 ///
 /// Reference: \[RFC 2652\]
 pub const INDEX_CMD: Mime = Mime {
-    ttype: "application",
-    subtype: "index.cmd",
+    essence: "application/index.cmd",
+    slash: 11,
 };
 
 /// `application/index.obj`
 ///
 /// Reference: \[RFC 2652\]
 pub const INDEX_OBJ: Mime = Mime {
-    ttype: "application",
-    subtype: "index.obj",
+    essence: "application/index.obj",
+    slash: 11,
 };
 
 /// `application/index.response`
 ///
 /// Reference: \[RFC 2652\]
 pub const INDEX_RESPONSE: Mime = Mime {
-    ttype: "application",
-    subtype: "index.response",
+    essence: "application/index.response",
+    slash: 11,
 };
 
 /// `application/index.vnd`
 ///
 /// Reference: \[RFC 2652\]
 pub const INDEX_VND: Mime = Mime {
-    ttype: "application",
-    subtype: "index.vnd",
+    essence: "application/index.vnd",
+    slash: 11,
 };
 
 /// `application/inkml+xml`
 ///
 /// Reference: \[Kazuyuki\_Ashimura\]
 pub const INKML_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "inkml+xml",
+    essence: "application/inkml+xml",
+    slash: 11,
 };
 
 /// `application/IOTP`
 ///
 /// Reference: \[RFC 2935\]
 pub const IOTP: Mime = Mime {
-    ttype: "application",
-    subtype: "IOTP",
+    essence: "application/IOTP",
+    slash: 11,
 };
 
 /// `application/ipfix`
 ///
 /// Reference: \[RFC 5655\]
 pub const IPFIX: Mime = Mime {
-    ttype: "application",
-    subtype: "ipfix",
+    essence: "application/ipfix",
+    slash: 11,
 };
 
 /// `application/ipp`
 ///
 /// Reference: \[RFC 8010\]
 pub const IPP: Mime = Mime {
-    ttype: "application",
-    subtype: "ipp",
+    essence: "application/ipp",
+    slash: 11,
 };
 
 /// `application/ISUP`
 ///
 /// Reference: \[RFC 3204\]
 pub const ISUP: Mime = Mime {
-    ttype: "application",
-    subtype: "ISUP",
+    essence: "application/ISUP",
+    slash: 11,
 };
 
 /// `application/its+xml`
 ///
 /// Reference: \[W3C\]; \[ITS-IG-W3C\]
 pub const ITS_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "its+xml",
+    essence: "application/its+xml",
+    slash: 11,
 };
 
 /// `application/java-archive`
 ///
 /// Reference: \[JCP\]; \[Iris\_Clark\]
 pub const JAVA_ARCHIVE: Mime = Mime {
-    ttype: "application",
-    subtype: "java-archive",
+    essence: "application/java-archive",
+    slash: 11,
 };
 
 /// `application/javascript`
@@ -1930,1464 +1930,1464 @@ pub const JAVA_ARCHIVE: Mime = Mime {
 ///
 /// Reference: \[RFC 4329\]; \[RFC 9239\]
 pub const JAVASCRIPT: Mime = Mime {
-    ttype: "application",
-    subtype: "javascript",
+    essence: "application/javascript",
+    slash: 11,
 };
 
 /// `application/jf2feed+json`
 ///
 /// Reference: \[W3C\]; \[Ivan\_Herman\]
 pub const JF2FEED_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "jf2feed+json",
+    essence: "application/jf2feed+json",
+    slash: 11,
 };
 
 /// `application/jose`
 ///
 /// Reference: \[RFC 7515\]
 pub const JOSE: Mime = Mime {
-    ttype: "application",
-    subtype: "jose",
+    essence: "application/jose",
+    slash: 11,
 };
 
 /// `application/jose+json`
 ///
 /// Reference: \[RFC 7515\]
 pub const JOSE_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "jose+json",
+    essence: "application/jose+json",
+    slash: 11,
 };
 
 /// `application/jrd+json`
 ///
 /// Reference: \[RFC 7033\]
 pub const JRD_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "jrd+json",
+    essence: "application/jrd+json",
+    slash: 11,
 };
 
 /// `application/jscalendar+json`
 ///
 /// Reference: \[RFC 8984\]
 pub const JSCALENDAR_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "jscalendar+json",
+    essence: "application/jscalendar+json",
+    slash: 11,
 };
 
 /// `application/jscontact+json`
 ///
 /// Reference: \[RFC 9553\]
 pub const JSCONTACT_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "jscontact+json",
+    essence: "application/jscontact+json",
+    slash: 11,
 };
 
 /// `application/json`
 ///
 /// Reference: \[RFC 8259\]
 pub const JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "json",
+    essence: "application/json",
+    slash: 11,
 };
 
 /// `application/json-patch+json`
 ///
 /// Reference: \[RFC 6902\]
 pub const JSON_PATCH_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "json-patch+json",
+    essence: "application/json-patch+json",
+    slash: 11,
 };
 
 /// `application/json-patch-query+json`
 ///
 /// Reference: \[TM\_Forum\]; \[Lorna\_Mitchell\]
 pub const JSON_PATCH_QUERY_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "json-patch-query+json",
+    essence: "application/json-patch-query+json",
+    slash: 11,
 };
 
 /// `application/json-seq`
 ///
 /// Reference: \[RFC 7464\]
 pub const JSON_SEQ: Mime = Mime {
-    ttype: "application",
-    subtype: "json-seq",
+    essence: "application/json-seq",
+    slash: 11,
 };
 
 /// `application/jsonpath`
 ///
 /// Reference: \[RFC 9535\]
 pub const JSONPATH: Mime = Mime {
-    ttype: "application",
-    subtype: "jsonpath",
+    essence: "application/jsonpath",
+    slash: 11,
 };
 
 /// `application/jumbf`
 ///
 /// Reference: \[ISO-IEC\_JTC\_1\_SC\_29\_WG\_1\]; \[Leonard\_Rosenthol\]; \[Frederik\_Temmermans\]
 pub const JUMBF: Mime = Mime {
-    ttype: "application",
-    subtype: "jumbf",
+    essence: "application/jumbf",
+    slash: 11,
 };
 
 /// `application/jwk+json`
 ///
 /// Reference: \[RFC 7517\]
 pub const JWK_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "jwk+json",
+    essence: "application/jwk+json",
+    slash: 11,
 };
 
 /// `application/jwk-set+json`
 ///
 /// Reference: \[RFC 7517\]
 pub const JWK_SET_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "jwk-set+json",
+    essence: "application/jwk-set+json",
+    slash: 11,
 };
 
 /// `application/jwk-set+jwt`
 ///
 /// Reference: \[OpenID\_Foundation\_Artifact\_Binding\_WG\]
 pub const JWK_SET_JWT: Mime = Mime {
-    ttype: "application",
-    subtype: "jwk-set+jwt",
+    essence: "application/jwk-set+jwt",
+    slash: 11,
 };
 
 /// `application/jwt`
 ///
 /// Reference: \[RFC 7519\]
 pub const JWT: Mime = Mime {
-    ttype: "application",
-    subtype: "jwt",
+    essence: "application/jwt",
+    slash: 11,
 };
 
 /// `application/kb+jwt`
 ///
 /// Reference: \[RFC 9901\]
 pub const KB_JWT: Mime = Mime {
-    ttype: "application",
-    subtype: "kb+jwt",
+    essence: "application/kb+jwt",
+    slash: 11,
 };
 
 /// `application/kbl+xml`
 ///
 /// Reference: \[prostep\_ivip\]; \[Nora\_Tazir\]
 pub const KBL_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "kbl+xml",
+    essence: "application/kbl+xml",
+    slash: 11,
 };
 
 /// `application/kpml-request+xml`
 ///
 /// Reference: \[RFC 4730\]
 pub const KPML_REQUEST_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "kpml-request+xml",
+    essence: "application/kpml-request+xml",
+    slash: 11,
 };
 
 /// `application/kpml-response+xml`
 ///
 /// Reference: \[RFC 4730\]
 pub const KPML_RESPONSE_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "kpml-response+xml",
+    essence: "application/kpml-response+xml",
+    slash: 11,
 };
 
 /// `application/ld+json`
 ///
 /// Reference: \[W3C\]; \[Ivan\_Herman\]
 pub const LD_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "ld+json",
+    essence: "application/ld+json",
+    slash: 11,
 };
 
 /// `application/lgr+xml`
 ///
 /// Reference: \[RFC 7940\]
 pub const LGR_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "lgr+xml",
+    essence: "application/lgr+xml",
+    slash: 11,
 };
 
 /// `application/link-format`
 ///
 /// Reference: \[RFC 6690\]
 pub const LINK_FORMAT: Mime = Mime {
-    ttype: "application",
-    subtype: "link-format",
+    essence: "application/link-format",
+    slash: 11,
 };
 
 /// `application/linkset`
 ///
 /// Reference: \[RFC 9264\]
 pub const LINKSET: Mime = Mime {
-    ttype: "application",
-    subtype: "linkset",
+    essence: "application/linkset",
+    slash: 11,
 };
 
 /// `application/linkset+json`
 ///
 /// Reference: \[RFC 9264\]
 pub const LINKSET_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "linkset+json",
+    essence: "application/linkset+json",
+    slash: 11,
 };
 
 /// `application/load-control+xml`
 ///
 /// Reference: \[RFC 7200\]
 pub const LOAD_CONTROL_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "load-control+xml",
+    essence: "application/load-control+xml",
+    slash: 11,
 };
 
 /// `application/logout+jwt`
 ///
 /// Reference: \[OpenID\_Foundation\_Artifact\_Binding\_WG\]
 pub const LOGOUT_JWT: Mime = Mime {
-    ttype: "application",
-    subtype: "logout+jwt",
+    essence: "application/logout+jwt",
+    slash: 11,
 };
 
 /// `application/lost+xml`
 ///
 /// Reference: \[RFC 5222\]
 pub const LOST_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "lost+xml",
+    essence: "application/lost+xml",
+    slash: 11,
 };
 
 /// `application/lostsync+xml`
 ///
 /// Reference: \[RFC 6739\]
 pub const LOSTSYNC_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "lostsync+xml",
+    essence: "application/lostsync+xml",
+    slash: 11,
 };
 
 /// `application/lpf+zip`
 ///
 /// Reference: \[W3C\]; \[Ivan\_Herman\]
 pub const LPF_ZIP: Mime = Mime {
-    ttype: "application",
-    subtype: "lpf+zip",
+    essence: "application/lpf+zip",
+    slash: 11,
 };
 
 /// `application/LXF`
 ///
 /// Reference: \[ASAM\]; \[Bernd\_Wenzel\]
 pub const LXF: Mime = Mime {
-    ttype: "application",
-    subtype: "LXF",
+    essence: "application/LXF",
+    slash: 11,
 };
 
 /// `application/mac-binhex40`
 ///
 /// Reference: \[Patrik\_Faltstrom\]
 pub const MAC_BINHEX40: Mime = Mime {
-    ttype: "application",
-    subtype: "mac-binhex40",
+    essence: "application/mac-binhex40",
+    slash: 11,
 };
 
 /// `application/macwriteii`
 ///
 /// Reference: \[Paul\_Lindner\]
 pub const MACWRITEII: Mime = Mime {
-    ttype: "application",
-    subtype: "macwriteii",
+    essence: "application/macwriteii",
+    slash: 11,
 };
 
 /// `application/mads+xml`
 ///
 /// Reference: \[RFC 6207\]
 pub const MADS_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "mads+xml",
+    essence: "application/mads+xml",
+    slash: 11,
 };
 
 /// `application/manifest+json`
 ///
 /// Reference: \[W3C\]; \[Marcos\_Caceres\]
 pub const MANIFEST_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "manifest+json",
+    essence: "application/manifest+json",
+    slash: 11,
 };
 
 /// `application/marc`
 ///
 /// Reference: \[RFC 2220\]
 pub const MARC: Mime = Mime {
-    ttype: "application",
-    subtype: "marc",
+    essence: "application/marc",
+    slash: 11,
 };
 
 /// `application/marcxml+xml`
 ///
 /// Reference: \[RFC 6207\]
 pub const MARCXML_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "marcxml+xml",
+    essence: "application/marcxml+xml",
+    slash: 11,
 };
 
 /// `application/mathematica`
 ///
 /// Reference: \[Wolfram\]
 pub const MATHEMATICA: Mime = Mime {
-    ttype: "application",
-    subtype: "mathematica",
+    essence: "application/mathematica",
+    slash: 11,
 };
 
 /// `application/mathml+xml`
 ///
 /// Reference: \[W3C\]; \[http://www.w3.org/TR/MathML3/appendixb.html\]
 pub const MATHML_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "mathml+xml",
+    essence: "application/mathml+xml",
+    slash: 11,
 };
 
 /// `application/mathml-content+xml`
 ///
 /// Reference: \[W3C\]; \[http://www.w3.org/TR/MathML3/appendixb.html\]
 pub const MATHML_CONTENT_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "mathml-content+xml",
+    essence: "application/mathml-content+xml",
+    slash: 11,
 };
 
 /// `application/mathml-presentation+xml`
 ///
 /// Reference: \[W3C\]; \[http://www.w3.org/TR/MathML3/appendixb.html\]
 pub const MATHML_PRESENTATION_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "mathml-presentation+xml",
+    essence: "application/mathml-presentation+xml",
+    slash: 11,
 };
 
 /// `application/mbms-associated-procedure-description+xml`
 ///
 /// Reference: \[\_3GPP\]
 pub const MBMS_ASSOCIATED_PROCEDURE_DESCRIPTION_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "mbms-associated-procedure-description+xml",
+    essence: "application/mbms-associated-procedure-description+xml",
+    slash: 11,
 };
 
 /// `application/mbms-deregister+xml`
 ///
 /// Reference: \[\_3GPP\]
 pub const MBMS_DEREGISTER_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "mbms-deregister+xml",
+    essence: "application/mbms-deregister+xml",
+    slash: 11,
 };
 
 /// `application/mbms-envelope+xml`
 ///
 /// Reference: \[\_3GPP\]
 pub const MBMS_ENVELOPE_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "mbms-envelope+xml",
+    essence: "application/mbms-envelope+xml",
+    slash: 11,
 };
 
 /// `application/mbms-msk-response+xml`
 ///
 /// Reference: \[\_3GPP\]
 pub const MBMS_MSK_RESPONSE_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "mbms-msk-response+xml",
+    essence: "application/mbms-msk-response+xml",
+    slash: 11,
 };
 
 /// `application/mbms-msk+xml`
 ///
 /// Reference: \[\_3GPP\]
 pub const MBMS_MSK_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "mbms-msk+xml",
+    essence: "application/mbms-msk+xml",
+    slash: 11,
 };
 
 /// `application/mbms-protection-description+xml`
 ///
 /// Reference: \[\_3GPP\]
 pub const MBMS_PROTECTION_DESCRIPTION_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "mbms-protection-description+xml",
+    essence: "application/mbms-protection-description+xml",
+    slash: 11,
 };
 
 /// `application/mbms-reception-report+xml`
 ///
 /// Reference: \[\_3GPP\]
 pub const MBMS_RECEPTION_REPORT_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "mbms-reception-report+xml",
+    essence: "application/mbms-reception-report+xml",
+    slash: 11,
 };
 
 /// `application/mbms-register-response+xml`
 ///
 /// Reference: \[\_3GPP\]
 pub const MBMS_REGISTER_RESPONSE_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "mbms-register-response+xml",
+    essence: "application/mbms-register-response+xml",
+    slash: 11,
 };
 
 /// `application/mbms-register+xml`
 ///
 /// Reference: \[\_3GPP\]
 pub const MBMS_REGISTER_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "mbms-register+xml",
+    essence: "application/mbms-register+xml",
+    slash: 11,
 };
 
 /// `application/mbms-schedule+xml`
 ///
 /// Reference: \[\_3GPP\]; \[Eric\_Turcotte\]
 pub const MBMS_SCHEDULE_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "mbms-schedule+xml",
+    essence: "application/mbms-schedule+xml",
+    slash: 11,
 };
 
 /// `application/mbms-user-service-description+xml`
 ///
 /// Reference: \[\_3GPP\]
 pub const MBMS_USER_SERVICE_DESCRIPTION_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "mbms-user-service-description+xml",
+    essence: "application/mbms-user-service-description+xml",
+    slash: 11,
 };
 
 /// `application/mbox`
 ///
 /// Reference: \[RFC 4155\]
 pub const MBOX: Mime = Mime {
-    ttype: "application",
-    subtype: "mbox",
+    essence: "application/mbox",
+    slash: 11,
 };
 
 /// `application/measured-component+cbor`
 ///
 /// Reference: \[RFC 10013\]
 pub const MEASURED_COMPONENT_CBOR: Mime = Mime {
-    ttype: "application",
-    subtype: "measured-component+cbor",
+    essence: "application/measured-component+cbor",
+    slash: 11,
 };
 
 /// `application/measured-component+json`
 ///
 /// Reference: \[RFC 10013\]
 pub const MEASURED_COMPONENT_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "measured-component+json",
+    essence: "application/measured-component+json",
+    slash: 11,
 };
 
 /// `application/media_control+xml`
 ///
 /// Reference: \[RFC 5168\]
 pub const MEDIA_CONTROL_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "media_control+xml",
+    essence: "application/media_control+xml",
+    slash: 11,
 };
 
 /// `application/media-policy-dataset+xml`
 ///
 /// Reference: \[RFC 6796\]
 pub const MEDIA_POLICY_DATASET_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "media-policy-dataset+xml",
+    essence: "application/media-policy-dataset+xml",
+    slash: 11,
 };
 
 /// `application/mediaservercontrol+xml`
 ///
 /// Reference: \[RFC 5022\]
 pub const MEDIASERVERCONTROL_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "mediaservercontrol+xml",
+    essence: "application/mediaservercontrol+xml",
+    slash: 11,
 };
 
 /// `application/merge-patch+json`
 ///
 /// Reference: \[RFC 7396\]
 pub const MERGE_PATCH_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "merge-patch+json",
+    essence: "application/merge-patch+json",
+    slash: 11,
 };
 
 /// `application/metalink4+xml`
 ///
 /// Reference: \[RFC 5854\]
 pub const METALINK4_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "metalink4+xml",
+    essence: "application/metalink4+xml",
+    slash: 11,
 };
 
 /// `application/mets+xml`
 ///
 /// Reference: \[RFC 6207\]
 pub const METS_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "mets+xml",
+    essence: "application/mets+xml",
+    slash: 11,
 };
 
 /// `application/MF4`
 ///
 /// Reference: \[ASAM\]; \[Bernd\_Wenzel\]
 pub const MF4: Mime = Mime {
-    ttype: "application",
-    subtype: "MF4",
+    essence: "application/MF4",
+    slash: 11,
 };
 
 /// `application/mikey`
 ///
 /// Reference: \[RFC 3830\]
 pub const MIKEY: Mime = Mime {
-    ttype: "application",
-    subtype: "mikey",
+    essence: "application/mikey",
+    slash: 11,
 };
 
 /// `application/mipc`
 ///
 /// Reference: \[NCGIS\]; \[Bryan\_Blank\]
 pub const MIPC: Mime = Mime {
-    ttype: "application",
-    subtype: "mipc",
+    essence: "application/mipc",
+    slash: 11,
 };
 
 /// `application/missing-blocks+cbor-seq`
 ///
 /// Reference: \[RFC 9177\]
 pub const MISSING_BLOCKS_CBOR_SEQ: Mime = Mime {
-    ttype: "application",
-    subtype: "missing-blocks+cbor-seq",
+    essence: "application/missing-blocks+cbor-seq",
+    slash: 11,
 };
 
 /// `application/mmt-aei+xml`
 ///
 /// Reference: \[ATSC\]
 pub const MMT_AEI_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "mmt-aei+xml",
+    essence: "application/mmt-aei+xml",
+    slash: 11,
 };
 
 /// `application/mmt-usd+xml`
 ///
 /// Reference: \[ATSC\]
 pub const MMT_USD_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "mmt-usd+xml",
+    essence: "application/mmt-usd+xml",
+    slash: 11,
 };
 
 /// `application/mods+xml`
 ///
 /// Reference: \[RFC 6207\]
 pub const MODS_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "mods+xml",
+    essence: "application/mods+xml",
+    slash: 11,
 };
 
 /// `application/moss-keys`
 ///
 /// Reference: \[RFC 1848\]
 pub const MOSS_KEYS: Mime = Mime {
-    ttype: "application",
-    subtype: "moss-keys",
+    essence: "application/moss-keys",
+    slash: 11,
 };
 
 /// `application/moss-signature`
 ///
 /// Reference: \[RFC 1848\]
 pub const MOSS_SIGNATURE: Mime = Mime {
-    ttype: "application",
-    subtype: "moss-signature",
+    essence: "application/moss-signature",
+    slash: 11,
 };
 
 /// `application/mosskey-data`
 ///
 /// Reference: \[RFC 1848\]
 pub const MOSSKEY_DATA: Mime = Mime {
-    ttype: "application",
-    subtype: "mosskey-data",
+    essence: "application/mosskey-data",
+    slash: 11,
 };
 
 /// `application/mosskey-request`
 ///
 /// Reference: \[RFC 1848\]
 pub const MOSSKEY_REQUEST: Mime = Mime {
-    ttype: "application",
-    subtype: "mosskey-request",
+    essence: "application/mosskey-request",
+    slash: 11,
 };
 
 /// `application/mp21`
 ///
 /// Reference: \[RFC 6381\]; \[David\_Singer\]
 pub const MP21: Mime = Mime {
-    ttype: "application",
-    subtype: "mp21",
+    essence: "application/mp21",
+    slash: 11,
 };
 
 /// `application/mp4`
 ///
 /// Reference: \[RFC 4337\]; \[RFC 6381\]
 pub const MP4: Mime = Mime {
-    ttype: "application",
-    subtype: "mp4",
+    essence: "application/mp4",
+    slash: 11,
 };
 
 /// `application/mpeg4-generic`
 ///
 /// Reference: \[RFC 3640\]
 pub const MPEG4_GENERIC: Mime = Mime {
-    ttype: "application",
-    subtype: "mpeg4-generic",
+    essence: "application/mpeg4-generic",
+    slash: 11,
 };
 
 /// `application/mpeg4-iod`
 ///
 /// Reference: \[RFC 4337\]
 pub const MPEG4_IOD: Mime = Mime {
-    ttype: "application",
-    subtype: "mpeg4-iod",
+    essence: "application/mpeg4-iod",
+    slash: 11,
 };
 
 /// `application/mpeg4-iod-xmt`
 ///
 /// Reference: \[RFC 4337\]
 pub const MPEG4_IOD_XMT: Mime = Mime {
-    ttype: "application",
-    subtype: "mpeg4-iod-xmt",
+    essence: "application/mpeg4-iod-xmt",
+    slash: 11,
 };
 
 /// `application/mrb-consumer+xml`
 ///
 /// Reference: \[RFC 6917\]
 pub const MRB_CONSUMER_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "mrb-consumer+xml",
+    essence: "application/mrb-consumer+xml",
+    slash: 11,
 };
 
 /// `application/mrb-publish+xml`
 ///
 /// Reference: \[RFC 6917\]
 pub const MRB_PUBLISH_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "mrb-publish+xml",
+    essence: "application/mrb-publish+xml",
+    slash: 11,
 };
 
 /// `application/msc-ivr+xml`
 ///
 /// Reference: \[RFC 6231\]
 pub const MSC_IVR_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "msc-ivr+xml",
+    essence: "application/msc-ivr+xml",
+    slash: 11,
 };
 
 /// `application/msc-mixer+xml`
 ///
 /// Reference: \[RFC 6505\]
 pub const MSC_MIXER_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "msc-mixer+xml",
+    essence: "application/msc-mixer+xml",
+    slash: 11,
 };
 
 /// `application/msword`
 ///
 /// Reference: \[Paul\_Lindner\]
 pub const MSWORD: Mime = Mime {
-    ttype: "application",
-    subtype: "msword",
+    essence: "application/msword",
+    slash: 11,
 };
 
 /// `application/mud+json`
 ///
 /// Reference: \[RFC 8520\]
 pub const MUD_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "mud+json",
+    essence: "application/mud+json",
+    slash: 11,
 };
 
 /// `application/multipart-core`
 ///
 /// Reference: \[RFC 8710\]
 pub const MULTIPART_CORE: Mime = Mime {
-    ttype: "application",
-    subtype: "multipart-core",
+    essence: "application/multipart-core",
+    slash: 11,
 };
 
 /// `application/mxf`
 ///
 /// Reference: \[RFC 4539\]
 pub const MXF: Mime = Mime {
-    ttype: "application",
-    subtype: "mxf",
+    essence: "application/mxf",
+    slash: 11,
 };
 
 /// `application/n-quads`
 ///
 /// Reference: \[W3C\]; \[Eric\_Prudhommeaux\]
 pub const N_QUADS: Mime = Mime {
-    ttype: "application",
-    subtype: "n-quads",
+    essence: "application/n-quads",
+    slash: 11,
 };
 
 /// `application/n-triples`
 ///
 /// Reference: \[W3C\]; \[Eric\_Prudhommeaux\]
 pub const N_TRIPLES: Mime = Mime {
-    ttype: "application",
-    subtype: "n-triples",
+    essence: "application/n-triples",
+    slash: 11,
 };
 
 /// `application/nasdata`
 ///
 /// Reference: \[RFC 4707\]
 pub const NASDATA: Mime = Mime {
-    ttype: "application",
-    subtype: "nasdata",
+    essence: "application/nasdata",
+    slash: 11,
 };
 
 /// `application/news-checkgroups`
 ///
 /// Reference: \[RFC 5537\]
 pub const NEWS_CHECKGROUPS: Mime = Mime {
-    ttype: "application",
-    subtype: "news-checkgroups",
+    essence: "application/news-checkgroups",
+    slash: 11,
 };
 
 /// `application/news-groupinfo`
 ///
 /// Reference: \[RFC 5537\]
 pub const NEWS_GROUPINFO: Mime = Mime {
-    ttype: "application",
-    subtype: "news-groupinfo",
+    essence: "application/news-groupinfo",
+    slash: 11,
 };
 
 /// `application/news-transmission`
 ///
 /// Reference: \[RFC 5537\]
 pub const NEWS_TRANSMISSION: Mime = Mime {
-    ttype: "application",
-    subtype: "news-transmission",
+    essence: "application/news-transmission",
+    slash: 11,
 };
 
 /// `application/nlsml+xml`
 ///
 /// Reference: \[RFC 6787\]
 pub const NLSML_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "nlsml+xml",
+    essence: "application/nlsml+xml",
+    slash: 11,
 };
 
 /// `application/node`
 ///
 /// Reference: \[Node.js\_TSC\]
 pub const NODE: Mime = Mime {
-    ttype: "application",
-    subtype: "node",
+    essence: "application/node",
+    slash: 11,
 };
 
 /// `application/nss`
 ///
 /// Reference: \[Michael\_Hammer\]
 pub const NSS: Mime = Mime {
-    ttype: "application",
-    subtype: "nss",
+    essence: "application/nss",
+    slash: 11,
 };
 
 /// `application/oauth-authz-req+jwt`
 ///
 /// Reference: \[RFC 9101\]
 pub const OAUTH_AUTHZ_REQ_JWT: Mime = Mime {
-    ttype: "application",
-    subtype: "oauth-authz-req+jwt",
+    essence: "application/oauth-authz-req+jwt",
+    slash: 11,
 };
 
 /// `application/oblivious-dns-message`
 ///
 /// Reference: \[RFC 9230\]
 pub const OBLIVIOUS_DNS_MESSAGE: Mime = Mime {
-    ttype: "application",
-    subtype: "oblivious-dns-message",
+    essence: "application/oblivious-dns-message",
+    slash: 11,
 };
 
 /// `application/ocsp-request`
 ///
 /// Reference: \[RFC 6960\]
 pub const OCSP_REQUEST: Mime = Mime {
-    ttype: "application",
-    subtype: "ocsp-request",
+    essence: "application/ocsp-request",
+    slash: 11,
 };
 
 /// `application/ocsp-response`
 ///
 /// Reference: \[RFC 6960\]
 pub const OCSP_RESPONSE: Mime = Mime {
-    ttype: "application",
-    subtype: "ocsp-response",
+    essence: "application/ocsp-response",
+    slash: 11,
 };
 
 /// `application/octet-stream`
 ///
 /// Reference: \[RFC 2045\]; \[RFC 2046\]
 pub const OCTET_STREAM: Mime = Mime {
-    ttype: "application",
-    subtype: "octet-stream",
+    essence: "application/octet-stream",
+    slash: 11,
 };
 
 /// `application/ODA`
 ///
 /// Reference: \[RFC 1494\]
 pub const ODA: Mime = Mime {
-    ttype: "application",
-    subtype: "ODA",
+    essence: "application/ODA",
+    slash: 11,
 };
 
 /// `application/odm+xml`
 ///
 /// Reference: \[CDISC\]; \[Sam\_Hume\]
 pub const ODM_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "odm+xml",
+    essence: "application/odm+xml",
+    slash: 11,
 };
 
 /// `application/ODX`
 ///
 /// Reference: \[ASAM\]; \[Bernd\_Wenzel\]
 pub const ODX: Mime = Mime {
-    ttype: "application",
-    subtype: "ODX",
+    essence: "application/ODX",
+    slash: 11,
 };
 
 /// `application/oebps-package+xml`
 ///
 /// Reference: \[W3C\]; \[EPUB\_3\_WG\]
 pub const OEBPS_PACKAGE_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "oebps-package+xml",
+    essence: "application/oebps-package+xml",
+    slash: 11,
 };
 
 /// `application/ogg`
 ///
 /// Reference: \[RFC 5334\]; \[RFC 7845\]
 pub const OGG: Mime = Mime {
-    ttype: "application",
-    subtype: "ogg",
+    essence: "application/ogg",
+    slash: 11,
 };
 
 /// `application/ohttp-keys`
 ///
 /// Reference: \[RFC 9458\]
 pub const OHTTP_KEYS: Mime = Mime {
-    ttype: "application",
-    subtype: "ohttp-keys",
+    essence: "application/ohttp-keys",
+    slash: 11,
 };
 
 /// `application/opc-nodeset+xml`
 ///
 /// Reference: \[OPC\_Foundation\]
 pub const OPC_NODESET_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "opc-nodeset+xml",
+    essence: "application/opc-nodeset+xml",
+    slash: 11,
 };
 
 /// `application/oscore`
 ///
 /// Reference: \[RFC 8613\]
 pub const OSCORE: Mime = Mime {
-    ttype: "application",
-    subtype: "oscore",
+    essence: "application/oscore",
+    slash: 11,
 };
 
 /// `application/oxps`
 ///
 /// Reference: \[Ecma\_International\_Helpdesk\]
 pub const OXPS: Mime = Mime {
-    ttype: "application",
-    subtype: "oxps",
+    essence: "application/oxps",
+    slash: 11,
 };
 
 /// `application/p21`
 ///
 /// Reference: \[ISO-TC\_184-SC\_4\]; \[Dana\_Tripp\]
 pub const P21: Mime = Mime {
-    ttype: "application",
-    subtype: "p21",
+    essence: "application/p21",
+    slash: 11,
 };
 
 /// `application/p21+zip`
 ///
 /// Reference: \[ISO-TC\_184-SC\_4\]; \[Dana\_Tripp\]
 pub const P21_ZIP: Mime = Mime {
-    ttype: "application",
-    subtype: "p21+zip",
+    essence: "application/p21+zip",
+    slash: 11,
 };
 
 /// `application/p2p-overlay+xml`
 ///
 /// Reference: \[RFC 6940\]
 pub const P2P_OVERLAY_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "p2p-overlay+xml",
+    essence: "application/p2p-overlay+xml",
+    slash: 11,
 };
 
 /// `application/parityfec`
 ///
 /// Reference: \[RFC 3009\]
 pub const PARITYFEC: Mime = Mime {
-    ttype: "application",
-    subtype: "parityfec",
+    essence: "application/parityfec",
+    slash: 11,
 };
 
 /// `application/passport`
 ///
 /// Reference: \[RFC 8225\]
 pub const PASSPORT: Mime = Mime {
-    ttype: "application",
-    subtype: "passport",
+    essence: "application/passport",
+    slash: 11,
 };
 
 /// `application/patch-ops-error+xml`
 ///
 /// Reference: \[RFC 5261\]
 pub const PATCH_OPS_ERROR_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "patch-ops-error+xml",
+    essence: "application/patch-ops-error+xml",
+    slash: 11,
 };
 
 /// `application/pdf`
 ///
 /// Reference: \[RFC 8118\]
 pub const PDF: Mime = Mime {
-    ttype: "application",
-    subtype: "pdf",
+    essence: "application/pdf",
+    slash: 11,
 };
 
 /// `application/PDX`
 ///
 /// Reference: \[ASAM\]; \[Bernd\_Wenzel\]
 pub const PDX: Mime = Mime {
-    ttype: "application",
-    subtype: "PDX",
+    essence: "application/PDX",
+    slash: 11,
 };
 
 /// `application/pem-certificate-chain`
 ///
 /// Reference: \[RFC 8555\]
 pub const PEM_CERTIFICATE_CHAIN: Mime = Mime {
-    ttype: "application",
-    subtype: "pem-certificate-chain",
+    essence: "application/pem-certificate-chain",
+    slash: 11,
 };
 
 /// `application/pgp-encrypted`
 ///
 /// Reference: \[RFC 3156\]
 pub const PGP_ENCRYPTED: Mime = Mime {
-    ttype: "application",
-    subtype: "pgp-encrypted",
+    essence: "application/pgp-encrypted",
+    slash: 11,
 };
 
 /// `application/pgp-keys`
 ///
 /// Reference: \[RFC 3156\]
 pub const PGP_KEYS: Mime = Mime {
-    ttype: "application",
-    subtype: "pgp-keys",
+    essence: "application/pgp-keys",
+    slash: 11,
 };
 
 /// `application/pgp-signature`
 ///
 /// Reference: \[RFC 3156\]
 pub const PGP_SIGNATURE: Mime = Mime {
-    ttype: "application",
-    subtype: "pgp-signature",
+    essence: "application/pgp-signature",
+    slash: 11,
 };
 
 /// `application/pidf-diff+xml`
 ///
 /// Reference: \[RFC 5262\]
 pub const PIDF_DIFF_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "pidf-diff+xml",
+    essence: "application/pidf-diff+xml",
+    slash: 11,
 };
 
 /// `application/pidf+xml`
 ///
 /// Reference: \[RFC 3863\]
 pub const PIDF_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "pidf+xml",
+    essence: "application/pidf+xml",
+    slash: 11,
 };
 
 /// `application/pkcs10`
 ///
 /// Reference: \[RFC 5967\]
 pub const PKCS10: Mime = Mime {
-    ttype: "application",
-    subtype: "pkcs10",
+    essence: "application/pkcs10",
+    slash: 11,
 };
 
 /// `application/pkcs7-mime`
 ///
 /// Reference: \[RFC 8551\]; \[RFC 7114\]
 pub const PKCS7_MIME: Mime = Mime {
-    ttype: "application",
-    subtype: "pkcs7-mime",
+    essence: "application/pkcs7-mime",
+    slash: 11,
 };
 
 /// `application/pkcs7-signature`
 ///
 /// Reference: \[RFC 8551\]
 pub const PKCS7_SIGNATURE: Mime = Mime {
-    ttype: "application",
-    subtype: "pkcs7-signature",
+    essence: "application/pkcs7-signature",
+    slash: 11,
 };
 
 /// `application/pkcs8`
 ///
 /// Reference: \[RFC 5958\]
 pub const PKCS8: Mime = Mime {
-    ttype: "application",
-    subtype: "pkcs8",
+    essence: "application/pkcs8",
+    slash: 11,
 };
 
 /// `application/pkcs8-encrypted`
 ///
 /// Reference: \[RFC 8351\]
 pub const PKCS8_ENCRYPTED: Mime = Mime {
-    ttype: "application",
-    subtype: "pkcs8-encrypted",
+    essence: "application/pkcs8-encrypted",
+    slash: 11,
 };
 
 /// `application/pkcs12`
 ///
 /// Reference: \[IETF\]
 pub const PKCS12: Mime = Mime {
-    ttype: "application",
-    subtype: "pkcs12",
+    essence: "application/pkcs12",
+    slash: 11,
 };
 
 /// `application/pkix-attr-cert`
 ///
 /// Reference: \[RFC 5877\]
 pub const PKIX_ATTR_CERT: Mime = Mime {
-    ttype: "application",
-    subtype: "pkix-attr-cert",
+    essence: "application/pkix-attr-cert",
+    slash: 11,
 };
 
 /// `application/pkix-cert`
 ///
 /// Reference: \[RFC 2585\]
 pub const PKIX_CERT: Mime = Mime {
-    ttype: "application",
-    subtype: "pkix-cert",
+    essence: "application/pkix-cert",
+    slash: 11,
 };
 
 /// `application/pkix-crl`
 ///
 /// Reference: \[RFC 2585\]
 pub const PKIX_CRL: Mime = Mime {
-    ttype: "application",
-    subtype: "pkix-crl",
+    essence: "application/pkix-crl",
+    slash: 11,
 };
 
 /// `application/pkix-pkipath`
 ///
 /// Reference: \[RFC 6066\]
 pub const PKIX_PKIPATH: Mime = Mime {
-    ttype: "application",
-    subtype: "pkix-pkipath",
+    essence: "application/pkix-pkipath",
+    slash: 11,
 };
 
 /// `application/pkixcmp`
 ///
 /// Reference: \[RFC 9811\]
 pub const PKIXCMP: Mime = Mime {
-    ttype: "application",
-    subtype: "pkixcmp",
+    essence: "application/pkixcmp",
+    slash: 11,
 };
 
 /// `application/pls+xml`
 ///
 /// Reference: \[RFC 4267\]
 pub const PLS_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "pls+xml",
+    essence: "application/pls+xml",
+    slash: 11,
 };
 
 /// `application/poc-settings+xml`
 ///
 /// Reference: \[RFC 4354\]
 pub const POC_SETTINGS_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "poc-settings+xml",
+    essence: "application/poc-settings+xml",
+    slash: 11,
 };
 
 /// `application/postscript`
 ///
 /// Reference: \[RFC 2045\]; \[RFC 2046\]
 pub const POSTSCRIPT: Mime = Mime {
-    ttype: "application",
-    subtype: "postscript",
+    essence: "application/postscript",
+    slash: 11,
 };
 
 /// `application/ppsp-tracker+json`
 ///
 /// Reference: \[RFC 7846\]
 pub const PPSP_TRACKER_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "ppsp-tracker+json",
+    essence: "application/ppsp-tracker+json",
+    slash: 11,
 };
 
 /// `application/private-token-issuer-directory`
 ///
 /// Reference: \[RFC 9578\]
 pub const PRIVATE_TOKEN_ISSUER_DIRECTORY: Mime = Mime {
-    ttype: "application",
-    subtype: "private-token-issuer-directory",
+    essence: "application/private-token-issuer-directory",
+    slash: 11,
 };
 
 /// `application/private-token-request`
 ///
 /// Reference: \[RFC 9578\]
 pub const PRIVATE_TOKEN_REQUEST: Mime = Mime {
-    ttype: "application",
-    subtype: "private-token-request",
+    essence: "application/private-token-request",
+    slash: 11,
 };
 
 /// `application/private-token-response`
 ///
 /// Reference: \[RFC 9578\]
 pub const PRIVATE_TOKEN_RESPONSE: Mime = Mime {
-    ttype: "application",
-    subtype: "private-token-response",
+    essence: "application/private-token-response",
+    slash: 11,
 };
 
 /// `application/problem+json`
 ///
 /// Reference: \[RFC 9457\]
 pub const PROBLEM_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "problem+json",
+    essence: "application/problem+json",
+    slash: 11,
 };
 
 /// `application/problem+xml`
 ///
 /// Reference: \[RFC 9457\]
 pub const PROBLEM_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "problem+xml",
+    essence: "application/problem+xml",
+    slash: 11,
 };
 
 /// `application/protobuf`
 ///
 /// Reference: \[RFC 9996\]
 pub const PROTOBUF: Mime = Mime {
-    ttype: "application",
-    subtype: "protobuf",
+    essence: "application/protobuf",
+    slash: 11,
 };
 
 /// `application/protobuf+json`
 ///
 /// Reference: \[RFC 9996\]
 pub const PROTOBUF_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "protobuf+json",
+    essence: "application/protobuf+json",
+    slash: 11,
 };
 
 /// `application/provenance+xml`
 ///
 /// Reference: \[W3C\]; \[Ivan\_Herman\]
 pub const PROVENANCE_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "provenance+xml",
+    essence: "application/provenance+xml",
+    slash: 11,
 };
 
 /// `application/provided-claims+jwt`
 ///
 /// Reference: \[OpenID\_Foundation\_eKYC\_and\_IDA\_WG\]; \[Daniel\_Fett\]
 pub const PROVIDED_CLAIMS_JWT: Mime = Mime {
-    ttype: "application",
-    subtype: "provided-claims+jwt",
+    essence: "application/provided-claims+jwt",
+    slash: 11,
 };
 
 /// `application/prs.alvestrand.titrax-sheet`
 ///
 /// Reference: \[Harald\_T.\_Alvestrand\]
 pub const PRS_ALVESTRAND_TITRAX_SHEET: Mime = Mime {
-    ttype: "application",
-    subtype: "prs.alvestrand.titrax-sheet",
+    essence: "application/prs.alvestrand.titrax-sheet",
+    slash: 11,
 };
 
 /// `application/prs.archive-markdown-format`
 ///
 /// Reference: \[Scott\_Smith\]
 pub const PRS_ARCHIVE_MARKDOWN_FORMAT: Mime = Mime {
-    ttype: "application",
-    subtype: "prs.archive-markdown-format",
+    essence: "application/prs.archive-markdown-format",
+    slash: 11,
 };
 
 /// `application/prs.bwtc32key`
 ///
 /// Reference: \[Raja\_Fjords\]
 pub const PRS_BWTC32KEY: Mime = Mime {
-    ttype: "application",
-    subtype: "prs.bwtc32key",
+    essence: "application/prs.bwtc32key",
+    slash: 11,
 };
 
 /// `application/prs.cww`
 ///
 /// Reference: \[Khemchart\_Rungchavalnont\]
 pub const PRS_CWW: Mime = Mime {
-    ttype: "application",
-    subtype: "prs.cww",
+    essence: "application/prs.cww",
+    slash: 11,
 };
 
 /// `application/prs.cyn`
 ///
 /// Reference: \[Cynthia\_Revström\]
 pub const PRS_CYN: Mime = Mime {
-    ttype: "application",
-    subtype: "prs.cyn",
+    essence: "application/prs.cyn",
+    slash: 11,
 };
 
 /// `application/prs.hpub+zip`
 ///
 /// Reference: \[Giulio\_Zambon\]
 pub const PRS_HPUB_ZIP: Mime = Mime {
-    ttype: "application",
-    subtype: "prs.hpub+zip",
+    essence: "application/prs.hpub+zip",
+    slash: 11,
 };
 
 /// `application/prs.implied-document+xml`
 ///
 /// Reference: \[Marek\_Čermák\]
 pub const PRS_IMPLIED_DOCUMENT_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "prs.implied-document+xml",
+    essence: "application/prs.implied-document+xml",
+    slash: 11,
 };
 
 /// `application/prs.implied-executable`
 ///
 /// Reference: \[Marek\_Čermák\]
 pub const PRS_IMPLIED_EXECUTABLE: Mime = Mime {
-    ttype: "application",
-    subtype: "prs.implied-executable",
+    essence: "application/prs.implied-executable",
+    slash: 11,
 };
 
 /// `application/prs.implied-object+json`
 ///
 /// Reference: \[Marek\_Čermák\]
 pub const PRS_IMPLIED_OBJECT_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "prs.implied-object+json",
+    essence: "application/prs.implied-object+json",
+    slash: 11,
 };
 
 /// `application/prs.implied-object+json-seq`
 ///
 /// Reference: \[Marek\_Čermák\]
 pub const PRS_IMPLIED_OBJECT_JSON_SEQ: Mime = Mime {
-    ttype: "application",
-    subtype: "prs.implied-object+json-seq",
+    essence: "application/prs.implied-object+json-seq",
+    slash: 11,
 };
 
 /// `application/prs.implied-object+yaml`
 ///
 /// Reference: \[Marek\_Čermák\]
 pub const PRS_IMPLIED_OBJECT_YAML: Mime = Mime {
-    ttype: "application",
-    subtype: "prs.implied-object+yaml",
+    essence: "application/prs.implied-object+yaml",
+    slash: 11,
 };
 
 /// `application/prs.implied-structure`
 ///
 /// Reference: \[Marek\_Čermák\]
 pub const PRS_IMPLIED_STRUCTURE: Mime = Mime {
-    ttype: "application",
-    subtype: "prs.implied-structure",
+    essence: "application/prs.implied-structure",
+    slash: 11,
 };
 
 /// `application/prs.ktb+zip`
 ///
 /// Reference: \[Abdulrahman\_Waleed\]
 pub const PRS_KTB_ZIP: Mime = Mime {
-    ttype: "application",
-    subtype: "prs.ktb+zip",
+    essence: "application/prs.ktb+zip",
+    slash: 11,
 };
 
 /// `application/prs.mayfile`
 ///
 /// Reference: \[Azalea\_Gardenia\]
 pub const PRS_MAYFILE: Mime = Mime {
-    ttype: "application",
-    subtype: "prs.mayfile",
+    essence: "application/prs.mayfile",
+    slash: 11,
 };
 
 /// `application/prs.nprend`
 ///
 /// Reference: \[Jay\_Doggett\]
 pub const PRS_NPREND: Mime = Mime {
-    ttype: "application",
-    subtype: "prs.nprend",
+    essence: "application/prs.nprend",
+    slash: 11,
 };
 
 /// `application/prs.plucker`
 ///
 /// Reference: \[Bill\_Janssen\]
 pub const PRS_PLUCKER: Mime = Mime {
-    ttype: "application",
-    subtype: "prs.plucker",
+    essence: "application/prs.plucker",
+    slash: 11,
 };
 
 /// `application/prs.rdf-xml-crypt`
 ///
 /// Reference: \[Toby\_Inkster\]
 pub const PRS_RDF_XML_CRYPT: Mime = Mime {
-    ttype: "application",
-    subtype: "prs.rdf-xml-crypt",
+    essence: "application/prs.rdf-xml-crypt",
+    slash: 11,
 };
 
 /// `application/prs.sclt`
 ///
 /// Reference: \[Sambhav\_Aryal\]
 pub const PRS_SCLT: Mime = Mime {
-    ttype: "application",
-    subtype: "prs.sclt",
+    essence: "application/prs.sclt",
+    slash: 11,
 };
 
 /// `application/prs.vcfbzip2`
 ///
 /// Reference: \[Paolo\_Marcheschi\]
 pub const PRS_VCFBZIP2: Mime = Mime {
-    ttype: "application",
-    subtype: "prs.vcfbzip2",
+    essence: "application/prs.vcfbzip2",
+    slash: 11,
 };
 
 /// `application/prs.xsf+xml`
 ///
 /// Reference: \[Maik\_Stührenberg\]
 pub const PRS_XSF_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "prs.xsf+xml",
+    essence: "application/prs.xsf+xml",
+    slash: 11,
 };
 
 /// `application/prs.zbook`
 ///
 /// Reference: \[Surya\_Prakash\_V\]
 pub const PRS_ZBOOK: Mime = Mime {
-    ttype: "application",
-    subtype: "prs.zbook",
+    essence: "application/prs.zbook",
+    slash: 11,
 };
 
 /// `application/pskc+xml`
 ///
 /// Reference: \[RFC 6030\]
 pub const PSKC_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "pskc+xml",
+    essence: "application/pskc+xml",
+    slash: 11,
 };
 
 /// `application/pvd+json`
 ///
 /// Reference: \[RFC 8801\]
 pub const PVD_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "pvd+json",
+    essence: "application/pvd+json",
+    slash: 11,
 };
 
 /// `application/rdf+xml`
 ///
 /// Reference: \[RFC 3870\]
 pub const RDF_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "rdf+xml",
+    essence: "application/rdf+xml",
+    slash: 11,
 };
 
 /// `application/roughtime-malfeasance+json`
 ///
 /// Reference: \[RFC 10049\]
 pub const ROUGHTIME_MALFEASANCE_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "roughtime-malfeasance+json",
+    essence: "application/roughtime-malfeasance+json",
+    slash: 11,
 };
 
 /// `application/roughtime-server+json`
 ///
 /// Reference: \[RFC 10049\]
 pub const ROUGHTIME_SERVER_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "roughtime-server+json",
+    essence: "application/roughtime-server+json",
+    slash: 11,
 };
 
 /// `application/route-apd+xml`
 ///
 /// Reference: \[ATSC\]
 pub const ROUTE_APD_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "route-apd+xml",
+    essence: "application/route-apd+xml",
+    slash: 11,
 };
 
 /// `application/route-s-tsid+xml`
 ///
 /// Reference: \[ATSC\]
 pub const ROUTE_S_TSID_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "route-s-tsid+xml",
+    essence: "application/route-s-tsid+xml",
+    slash: 11,
 };
 
 /// `application/route-usd+xml`
 ///
 /// Reference: \[ATSC\]
 pub const ROUTE_USD_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "route-usd+xml",
+    essence: "application/route-usd+xml",
+    slash: 11,
 };
 
 /// `application/rpki-ccr`
 ///
 /// Reference: \[RFC-ietf-sidrops-rpki-ccr-11\]
 pub const RPKI_CCR: Mime = Mime {
-    ttype: "application",
-    subtype: "rpki-ccr",
+    essence: "application/rpki-ccr",
+    slash: 11,
 };
 
 /// `application/rpki-ccr+gzip`
 ///
 /// Reference: \[RFC-ietf-sidrops-rpki-ccr-11\]
 pub const RPKI_CCR_GZIP: Mime = Mime {
-    ttype: "application",
-    subtype: "rpki-ccr+gzip",
+    essence: "application/rpki-ccr+gzip",
+    slash: 11,
 };
 
 /// `application/QSIG`
 ///
 /// Reference: \[RFC 3204\]
 pub const QSIG: Mime = Mime {
-    ttype: "application",
-    subtype: "QSIG",
+    essence: "application/QSIG",
+    slash: 11,
 };
 
 /// `application/raptorfec`
 ///
 /// Reference: \[RFC 6682\]
 pub const RAPTORFEC: Mime = Mime {
-    ttype: "application",
-    subtype: "raptorfec",
+    essence: "application/raptorfec",
+    slash: 11,
 };
 
 /// `application/rdap+json`
 ///
 /// Reference: \[RFC 9083\]
 pub const RDAP_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "rdap+json",
+    essence: "application/rdap+json",
+    slash: 11,
 };
 
 /// `application/reginfo+xml`
 ///
 /// Reference: \[RFC 3680\]
 pub const REGINFO_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "reginfo+xml",
+    essence: "application/reginfo+xml",
+    slash: 11,
 };
 
 /// `application/relax-ng-compact-syntax`
 ///
 /// Reference: \[http://www.JTC\_1sc34.org/repository/0661.pdf\]
 pub const RELAX_NG_COMPACT_SYNTAX: Mime = Mime {
-    ttype: "application",
-    subtype: "relax-ng-compact-syntax",
+    essence: "application/relax-ng-compact-syntax",
+    slash: 11,
 };
 
 /// `application/remote-printing`
@@ -3396,80 +3396,80 @@ pub const RELAX_NG_COMPACT_SYNTAX: Mime = Mime {
 ///
 /// Reference: \[RFC 1486\]; \[Marshall\_Rose\]; \[Moving TPC.INT and NSAP.INT infrastructure domains to historic\]
 pub const REMOTE_PRINTING: Mime = Mime {
-    ttype: "application",
-    subtype: "remote-printing",
+    essence: "application/remote-printing",
+    slash: 11,
 };
 
 /// `application/reputon+json`
 ///
 /// Reference: \[RFC 7071\]
 pub const REPUTON_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "reputon+json",
+    essence: "application/reputon+json",
+    slash: 11,
 };
 
 /// `application/resolve-response+jwt`
 ///
 /// Reference: \[OpenID\_Foundation\_Artifact\_Binding\_WG\]
 pub const RESOLVE_RESPONSE_JWT: Mime = Mime {
-    ttype: "application",
-    subtype: "resolve-response+jwt",
+    essence: "application/resolve-response+jwt",
+    slash: 11,
 };
 
 /// `application/resource-lists-diff+xml`
 ///
 /// Reference: \[RFC 5362\]
 pub const RESOURCE_LISTS_DIFF_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "resource-lists-diff+xml",
+    essence: "application/resource-lists-diff+xml",
+    slash: 11,
 };
 
 /// `application/resource-lists+xml`
 ///
 /// Reference: \[RFC 4826\]
 pub const RESOURCE_LISTS_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "resource-lists+xml",
+    essence: "application/resource-lists+xml",
+    slash: 11,
 };
 
 /// `application/rfc+xml`
 ///
 /// Reference: \[RFC 7991\]
 pub const RFC_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "rfc+xml",
+    essence: "application/rfc+xml",
+    slash: 11,
 };
 
 /// `application/riscos`
 ///
 /// Reference: \[Nick\_Smith\]
 pub const RISCOS: Mime = Mime {
-    ttype: "application",
-    subtype: "riscos",
+    essence: "application/riscos",
+    slash: 11,
 };
 
 /// `application/rlmi+xml`
 ///
 /// Reference: \[RFC 4662\]
 pub const RLMI_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "rlmi+xml",
+    essence: "application/rlmi+xml",
+    slash: 11,
 };
 
 /// `application/rls-services+xml`
 ///
 /// Reference: \[RFC 4826\]
 pub const RLS_SERVICES_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "rls-services+xml",
+    essence: "application/rls-services+xml",
+    slash: 11,
 };
 
 /// `application/rpki-checklist`
 ///
 /// Reference: \[RFC 9323\]
 pub const RPKI_CHECKLIST: Mime = Mime {
-    ttype: "application",
-    subtype: "rpki-checklist",
+    essence: "application/rpki-checklist",
+    slash: 11,
 };
 
 /// `application/rpki-ghostbusters`
@@ -3478,440 +3478,440 @@ pub const RPKI_CHECKLIST: Mime = Mime {
 ///
 /// Reference: \[RFC 6493\]; \[Moving RFC 6493 to Historic\]
 pub const RPKI_GHOSTBUSTERS: Mime = Mime {
-    ttype: "application",
-    subtype: "rpki-ghostbusters",
+    essence: "application/rpki-ghostbusters",
+    slash: 11,
 };
 
 /// `application/rpki-manifest`
 ///
 /// Reference: \[RFC 6481\]
 pub const RPKI_MANIFEST: Mime = Mime {
-    ttype: "application",
-    subtype: "rpki-manifest",
+    essence: "application/rpki-manifest",
+    slash: 11,
 };
 
 /// `application/rpki-publication`
 ///
 /// Reference: \[RFC 8181\]
 pub const RPKI_PUBLICATION: Mime = Mime {
-    ttype: "application",
-    subtype: "rpki-publication",
+    essence: "application/rpki-publication",
+    slash: 11,
 };
 
 /// `application/rpki-roa`
 ///
 /// Reference: \[RFC 9582\]
 pub const RPKI_ROA: Mime = Mime {
-    ttype: "application",
-    subtype: "rpki-roa",
+    essence: "application/rpki-roa",
+    slash: 11,
 };
 
 /// `application/rpki-signed-tal`
 ///
 /// Reference: \[RFC 9691\]
 pub const RPKI_SIGNED_TAL: Mime = Mime {
-    ttype: "application",
-    subtype: "rpki-signed-tal",
+    essence: "application/rpki-signed-tal",
+    slash: 11,
 };
 
 /// `application/rpki-updown`
 ///
 /// Reference: \[RFC 6492\]
 pub const RPKI_UPDOWN: Mime = Mime {
-    ttype: "application",
-    subtype: "rpki-updown",
+    essence: "application/rpki-updown",
+    slash: 11,
 };
 
 /// `application/rs-metadata+xml`
 ///
 /// Reference: \[RFC 7865\]; \[RFC 9806\]
 pub const RS_METADATA_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "rs-metadata+xml",
+    essence: "application/rs-metadata+xml",
+    slash: 11,
 };
 
 /// `application/rtf`
 ///
 /// Reference: \[Paul\_Lindner\]
 pub const RTF: Mime = Mime {
-    ttype: "application",
-    subtype: "rtf",
+    essence: "application/rtf",
+    slash: 11,
 };
 
 /// `application/rtploopback`
 ///
 /// Reference: \[RFC 6849\]
 pub const RTPLOOPBACK: Mime = Mime {
-    ttype: "application",
-    subtype: "rtploopback",
+    essence: "application/rtploopback",
+    slash: 11,
 };
 
 /// `application/rtx`
 ///
 /// Reference: \[RFC 4588\]
 pub const RTX: Mime = Mime {
-    ttype: "application",
-    subtype: "rtx",
+    essence: "application/rtx",
+    slash: 11,
 };
 
 /// `application/samlassertion+xml`
 ///
 /// Reference: \[OASIS\_Security\_Services\_Technical\_Committee\_SSTC\]
 pub const SAMLASSERTION_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "samlassertion+xml",
+    essence: "application/samlassertion+xml",
+    slash: 11,
 };
 
 /// `application/samlmetadata+xml`
 ///
 /// Reference: \[OASIS\_Security\_Services\_Technical\_Committee\_SSTC\]
 pub const SAMLMETADATA_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "samlmetadata+xml",
+    essence: "application/samlmetadata+xml",
+    slash: 11,
 };
 
 /// `application/sarif-external-properties+json`
 ///
 /// Reference: \[OASIS\]; \[David\_Keaton\]; \[Michael\_C.\_Fanning\]
 pub const SARIF_EXTERNAL_PROPERTIES_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "sarif-external-properties+json",
+    essence: "application/sarif-external-properties+json",
+    slash: 11,
 };
 
 /// `application/sarif+json`
 ///
 /// Reference: \[OASIS\]; \[Michael\_C.\_Fanning\]; \[Laurence\_J.\_Golding\]
 pub const SARIF_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "sarif+json",
+    essence: "application/sarif+json",
+    slash: 11,
 };
 
 /// `application/sbe`
 ///
 /// Reference: \[FIX\_Trading\_Community\]; \[Donald\_L.\_Mendelson\]
 pub const SBE: Mime = Mime {
-    ttype: "application",
-    subtype: "sbe",
+    essence: "application/sbe",
+    slash: 11,
 };
 
 /// `application/sbml+xml`
 ///
 /// Reference: \[RFC 3823\]
 pub const SBML_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "sbml+xml",
+    essence: "application/sbml+xml",
+    slash: 11,
 };
 
 /// `application/scaip+xml`
 ///
 /// Reference: \[SIS\]; \[Oskar\_Jonsson\]
 pub const SCAIP_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "scaip+xml",
+    essence: "application/scaip+xml",
+    slash: 11,
 };
 
 /// `application/scim+json`
 ///
 /// Reference: \[RFC 7644\]
 pub const SCIM_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "scim+json",
+    essence: "application/scim+json",
+    slash: 11,
 };
 
 /// `application/scitt-receipt+cose`
 ///
 /// Reference: \[RFC 9943\]
 pub const SCITT_RECEIPT_COSE: Mime = Mime {
-    ttype: "application",
-    subtype: "scitt-receipt+cose",
+    essence: "application/scitt-receipt+cose",
+    slash: 11,
 };
 
 /// `application/scitt-statement+cose`
 ///
 /// Reference: \[RFC 9943\]
 pub const SCITT_STATEMENT_COSE: Mime = Mime {
-    ttype: "application",
-    subtype: "scitt-statement+cose",
+    essence: "application/scitt-statement+cose",
+    slash: 11,
 };
 
 /// `application/scvp-cv-request`
 ///
 /// Reference: \[RFC 5055\]
 pub const SCVP_CV_REQUEST: Mime = Mime {
-    ttype: "application",
-    subtype: "scvp-cv-request",
+    essence: "application/scvp-cv-request",
+    slash: 11,
 };
 
 /// `application/scvp-cv-response`
 ///
 /// Reference: \[RFC 5055\]
 pub const SCVP_CV_RESPONSE: Mime = Mime {
-    ttype: "application",
-    subtype: "scvp-cv-response",
+    essence: "application/scvp-cv-response",
+    slash: 11,
 };
 
 /// `application/scvp-vp-request`
 ///
 /// Reference: \[RFC 5055\]
 pub const SCVP_VP_REQUEST: Mime = Mime {
-    ttype: "application",
-    subtype: "scvp-vp-request",
+    essence: "application/scvp-vp-request",
+    slash: 11,
 };
 
 /// `application/scvp-vp-response`
 ///
 /// Reference: \[RFC 5055\]
 pub const SCVP_VP_RESPONSE: Mime = Mime {
-    ttype: "application",
-    subtype: "scvp-vp-response",
+    essence: "application/scvp-vp-response",
+    slash: 11,
 };
 
 /// `application/sd-jwt`
 ///
 /// Reference: \[RFC 9901\]
 pub const SD_JWT: Mime = Mime {
-    ttype: "application",
-    subtype: "sd-jwt",
+    essence: "application/sd-jwt",
+    slash: 11,
 };
 
 /// `application/sd-jwt+json`
 ///
 /// Reference: \[RFC 9901\]
 pub const SD_JWT_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "sd-jwt+json",
+    essence: "application/sd-jwt+json",
+    slash: 11,
 };
 
 /// `application/sdf+json`
 ///
 /// Reference: \[RFC 9880\]
 pub const SDF_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "sdf+json",
+    essence: "application/sdf+json",
+    slash: 11,
 };
 
 /// `application/sdp`
 ///
 /// Reference: \[RFC 8866\]
 pub const SDP: Mime = Mime {
-    ttype: "application",
-    subtype: "sdp",
+    essence: "application/sdp",
+    slash: 11,
 };
 
 /// `application/secevent+jwt`
 ///
 /// Reference: \[RFC 8417\]
 pub const SECEVENT_JWT: Mime = Mime {
-    ttype: "application",
-    subtype: "secevent+jwt",
+    essence: "application/secevent+jwt",
+    slash: 11,
 };
 
 /// `application/senml-etch+cbor`
 ///
 /// Reference: \[RFC 8790\]
 pub const SENML_ETCH_CBOR: Mime = Mime {
-    ttype: "application",
-    subtype: "senml-etch+cbor",
+    essence: "application/senml-etch+cbor",
+    slash: 11,
 };
 
 /// `application/senml-etch+json`
 ///
 /// Reference: \[RFC 8790\]
 pub const SENML_ETCH_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "senml-etch+json",
+    essence: "application/senml-etch+json",
+    slash: 11,
 };
 
 /// `application/senml-exi`
 ///
 /// Reference: \[RFC 8428\]
 pub const SENML_EXI: Mime = Mime {
-    ttype: "application",
-    subtype: "senml-exi",
+    essence: "application/senml-exi",
+    slash: 11,
 };
 
 /// `application/senml+cbor`
 ///
 /// Reference: \[RFC 8428\]
 pub const SENML_CBOR: Mime = Mime {
-    ttype: "application",
-    subtype: "senml+cbor",
+    essence: "application/senml+cbor",
+    slash: 11,
 };
 
 /// `application/senml+json`
 ///
 /// Reference: \[RFC 8428\]
 pub const SENML_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "senml+json",
+    essence: "application/senml+json",
+    slash: 11,
 };
 
 /// `application/senml+xml`
 ///
 /// Reference: \[RFC 8428\]
 pub const SENML_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "senml+xml",
+    essence: "application/senml+xml",
+    slash: 11,
 };
 
 /// `application/sensml-exi`
 ///
 /// Reference: \[RFC 8428\]
 pub const SENSML_EXI: Mime = Mime {
-    ttype: "application",
-    subtype: "sensml-exi",
+    essence: "application/sensml-exi",
+    slash: 11,
 };
 
 /// `application/sensml+cbor`
 ///
 /// Reference: \[RFC 8428\]
 pub const SENSML_CBOR: Mime = Mime {
-    ttype: "application",
-    subtype: "sensml+cbor",
+    essence: "application/sensml+cbor",
+    slash: 11,
 };
 
 /// `application/sensml+json`
 ///
 /// Reference: \[RFC 8428\]
 pub const SENSML_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "sensml+json",
+    essence: "application/sensml+json",
+    slash: 11,
 };
 
 /// `application/sensml+xml`
 ///
 /// Reference: \[RFC 8428\]
 pub const SENSML_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "sensml+xml",
+    essence: "application/sensml+xml",
+    slash: 11,
 };
 
 /// `application/sep-exi`
 ///
 /// Reference: \[Robby\_Simpson\]; \[IEEE\]
 pub const SEP_EXI: Mime = Mime {
-    ttype: "application",
-    subtype: "sep-exi",
+    essence: "application/sep-exi",
+    slash: 11,
 };
 
 /// `application/sep+xml`
 ///
 /// Reference: \[Robby\_Simpson\]; \[IEEE\]
 pub const SEP_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "sep+xml",
+    essence: "application/sep+xml",
+    slash: 11,
 };
 
 /// `application/session-info`
 ///
 /// Reference: \[\_3GPP\]; \[Dongwook\_Kim\]
 pub const SESSION_INFO: Mime = Mime {
-    ttype: "application",
-    subtype: "session-info",
+    essence: "application/session-info",
+    slash: 11,
 };
 
 /// `application/set-payment`
 ///
 /// Reference: \[Brian\_Korver\]
 pub const SET_PAYMENT: Mime = Mime {
-    ttype: "application",
-    subtype: "set-payment",
+    essence: "application/set-payment",
+    slash: 11,
 };
 
 /// `application/set-payment-initiation`
 ///
 /// Reference: \[Brian\_Korver\]
 pub const SET_PAYMENT_INITIATION: Mime = Mime {
-    ttype: "application",
-    subtype: "set-payment-initiation",
+    essence: "application/set-payment-initiation",
+    slash: 11,
 };
 
 /// `application/set-registration`
 ///
 /// Reference: \[Brian\_Korver\]
 pub const SET_REGISTRATION: Mime = Mime {
-    ttype: "application",
-    subtype: "set-registration",
+    essence: "application/set-registration",
+    slash: 11,
 };
 
 /// `application/set-registration-initiation`
 ///
 /// Reference: \[Brian\_Korver\]
 pub const SET_REGISTRATION_INITIATION: Mime = Mime {
-    ttype: "application",
-    subtype: "set-registration-initiation",
+    essence: "application/set-registration-initiation",
+    slash: 11,
 };
 
 /// `application/SGML`
 ///
 /// Reference: \[RFC 1874\]
 pub const SGML: Mime = Mime {
-    ttype: "application",
-    subtype: "SGML",
+    essence: "application/SGML",
+    slash: 11,
 };
 
 /// `application/sgml-open-catalog`
 ///
 /// Reference: \[Paul\_Grosso\]
 pub const SGML_OPEN_CATALOG: Mime = Mime {
-    ttype: "application",
-    subtype: "sgml-open-catalog",
+    essence: "application/sgml-open-catalog",
+    slash: 11,
 };
 
 /// `application/shf+xml`
 ///
 /// Reference: \[RFC 4194\]
 pub const SHF_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "shf+xml",
+    essence: "application/shf+xml",
+    slash: 11,
 };
 
 /// `application/sieve`
 ///
 /// Reference: \[RFC 5228\]
 pub const SIEVE: Mime = Mime {
-    ttype: "application",
-    subtype: "sieve",
+    essence: "application/sieve",
+    slash: 11,
 };
 
 /// `application/simple-filter+xml`
 ///
 /// Reference: \[RFC 4661\]
 pub const SIMPLE_FILTER_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "simple-filter+xml",
+    essence: "application/simple-filter+xml",
+    slash: 11,
 };
 
 /// `application/simple-message-summary`
 ///
 /// Reference: \[RFC 3842\]
 pub const SIMPLE_MESSAGE_SUMMARY: Mime = Mime {
-    ttype: "application",
-    subtype: "simple-message-summary",
+    essence: "application/simple-message-summary",
+    slash: 11,
 };
 
 /// `application/simpleSymbolContainer`
 ///
 /// Reference: \[\_3GPP\]
 pub const SIMPLESYMBOLCONTAINER: Mime = Mime {
-    ttype: "application",
-    subtype: "simpleSymbolContainer",
+    essence: "application/simpleSymbolContainer",
+    slash: 11,
 };
 
 /// `application/sipc`
 ///
 /// Reference: \[NCGIS\]; \[Bryan\_Blank\]
 pub const SIPC: Mime = Mime {
-    ttype: "application",
-    subtype: "sipc",
+    essence: "application/sipc",
+    slash: 11,
 };
 
 /// `application/slate`
 ///
 /// Reference: \[Terry\_Crowley\]
 pub const SLATE: Mime = Mime {
-    ttype: "application",
-    subtype: "slate",
+    essence: "application/slate",
+    slash: 11,
 };
 
 /// `application/smil`
@@ -3920,960 +3920,960 @@ pub const SLATE: Mime = Mime {
 ///
 /// Reference: \[RFC 4536\]
 pub const SMIL: Mime = Mime {
-    ttype: "application",
-    subtype: "smil",
+    essence: "application/smil",
+    slash: 11,
 };
 
 /// `application/smil+xml`
 ///
 /// Reference: \[RFC 4536\]
 pub const SMIL_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "smil+xml",
+    essence: "application/smil+xml",
+    slash: 11,
 };
 
 /// `application/smpte336m`
 ///
 /// Reference: \[RFC 6597\]
 pub const SMPTE336M: Mime = Mime {
-    ttype: "application",
-    subtype: "smpte336m",
+    essence: "application/smpte336m",
+    slash: 11,
 };
 
 /// `application/soap+fastinfoset`
 ///
 /// Reference: \[ITU-T\_ASN.1\_Rapporteur\]; \[ISO-IEC\_JTC\_1\_SC\_6\_ASN.1\_Rapporteur\]
 pub const SOAP_FASTINFOSET: Mime = Mime {
-    ttype: "application",
-    subtype: "soap+fastinfoset",
+    essence: "application/soap+fastinfoset",
+    slash: 11,
 };
 
 /// `application/soap+xml`
 ///
 /// Reference: \[RFC 3902\]
 pub const SOAP_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "soap+xml",
+    essence: "application/soap+xml",
+    slash: 11,
 };
 
 /// `application/sparql-query`
 ///
 /// Reference: \[W3C\]; \[http://www.w3.org/TR/2007/CR-rdf-sparql-query-20070614/#mediaType\]
 pub const SPARQL_QUERY: Mime = Mime {
-    ttype: "application",
-    subtype: "sparql-query",
+    essence: "application/sparql-query",
+    slash: 11,
 };
 
 /// `application/spdx+json`
 ///
 /// Reference: \[Linux\_Foundation\]; \[Rose\_Judge\]
 pub const SPDX_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "spdx+json",
+    essence: "application/spdx+json",
+    slash: 11,
 };
 
 /// `application/spdx3+json`
 ///
 /// Reference: \[Linux\_Foundation\]; \[Arthit\_Suriyawongkul\]
 pub const SPDX3_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "spdx3+json",
+    essence: "application/spdx3+json",
+    slash: 11,
 };
 
 /// `application/sparql-results+xml`
 ///
 /// Reference: \[W3C\]; \[http://www.w3.org/TR/2007/CR-rdf-sparql-XMLres-20070925/#mime\]
 pub const SPARQL_RESULTS_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "sparql-results+xml",
+    essence: "application/sparql-results+xml",
+    slash: 11,
 };
 
 /// `application/spirits-event+xml`
 ///
 /// Reference: \[RFC 3910\]
 pub const SPIRITS_EVENT_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "spirits-event+xml",
+    essence: "application/spirits-event+xml",
+    slash: 11,
 };
 
 /// `application/sql`
 ///
 /// Reference: \[RFC 6922\]
 pub const SQL: Mime = Mime {
-    ttype: "application",
-    subtype: "sql",
+    essence: "application/sql",
+    slash: 11,
 };
 
 /// `application/srgs`
 ///
 /// Reference: \[RFC 4267\]
 pub const SRGS: Mime = Mime {
-    ttype: "application",
-    subtype: "srgs",
+    essence: "application/srgs",
+    slash: 11,
 };
 
 /// `application/srgs+xml`
 ///
 /// Reference: \[RFC 4267\]
 pub const SRGS_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "srgs+xml",
+    essence: "application/srgs+xml",
+    slash: 11,
 };
 
 /// `application/sru+xml`
 ///
 /// Reference: \[RFC 6207\]
 pub const SRU_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "sru+xml",
+    essence: "application/sru+xml",
+    slash: 11,
 };
 
 /// `application/sslkeylogfile`
 ///
 /// Reference: \[RFC 9850\]
 pub const SSLKEYLOGFILE: Mime = Mime {
-    ttype: "application",
-    subtype: "sslkeylogfile",
+    essence: "application/sslkeylogfile",
+    slash: 11,
 };
 
 /// `application/ssml+xml`
 ///
 /// Reference: \[RFC 4267\]
 pub const SSML_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "ssml+xml",
+    essence: "application/ssml+xml",
+    slash: 11,
 };
 
 /// `application/ST2110-41`
 ///
 /// Reference: \[SMPTE\]; \[SMPTE\_Director\_of\_Standards\_Development\]
 pub const ST2110_41: Mime = Mime {
-    ttype: "application",
-    subtype: "ST2110-41",
+    essence: "application/ST2110-41",
+    slash: 11,
 };
 
 /// `application/statuslist+cwt`
 ///
 /// Reference: \[RFC-ietf-oauth-status-list-21\]
 pub const STATUSLIST_CWT: Mime = Mime {
-    ttype: "application",
-    subtype: "statuslist+cwt",
+    essence: "application/statuslist+cwt",
+    slash: 11,
 };
 
 /// `application/statuslist+jwt`
 ///
 /// Reference: \[RFC-ietf-oauth-status-list-21\]
 pub const STATUSLIST_JWT: Mime = Mime {
-    ttype: "application",
-    subtype: "statuslist+jwt",
+    essence: "application/statuslist+jwt",
+    slash: 11,
 };
 
 /// `application/stix+json`
 ///
 /// Reference: \[OASIS\]; \[Chet\_Ensign\]
 pub const STIX_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "stix+json",
+    essence: "application/stix+json",
+    slash: 11,
 };
 
 /// `application/stratum`
 ///
 /// Reference: \[Ben\_van\_Hartingsveldt\]\[1\]
 pub const STRATUM: Mime = Mime {
-    ttype: "application",
-    subtype: "stratum",
+    essence: "application/stratum",
+    slash: 11,
 };
 
 /// `application/suit-envelope+cose`
 ///
 /// Reference: \[RFC-ietf-suit-manifest-34\]
 pub const SUIT_ENVELOPE_COSE: Mime = Mime {
-    ttype: "application",
-    subtype: "suit-envelope+cose",
+    essence: "application/suit-envelope+cose",
+    slash: 11,
 };
 
 /// `application/suit-report+cose`
 ///
 /// Reference: \[RFC-ietf-suit-report-19\]
 pub const SUIT_REPORT_COSE: Mime = Mime {
-    ttype: "application",
-    subtype: "suit-report+cose",
+    essence: "application/suit-report+cose",
+    slash: 11,
 };
 
 /// `application/swid+cbor`
 ///
 /// Reference: \[RFC 9393\]
 pub const SWID_CBOR: Mime = Mime {
-    ttype: "application",
-    subtype: "swid+cbor",
+    essence: "application/swid+cbor",
+    slash: 11,
 };
 
 /// `application/swid+xml`
 ///
 /// Reference: \[ISO-IEC\_JTC\_1\]; \[David\_Waltermire\]; \[Ron\_Brill\]
 pub const SWID_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "swid+xml",
+    essence: "application/swid+xml",
+    slash: 11,
 };
 
 /// `application/syslog-msg`
 ///
 /// Reference: \[Stephen\_Berard\]\[6\]
 pub const SYSLOG_MSG: Mime = Mime {
-    ttype: "application",
-    subtype: "syslog-msg",
+    essence: "application/syslog-msg",
+    slash: 11,
 };
 
 /// `application/tamp-apex-update`
 ///
 /// Reference: \[RFC 5934\]
 pub const TAMP_APEX_UPDATE: Mime = Mime {
-    ttype: "application",
-    subtype: "tamp-apex-update",
+    essence: "application/tamp-apex-update",
+    slash: 11,
 };
 
 /// `application/tamp-apex-update-confirm`
 ///
 /// Reference: \[RFC 5934\]
 pub const TAMP_APEX_UPDATE_CONFIRM: Mime = Mime {
-    ttype: "application",
-    subtype: "tamp-apex-update-confirm",
+    essence: "application/tamp-apex-update-confirm",
+    slash: 11,
 };
 
 /// `application/tamp-community-update`
 ///
 /// Reference: \[RFC 5934\]
 pub const TAMP_COMMUNITY_UPDATE: Mime = Mime {
-    ttype: "application",
-    subtype: "tamp-community-update",
+    essence: "application/tamp-community-update",
+    slash: 11,
 };
 
 /// `application/tamp-community-update-confirm`
 ///
 /// Reference: \[RFC 5934\]
 pub const TAMP_COMMUNITY_UPDATE_CONFIRM: Mime = Mime {
-    ttype: "application",
-    subtype: "tamp-community-update-confirm",
+    essence: "application/tamp-community-update-confirm",
+    slash: 11,
 };
 
 /// `application/tamp-error`
 ///
 /// Reference: \[RFC 5934\]
 pub const TAMP_ERROR: Mime = Mime {
-    ttype: "application",
-    subtype: "tamp-error",
+    essence: "application/tamp-error",
+    slash: 11,
 };
 
 /// `application/tamp-sequence-adjust`
 ///
 /// Reference: \[RFC 5934\]
 pub const TAMP_SEQUENCE_ADJUST: Mime = Mime {
-    ttype: "application",
-    subtype: "tamp-sequence-adjust",
+    essence: "application/tamp-sequence-adjust",
+    slash: 11,
 };
 
 /// `application/tamp-sequence-adjust-confirm`
 ///
 /// Reference: \[RFC 5934\]
 pub const TAMP_SEQUENCE_ADJUST_CONFIRM: Mime = Mime {
-    ttype: "application",
-    subtype: "tamp-sequence-adjust-confirm",
+    essence: "application/tamp-sequence-adjust-confirm",
+    slash: 11,
 };
 
 /// `application/tamp-status-query`
 ///
 /// Reference: \[RFC 5934\]
 pub const TAMP_STATUS_QUERY: Mime = Mime {
-    ttype: "application",
-    subtype: "tamp-status-query",
+    essence: "application/tamp-status-query",
+    slash: 11,
 };
 
 /// `application/tamp-status-response`
 ///
 /// Reference: \[RFC 5934\]
 pub const TAMP_STATUS_RESPONSE: Mime = Mime {
-    ttype: "application",
-    subtype: "tamp-status-response",
+    essence: "application/tamp-status-response",
+    slash: 11,
 };
 
 /// `application/tamp-update`
 ///
 /// Reference: \[RFC 5934\]
 pub const TAMP_UPDATE: Mime = Mime {
-    ttype: "application",
-    subtype: "tamp-update",
+    essence: "application/tamp-update",
+    slash: 11,
 };
 
 /// `application/tamp-update-confirm`
 ///
 /// Reference: \[RFC 5934\]
 pub const TAMP_UPDATE_CONFIRM: Mime = Mime {
-    ttype: "application",
-    subtype: "tamp-update-confirm",
+    essence: "application/tamp-update-confirm",
+    slash: 11,
 };
 
 /// `application/taxii+json`
 ///
 /// Reference: \[OASIS\]; \[Chet\_Ensign\]
 pub const TAXII_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "taxii+json",
+    essence: "application/taxii+json",
+    slash: 11,
 };
 
 /// `application/td+json`
 ///
 /// Reference: \[W3C\]; \[Matthias\_Kovatsch\]
 pub const TD_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "td+json",
+    essence: "application/td+json",
+    slash: 11,
 };
 
 /// `application/teep+cbor`
 ///
 /// Reference: \[RFC-ietf-teep-protocol-26\]
 pub const TEEP_CBOR: Mime = Mime {
-    ttype: "application",
-    subtype: "teep+cbor",
+    essence: "application/teep+cbor",
+    slash: 11,
 };
 
 /// `application/tei+xml`
 ///
 /// Reference: \[RFC 6129\]
 pub const TEI_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "tei+xml",
+    essence: "application/tei+xml",
+    slash: 11,
 };
 
 /// `application/TETRA_ISI`
 ///
 /// Reference: \[ETSI\]; \[Miguel\_Angel\_Reina\_Ortega\]
 pub const TETRA_ISI: Mime = Mime {
-    ttype: "application",
-    subtype: "TETRA_ISI",
+    essence: "application/TETRA_ISI",
+    slash: 11,
 };
 
 /// `application/texinfo`
 ///
 /// Reference: \[Simon\_Josefsson\]\[3\]
 pub const TEXINFO: Mime = Mime {
-    ttype: "application",
-    subtype: "texinfo",
+    essence: "application/texinfo",
+    slash: 11,
 };
 
 /// `application/thraud+xml`
 ///
 /// Reference: \[RFC 5941\]
 pub const THRAUD_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "thraud+xml",
+    essence: "application/thraud+xml",
+    slash: 11,
 };
 
 /// `application/timestamp-query`
 ///
 /// Reference: \[RFC 3161\]
 pub const TIMESTAMP_QUERY: Mime = Mime {
-    ttype: "application",
-    subtype: "timestamp-query",
+    essence: "application/timestamp-query",
+    slash: 11,
 };
 
 /// `application/timestamp-reply`
 ///
 /// Reference: \[RFC 3161\]
 pub const TIMESTAMP_REPLY: Mime = Mime {
-    ttype: "application",
-    subtype: "timestamp-reply",
+    essence: "application/timestamp-reply",
+    slash: 11,
 };
 
 /// `application/timestamped-data`
 ///
 /// Reference: \[RFC 5955\]
 pub const TIMESTAMPED_DATA: Mime = Mime {
-    ttype: "application",
-    subtype: "timestamped-data",
+    essence: "application/timestamped-data",
+    slash: 11,
 };
 
 /// `application/tlsrpt+gzip`
 ///
 /// Reference: \[RFC 8460\]
 pub const TLSRPT_GZIP: Mime = Mime {
-    ttype: "application",
-    subtype: "tlsrpt+gzip",
+    essence: "application/tlsrpt+gzip",
+    slash: 11,
 };
 
 /// `application/tlsrpt+json`
 ///
 /// Reference: \[RFC 8460\]
 pub const TLSRPT_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "tlsrpt+json",
+    essence: "application/tlsrpt+json",
+    slash: 11,
 };
 
 /// `application/tm+json`
 ///
 /// Reference: \[W3C\]; \[Sebastian\_Kaebisch\]
 pub const TM_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "tm+json",
+    essence: "application/tm+json",
+    slash: 11,
 };
 
 /// `application/tnauthlist`
 ///
 /// Reference: \[RFC 8226\]
 pub const TNAUTHLIST: Mime = Mime {
-    ttype: "application",
-    subtype: "tnauthlist",
+    essence: "application/tnauthlist",
+    slash: 11,
 };
 
 /// `application/toc+cbor`
 ///
 /// Reference: \[TCG DICE\]; \[TCG\_DICE\_WG\]; \[Ned\_M.\_Smith\]
 pub const TOC_CBOR: Mime = Mime {
-    ttype: "application",
-    subtype: "toc+cbor",
+    essence: "application/toc+cbor",
+    slash: 11,
 };
 
 /// `application/token-introspection+jwt`
 ///
 /// Reference: \[RFC 9701\]
 pub const TOKEN_INTROSPECTION_JWT: Mime = Mime {
-    ttype: "application",
-    subtype: "token-introspection+jwt",
+    essence: "application/token-introspection+jwt",
+    slash: 11,
 };
 
 /// `application/toml`
 ///
 /// Reference: \[Ben\_van\_Hartingsveldt\]; \[https://github.com/toml-lang/toml/issues/870\]\[2\]
 pub const TOML: Mime = Mime {
-    ttype: "application",
-    subtype: "toml",
+    essence: "application/toml",
+    slash: 11,
 };
 
 /// `application/trickle-ice-sdpfrag`
 ///
 /// Reference: \[RFC 8840\]
 pub const TRICKLE_ICE_SDPFRAG: Mime = Mime {
-    ttype: "application",
-    subtype: "trickle-ice-sdpfrag",
+    essence: "application/trickle-ice-sdpfrag",
+    slash: 11,
 };
 
 /// `application/trig`
 ///
 /// Reference: \[W3C\]; \[W3C\_RDF\_WG\]
 pub const TRIG: Mime = Mime {
-    ttype: "application",
-    subtype: "trig",
+    essence: "application/trig",
+    slash: 11,
 };
 
 /// `application/trust-chain+json`
 ///
 /// Reference: \[OpenID\_Foundation\_Artifact\_Binding\_WG\]; \[Michael\_B\_Jones\]
 pub const TRUST_CHAIN_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "trust-chain+json",
+    essence: "application/trust-chain+json",
+    slash: 11,
 };
 
 /// `application/trust-mark+jwt`
 ///
 /// Reference: \[OpenID\_Foundation\_Artifact\_Binding\_WG\]; \[Michael\_B\_Jones\]
 pub const TRUST_MARK_JWT: Mime = Mime {
-    ttype: "application",
-    subtype: "trust-mark+jwt",
+    essence: "application/trust-mark+jwt",
+    slash: 11,
 };
 
 /// `application/trust-mark-delegation+jwt`
 ///
 /// Reference: \[OpenID\_Foundation\_Artifact\_Binding\_WG\]; \[Roland\_Hedberg\]
 pub const TRUST_MARK_DELEGATION_JWT: Mime = Mime {
-    ttype: "application",
-    subtype: "trust-mark-delegation+jwt",
+    essence: "application/trust-mark-delegation+jwt",
+    slash: 11,
 };
 
 /// `application/trust-mark-status-response+jwt`
 ///
 /// Reference: \[OpenID\_Foundation\_Artifact\_Binding\_WG\]; \[Michael\_B\_Jones\]
 pub const TRUST_MARK_STATUS_RESPONSE_JWT: Mime = Mime {
-    ttype: "application",
-    subtype: "trust-mark-status-response+jwt",
+    essence: "application/trust-mark-status-response+jwt",
+    slash: 11,
 };
 
 /// `application/ttml+xml`
 ///
 /// Reference: \[W3C\]; \[W3C\_Timed\_Text\_WG\]
 pub const TTML_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "ttml+xml",
+    essence: "application/ttml+xml",
+    slash: 11,
 };
 
 /// `application/tve-trigger`
 ///
 /// Reference: \[Linda\_Welsh\]
 pub const TVE_TRIGGER: Mime = Mime {
-    ttype: "application",
-    subtype: "tve-trigger",
+    essence: "application/tve-trigger",
+    slash: 11,
 };
 
 /// `application/tzif`
 ///
 /// Reference: \[RFC 9636\]
 pub const TZIF: Mime = Mime {
-    ttype: "application",
-    subtype: "tzif",
+    essence: "application/tzif",
+    slash: 11,
 };
 
 /// `application/tzif-leap`
 ///
 /// Reference: \[RFC 9636\]; \[RFC Errata 9028\]
 pub const TZIF_LEAP: Mime = Mime {
-    ttype: "application",
-    subtype: "tzif-leap",
+    essence: "application/tzif-leap",
+    slash: 11,
 };
 
 /// `application/uccs+cbor`
 ///
 /// Reference: \[RFC 9781\]
 pub const UCCS_CBOR: Mime = Mime {
-    ttype: "application",
-    subtype: "uccs+cbor",
+    essence: "application/uccs+cbor",
+    slash: 11,
 };
 
 /// `application/ujcs+json`
 ///
 /// Reference: \[RFC 9781\]
 pub const UJCS_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "ujcs+json",
+    essence: "application/ujcs+json",
+    slash: 11,
 };
 
 /// `application/ulpfec`
 ///
 /// Reference: \[RFC 5109\]
 pub const ULPFEC: Mime = Mime {
-    ttype: "application",
-    subtype: "ulpfec",
+    essence: "application/ulpfec",
+    slash: 11,
 };
 
 /// `application/urc-grpsheet+xml`
 ///
 /// Reference: \[Gottfried\_Zimmermann\]; \[ISO-IEC\_JTC\_1\]
 pub const URC_GRPSHEET_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "urc-grpsheet+xml",
+    essence: "application/urc-grpsheet+xml",
+    slash: 11,
 };
 
 /// `application/urc-ressheet+xml`
 ///
 /// Reference: \[Gottfried\_Zimmermann\]; \[ISO-IEC\_JTC\_1\]
 pub const URC_RESSHEET_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "urc-ressheet+xml",
+    essence: "application/urc-ressheet+xml",
+    slash: 11,
 };
 
 /// `application/urc-targetdesc+xml`
 ///
 /// Reference: \[Gottfried\_Zimmermann\]; \[ISO-IEC\_JTC\_1\]
 pub const URC_TARGETDESC_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "urc-targetdesc+xml",
+    essence: "application/urc-targetdesc+xml",
+    slash: 11,
 };
 
 /// `application/urc-uisocketdesc+xml`
 ///
 /// Reference: \[Gottfried\_Zimmermann\]
 pub const URC_UISOCKETDESC_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "urc-uisocketdesc+xml",
+    essence: "application/urc-uisocketdesc+xml",
+    slash: 11,
 };
 
 /// `application/v3c`
 ///
 /// Reference: \[RFC 10034\]
 pub const V3C: Mime = Mime {
-    ttype: "application",
-    subtype: "v3c",
+    essence: "application/v3c",
+    slash: 11,
 };
 
 /// `application/vc`
 ///
 /// Reference: \[W3C\_Verifiable\_Credentials\_WG\]; \[Ivan\_Herman\]
 pub const VC: Mime = Mime {
-    ttype: "application",
-    subtype: "vc",
+    essence: "application/vc",
+    slash: 11,
 };
 
 /// `application/vc+cose`
 ///
 /// Reference: \[W3C\_Verifiable\_Credentials\_WG\]; \[Ivan\_Herman\]
 pub const VC_COSE: Mime = Mime {
-    ttype: "application",
-    subtype: "vc+cose",
+    essence: "application/vc+cose",
+    slash: 11,
 };
 
 /// `application/vc+jwt`
 ///
 /// Reference: \[W3C\_Verifiable\_Credentials\_WG\]; \[Ivan\_Herman\]
 pub const VC_JWT: Mime = Mime {
-    ttype: "application",
-    subtype: "vc+jwt",
+    essence: "application/vc+jwt",
+    slash: 11,
 };
 
 /// `application/vc+sd-jwt`
 ///
 /// Reference: \[W3C\_Verifiable\_Credentials\_WG\]; \[Ivan\_Herman\]
 pub const VC_SD_JWT: Mime = Mime {
-    ttype: "application",
-    subtype: "vc+sd-jwt",
+    essence: "application/vc+sd-jwt",
+    slash: 11,
 };
 
 /// `application/vcard+json`
 ///
 /// Reference: \[RFC 7095\]
 pub const VCARD_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vcard+json",
+    essence: "application/vcard+json",
+    slash: 11,
 };
 
 /// `application/vcard+xml`
 ///
 /// Reference: \[RFC 6351\]
 pub const VCARD_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vcard+xml",
+    essence: "application/vcard+xml",
+    slash: 11,
 };
 
 /// `application/vec+xml`
 ///
 /// Reference: \[prostep\_ivip\]; \[Nora\_Tazir\]
 pub const VEC_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vec+xml",
+    essence: "application/vec+xml",
+    slash: 11,
 };
 
 /// `application/vec-package+gzip`
 ///
 /// Reference: \[prostep\_ivip\]; \[Nora\_Tazir\]
 pub const VEC_PACKAGE_GZIP: Mime = Mime {
-    ttype: "application",
-    subtype: "vec-package+gzip",
+    essence: "application/vec-package+gzip",
+    slash: 11,
 };
 
 /// `application/vec-package+zip`
 ///
 /// Reference: \[prostep\_ivip\]; \[Nora\_Tazir\]
 pub const VEC_PACKAGE_ZIP: Mime = Mime {
-    ttype: "application",
-    subtype: "vec-package+zip",
+    essence: "application/vec-package+zip",
+    slash: 11,
 };
 
 /// `application/vemmi`
 ///
 /// Reference: \[RFC 2122\]
 pub const VEMMI: Mime = Mime {
-    ttype: "application",
-    subtype: "vemmi",
+    essence: "application/vemmi",
+    slash: 11,
 };
 
 /// `application/vnd.1000minds.decision-model+xml`
 ///
 /// Reference: \[Franz\_Ombler\]
 pub const VND_1000MINDS_DECISION_MODEL_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.1000minds.decision-model+xml",
+    essence: "application/vnd.1000minds.decision-model+xml",
+    slash: 11,
 };
 
 /// `application/vnd.1ob`
 ///
 /// Reference: \[Rob\_Coyle\]
 pub const VND_1OB: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.1ob",
+    essence: "application/vnd.1ob",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.5gnas`
 ///
 /// Reference: \[\_3GPP\]; \[Jones\_Lu\_Yunjie\]
 pub const VND_3GPP_5GNAS: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.5gnas",
+    essence: "application/vnd.3gpp.5gnas",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.5gsa2x`
 ///
 /// Reference: \[\_3GPP\_CT1\]; \[Dongwook\_Kim\]
 pub const VND_3GPP_5GSA2X: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.5gsa2x",
+    essence: "application/vnd.3gpp.5gsa2x",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.5gsa2x-local-service-information`
 ///
 /// Reference: \[\_3GPP\_CT1\]; \[Dongwook\_Kim\]
 pub const VND_3GPP_5GSA2X_LOCAL_SERVICE_INFORMATION: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.5gsa2x-local-service-information",
+    essence: "application/vnd.3gpp.5gsa2x-local-service-information",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.5gsv2x`
 ///
 /// Reference: \[\_3GPP\_CT1\]; \[Dongwook\_Kim\]
 pub const VND_3GPP_5GSV2X: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.5gsv2x",
+    essence: "application/vnd.3gpp.5gsv2x",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.5gsv2x-local-service-information`
 ///
 /// Reference: \[\_3GPP\_CT1\]; \[Dongwook\_Kim\]
 pub const VND_3GPP_5GSV2X_LOCAL_SERVICE_INFORMATION: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.5gsv2x-local-service-information",
+    essence: "application/vnd.3gpp.5gsv2x-local-service-information",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.access-transfer-events+xml`
 ///
 /// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP_ACCESS_TRANSFER_EVENTS_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.access-transfer-events+xml",
+    essence: "application/vnd.3gpp.access-transfer-events+xml",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.bsf+xml`
 ///
 /// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP_BSF_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.bsf+xml",
+    essence: "application/vnd.3gpp.bsf+xml",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.crs+xml`
 ///
 /// Reference: \[Xu\_Chen\]
 pub const VND_3GPP_CRS_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.crs+xml",
+    essence: "application/vnd.3gpp.crs+xml",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.current-location-discovery+xml`
 ///
 /// Reference: \[Peter\_Leis\]
 pub const VND_3GPP_CURRENT_LOCATION_DISCOVERY_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.current-location-discovery+xml",
+    essence: "application/vnd.3gpp.current-location-discovery+xml",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.GMOP+xml`
 ///
 /// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP_GMOP_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.GMOP+xml",
+    essence: "application/vnd.3gpp.GMOP+xml",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.gtpc`
 ///
 /// Reference: \[\_3GPP\]; \[Yang\_Yong\]
 pub const VND_3GPP_GTPC: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.gtpc",
+    essence: "application/vnd.3gpp.gtpc",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.interworking-data`
 ///
 /// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP_INTERWORKING_DATA: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.interworking-data",
+    essence: "application/vnd.3gpp.interworking-data",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.lpp`
 ///
 /// Reference: \[\_3GPP\]; \[Jones\_Lu\_Yunjie\]
 pub const VND_3GPP_LPP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.lpp",
+    essence: "application/vnd.3gpp.lpp",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.mc-signalling-ear`
 ///
 /// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP_MC_SIGNALLING_EAR: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.mc-signalling-ear",
+    essence: "application/vnd.3gpp.mc-signalling-ear",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.mcdata-affiliation-command+xml`
 ///
 /// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP_MCDATA_AFFILIATION_COMMAND_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.mcdata-affiliation-command+xml",
+    essence: "application/vnd.3gpp.mcdata-affiliation-command+xml",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.mcdata-info+xml`
 ///
 /// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP_MCDATA_INFO_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.mcdata-info+xml",
+    essence: "application/vnd.3gpp.mcdata-info+xml",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.mcdata-msgstore-ctrl-request+xml`
 ///
 /// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP_MCDATA_MSGSTORE_CTRL_REQUEST_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.mcdata-msgstore-ctrl-request+xml",
+    essence: "application/vnd.3gpp.mcdata-msgstore-ctrl-request+xml",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.mcdata-payload`
 ///
 /// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP_MCDATA_PAYLOAD: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.mcdata-payload",
+    essence: "application/vnd.3gpp.mcdata-payload",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.mcdata-regroup+xml`
 ///
 /// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP_MCDATA_REGROUP_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.mcdata-regroup+xml",
+    essence: "application/vnd.3gpp.mcdata-regroup+xml",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.mcdata-service-config+xml`
 ///
 /// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP_MCDATA_SERVICE_CONFIG_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.mcdata-service-config+xml",
+    essence: "application/vnd.3gpp.mcdata-service-config+xml",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.mcdata-signalling`
 ///
 /// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP_MCDATA_SIGNALLING: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.mcdata-signalling",
+    essence: "application/vnd.3gpp.mcdata-signalling",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.mcdata-ue-config+xml`
 ///
 /// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP_MCDATA_UE_CONFIG_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.mcdata-ue-config+xml",
+    essence: "application/vnd.3gpp.mcdata-ue-config+xml",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.mcdata-user-profile+xml`
 ///
 /// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP_MCDATA_USER_PROFILE_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.mcdata-user-profile+xml",
+    essence: "application/vnd.3gpp.mcdata-user-profile+xml",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.mcptt-affiliation-command+xml`
 ///
 /// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP_MCPTT_AFFILIATION_COMMAND_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.mcptt-affiliation-command+xml",
+    essence: "application/vnd.3gpp.mcptt-affiliation-command+xml",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.mcptt-floor-request+xml`
 ///
 /// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP_MCPTT_FLOOR_REQUEST_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.mcptt-floor-request+xml",
+    essence: "application/vnd.3gpp.mcptt-floor-request+xml",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.mcptt-info+xml`
 ///
 /// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP_MCPTT_INFO_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.mcptt-info+xml",
+    essence: "application/vnd.3gpp.mcptt-info+xml",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.mcptt-location-info+xml`
 ///
 /// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP_MCPTT_LOCATION_INFO_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.mcptt-location-info+xml",
+    essence: "application/vnd.3gpp.mcptt-location-info+xml",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.mcptt-mbms-usage-info+xml`
 ///
 /// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP_MCPTT_MBMS_USAGE_INFO_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.mcptt-mbms-usage-info+xml",
+    essence: "application/vnd.3gpp.mcptt-mbms-usage-info+xml",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.mcptt-regroup+xml`
 ///
 /// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP_MCPTT_REGROUP_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.mcptt-regroup+xml",
+    essence: "application/vnd.3gpp.mcptt-regroup+xml",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.mcptt-service-config+xml`
 ///
 /// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP_MCPTT_SERVICE_CONFIG_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.mcptt-service-config+xml",
+    essence: "application/vnd.3gpp.mcptt-service-config+xml",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.mcptt-signed+xml`
 ///
 /// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP_MCPTT_SIGNED_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.mcptt-signed+xml",
+    essence: "application/vnd.3gpp.mcptt-signed+xml",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.mcptt-ue-config+xml`
 ///
 /// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP_MCPTT_UE_CONFIG_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.mcptt-ue-config+xml",
+    essence: "application/vnd.3gpp.mcptt-ue-config+xml",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.mcptt-ue-init-config+xml`
 ///
 /// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP_MCPTT_UE_INIT_CONFIG_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.mcptt-ue-init-config+xml",
+    essence: "application/vnd.3gpp.mcptt-ue-init-config+xml",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.mcptt-user-profile+xml`
 ///
 /// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP_MCPTT_USER_PROFILE_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.mcptt-user-profile+xml",
+    essence: "application/vnd.3gpp.mcptt-user-profile+xml",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.mcs-location-user-config+xml`
 ///
 /// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP_MCS_LOCATION_USER_CONFIG_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.mcs-location-user-config+xml",
+    essence: "application/vnd.3gpp.mcs-location-user-config+xml",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.mcvideo-affiliation-command+xml`
 ///
 /// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP_MCVIDEO_AFFILIATION_COMMAND_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.mcvideo-affiliation-command+xml",
+    essence: "application/vnd.3gpp.mcvideo-affiliation-command+xml",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.mcvideo-affiliation-info+xml`
@@ -4882,904 +4882,904 @@ pub const VND_3GPP_MCVIDEO_AFFILIATION_COMMAND_XML: Mime = Mime {
 ///
 /// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP_MCVIDEO_AFFILIATION_INFO_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.mcvideo-affiliation-info+xml",
+    essence: "application/vnd.3gpp.mcvideo-affiliation-info+xml",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.mcvideo-info+xml`
 ///
 /// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP_MCVIDEO_INFO_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.mcvideo-info+xml",
+    essence: "application/vnd.3gpp.mcvideo-info+xml",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.mcvideo-location-info+xml`
 ///
 /// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP_MCVIDEO_LOCATION_INFO_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.mcvideo-location-info+xml",
+    essence: "application/vnd.3gpp.mcvideo-location-info+xml",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.mcvideo-mbms-usage-info+xml`
 ///
 /// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP_MCVIDEO_MBMS_USAGE_INFO_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.mcvideo-mbms-usage-info+xml",
+    essence: "application/vnd.3gpp.mcvideo-mbms-usage-info+xml",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.mcvideo-regroup+xml`
 ///
 /// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP_MCVIDEO_REGROUP_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.mcvideo-regroup+xml",
+    essence: "application/vnd.3gpp.mcvideo-regroup+xml",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.mcvideo-service-config+xml`
 ///
 /// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP_MCVIDEO_SERVICE_CONFIG_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.mcvideo-service-config+xml",
+    essence: "application/vnd.3gpp.mcvideo-service-config+xml",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.mcvideo-transmission-request+xml`
 ///
 /// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP_MCVIDEO_TRANSMISSION_REQUEST_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.mcvideo-transmission-request+xml",
+    essence: "application/vnd.3gpp.mcvideo-transmission-request+xml",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.mcvideo-ue-config+xml`
 ///
 /// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP_MCVIDEO_UE_CONFIG_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.mcvideo-ue-config+xml",
+    essence: "application/vnd.3gpp.mcvideo-ue-config+xml",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.mcvideo-user-profile+xml`
 ///
 /// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP_MCVIDEO_USER_PROFILE_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.mcvideo-user-profile+xml",
+    essence: "application/vnd.3gpp.mcvideo-user-profile+xml",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.mid-call+xml`
 ///
 /// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP_MID_CALL_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.mid-call+xml",
+    essence: "application/vnd.3gpp.mid-call+xml",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.ngap`
 ///
 /// Reference: \[\_3GPP\]; \[Yang\_Yong\]
 pub const VND_3GPP_NGAP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.ngap",
+    essence: "application/vnd.3gpp.ngap",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.pfcp`
 ///
 /// Reference: \[\_3GPP\]; \[Dongwook\_Kim\]
 pub const VND_3GPP_PFCP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.pfcp",
+    essence: "application/vnd.3gpp.pfcp",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.pic-bw-large`
 ///
 /// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP_PIC_BW_LARGE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.pic-bw-large",
+    essence: "application/vnd.3gpp.pic-bw-large",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.pic-bw-small`
 ///
 /// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP_PIC_BW_SMALL: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.pic-bw-small",
+    essence: "application/vnd.3gpp.pic-bw-small",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.pic-bw-var`
 ///
 /// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP_PIC_BW_VAR: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.pic-bw-var",
+    essence: "application/vnd.3gpp.pic-bw-var",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.pinapp-info+xml`
 ///
 /// Reference: \[\_3GPP\_CT1\]; \[Dongwook\_Kim\]
 pub const VND_3GPP_PINAPP_INFO_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.pinapp-info+xml",
+    essence: "application/vnd.3gpp.pinapp-info+xml",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp-prose-pc3a+xml`
 ///
 /// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP_PROSE_PC3A_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp-prose-pc3a+xml",
+    essence: "application/vnd.3gpp-prose-pc3a+xml",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp-prose-pc3ach+xml`
 ///
 /// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP_PROSE_PC3ACH_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp-prose-pc3ach+xml",
+    essence: "application/vnd.3gpp-prose-pc3ach+xml",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp-prose-pc3ch+xml`
 ///
 /// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP_PROSE_PC3CH_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp-prose-pc3ch+xml",
+    essence: "application/vnd.3gpp-prose-pc3ch+xml",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp-prose-pc8+xml`
 ///
 /// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP_PROSE_PC8_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp-prose-pc8+xml",
+    essence: "application/vnd.3gpp-prose-pc8+xml",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp-prose+xml`
 ///
 /// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP_PROSE_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp-prose+xml",
+    essence: "application/vnd.3gpp-prose+xml",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.s1ap`
 ///
 /// Reference: \[\_3GPP\]; \[Yang\_Yong\]
 pub const VND_3GPP_S1AP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.s1ap",
+    essence: "application/vnd.3gpp.s1ap",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.seal-app-comm-requirements-info+xml`
 ///
 /// Reference: \[\_3GPP\]
 pub const VND_3GPP_SEAL_APP_COMM_REQUIREMENTS_INFO_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.seal-app-comm-requirements-info+xml",
+    essence: "application/vnd.3gpp.seal-app-comm-requirements-info+xml",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.seal-data-delivery-info+cbor`
 ///
 /// Reference: \[\_3GPP\]
 pub const VND_3GPP_SEAL_DATA_DELIVERY_INFO_CBOR: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.seal-data-delivery-info+cbor",
+    essence: "application/vnd.3gpp.seal-data-delivery-info+cbor",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.seal-data-delivery-info+xml`
 ///
 /// Reference: \[\_3GPP\]
 pub const VND_3GPP_SEAL_DATA_DELIVERY_INFO_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.seal-data-delivery-info+xml",
+    essence: "application/vnd.3gpp.seal-data-delivery-info+xml",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.seal-group-doc+xml`
 ///
 /// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP_SEAL_GROUP_DOC_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.seal-group-doc+xml",
+    essence: "application/vnd.3gpp.seal-group-doc+xml",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.seal-info+xml`
 ///
 /// Reference: \[\_3GPP\]; \[Christian\_Herrero-Veron\]
 pub const VND_3GPP_SEAL_INFO_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.seal-info+xml",
+    essence: "application/vnd.3gpp.seal-info+xml",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.seal-location-info+cbor`
 ///
 /// Reference: \[\_3GPP\]
 pub const VND_3GPP_SEAL_LOCATION_INFO_CBOR: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.seal-location-info+cbor",
+    essence: "application/vnd.3gpp.seal-location-info+cbor",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.seal-location-info+xml`
 ///
 /// Reference: \[\_3GPP\]; \[Christian\_Herrero-Veron\]
 pub const VND_3GPP_SEAL_LOCATION_INFO_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.seal-location-info+xml",
+    essence: "application/vnd.3gpp.seal-location-info+xml",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.seal-mbms-usage-info+xml`
 ///
 /// Reference: \[\_3GPP\]; \[Christian\_Herrero-Veron\]
 pub const VND_3GPP_SEAL_MBMS_USAGE_INFO_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.seal-mbms-usage-info+xml",
+    essence: "application/vnd.3gpp.seal-mbms-usage-info+xml",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.seal-mbs-usage-info+xml`
 ///
 /// Reference: \[\_3GPP\]
 pub const VND_3GPP_SEAL_MBS_USAGE_INFO_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.seal-mbs-usage-info+xml",
+    essence: "application/vnd.3gpp.seal-mbs-usage-info+xml",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.seal-network-QoS-management-info+xml`
 ///
 /// Reference: \[\_3GPP\]; \[Christian\_Herrero-Veron\]
 pub const VND_3GPP_SEAL_NETWORK_QOS_MANAGEMENT_INFO_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.seal-network-QoS-management-info+xml",
+    essence: "application/vnd.3gpp.seal-network-QoS-management-info+xml",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.seal-network-resource-info+cbor`
 ///
 /// Reference: \[\_3GPP\]
 pub const VND_3GPP_SEAL_NETWORK_RESOURCE_INFO_CBOR: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.seal-network-resource-info+cbor",
+    essence: "application/vnd.3gpp.seal-network-resource-info+cbor",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.seal-store-forward-events-info+xml`
 ///
 /// Reference: \[\_3GPP\]
 pub const VND_3GPP_SEAL_STORE_FORWARD_EVENTS_INFO_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.seal-store-forward-events-info+xml",
+    essence: "application/vnd.3gpp.seal-store-forward-events-info+xml",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.seal-ue-config-info+xml`
 ///
 /// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP_SEAL_UE_CONFIG_INFO_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.seal-ue-config-info+xml",
+    essence: "application/vnd.3gpp.seal-ue-config-info+xml",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.seal-unicast-info+xml`
 ///
 /// Reference: \[\_3GPP\]; \[Christian\_Herrero-Veron\]
 pub const VND_3GPP_SEAL_UNICAST_INFO_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.seal-unicast-info+xml",
+    essence: "application/vnd.3gpp.seal-unicast-info+xml",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.seal-user-profile-info+xml`
 ///
 /// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP_SEAL_USER_PROFILE_INFO_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.seal-user-profile-info+xml",
+    essence: "application/vnd.3gpp.seal-user-profile-info+xml",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.sms`
 ///
 /// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP_SMS: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.sms",
+    essence: "application/vnd.3gpp.sms",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.sms+xml`
 ///
 /// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP_SMS_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.sms+xml",
+    essence: "application/vnd.3gpp.sms+xml",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.srvcc-ext+xml`
 ///
 /// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP_SRVCC_EXT_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.srvcc-ext+xml",
+    essence: "application/vnd.3gpp.srvcc-ext+xml",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.SRVCC-info+xml`
 ///
 /// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP_SRVCC_INFO_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.SRVCC-info+xml",
+    essence: "application/vnd.3gpp.SRVCC-info+xml",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.state-and-event-info+xml`
 ///
 /// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP_STATE_AND_EVENT_INFO_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.state-and-event-info+xml",
+    essence: "application/vnd.3gpp.state-and-event-info+xml",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.ussd+xml`
 ///
 /// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP_USSD_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.ussd+xml",
+    essence: "application/vnd.3gpp.ussd+xml",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.vae-info+xml`
 ///
 /// Reference: \[\_3GPP\]; \[Christian\_Herrero-Veron\]
 pub const VND_3GPP_VAE_INFO_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.vae-info+xml",
+    essence: "application/vnd.3gpp.vae-info+xml",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp-v2x-local-service-information`
 ///
 /// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP_V2X_LOCAL_SERVICE_INFORMATION: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp-v2x-local-service-information",
+    essence: "application/vnd.3gpp-v2x-local-service-information",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp2.bcmcsinfo+xml`
 ///
 /// Reference: \[AC\_Mahendran\]
 pub const VND_3GPP2_BCMCSINFO_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp2.bcmcsinfo+xml",
+    essence: "application/vnd.3gpp2.bcmcsinfo+xml",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp2.sms`
 ///
 /// Reference: \[AC\_Mahendran\]
 pub const VND_3GPP2_SMS: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp2.sms",
+    essence: "application/vnd.3gpp2.sms",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp2.tcap`
 ///
 /// Reference: \[AC\_Mahendran\]
 pub const VND_3GPP2_TCAP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp2.tcap",
+    essence: "application/vnd.3gpp2.tcap",
+    slash: 11,
 };
 
 /// `application/vnd.3gpp.v2x`
 ///
 /// Reference: \[Sang\_Min\_Park\]
 pub const VND_3GPP_V2X: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3gpp.v2x",
+    essence: "application/vnd.3gpp.v2x",
+    slash: 11,
 };
 
 /// `application/vnd.3lightssoftware.imagescal`
 ///
 /// Reference: \[Gus\_Asadi\]
 pub const VND_3LIGHTSSOFTWARE_IMAGESCAL: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3lightssoftware.imagescal",
+    essence: "application/vnd.3lightssoftware.imagescal",
+    slash: 11,
 };
 
 /// `application/vnd.3M.Post-it-Notes`
 ///
 /// Reference: \[Michael\_OBrien\]
 pub const VND_3M_POST_IT_NOTES: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.3M.Post-it-Notes",
+    essence: "application/vnd.3M.Post-it-Notes",
+    slash: 11,
 };
 
 /// `application/vnd.abdalsecuritygroup.lockbox`
 ///
 /// Reference: \[Ebrahim\_Shafiei\]
 pub const VND_ABDALSECURITYGROUP_LOCKBOX: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.abdalsecuritygroup.lockbox",
+    essence: "application/vnd.abdalsecuritygroup.lockbox",
+    slash: 11,
 };
 
 /// `application/vnd.accpac.simply.aso`
 ///
 /// Reference: \[Steve\_Leow\]
 pub const VND_ACCPAC_SIMPLY_ASO: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.accpac.simply.aso",
+    essence: "application/vnd.accpac.simply.aso",
+    slash: 11,
 };
 
 /// `application/vnd.accpac.simply.imp`
 ///
 /// Reference: \[Steve\_Leow\]
 pub const VND_ACCPAC_SIMPLY_IMP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.accpac.simply.imp",
+    essence: "application/vnd.accpac.simply.imp",
+    slash: 11,
 };
 
 /// `application/vnd.acm.addressxfer+json`
 ///
 /// Reference: \[Sridhar\_Ramakrishnan\]
 pub const VND_ACM_ADDRESSXFER_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.acm.addressxfer+json",
+    essence: "application/vnd.acm.addressxfer+json",
+    slash: 11,
 };
 
 /// `application/vnd.acm.chatbot+json`
 ///
 /// Reference: \[Sridhar\_Ramakrishnan\]
 pub const VND_ACM_CHATBOT_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.acm.chatbot+json",
+    essence: "application/vnd.acm.chatbot+json",
+    slash: 11,
 };
 
 /// `application/vnd.acucobol`
 ///
 /// Reference: \[Dovid\_Lubin\]
 pub const VND_ACUCOBOL: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.acucobol",
+    essence: "application/vnd.acucobol",
+    slash: 11,
 };
 
 /// `application/vnd.acucorp`
 ///
 /// Reference: \[Dovid\_Lubin\]
 pub const VND_ACUCORP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.acucorp",
+    essence: "application/vnd.acucorp",
+    slash: 11,
 };
 
 /// `application/vnd.adobe.flash.movie`
 ///
 /// Reference: \[Henrik\_Andersson\]
 pub const VND_ADOBE_FLASH_MOVIE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.adobe.flash.movie",
+    essence: "application/vnd.adobe.flash.movie",
+    slash: 11,
 };
 
 /// `application/vnd.adobe.formscentral.fcdt`
 ///
 /// Reference: \[Chris\_Solc\]
 pub const VND_ADOBE_FORMSCENTRAL_FCDT: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.adobe.formscentral.fcdt",
+    essence: "application/vnd.adobe.formscentral.fcdt",
+    slash: 11,
 };
 
 /// `application/vnd.adobe.fxp`
 ///
 /// Reference: \[Steven\_Heintz\]
 pub const VND_ADOBE_FXP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.adobe.fxp",
+    essence: "application/vnd.adobe.fxp",
+    slash: 11,
 };
 
 /// `application/vnd.adobe.partial-upload`
 ///
 /// Reference: \[Tapani\_Otala\]
 pub const VND_ADOBE_PARTIAL_UPLOAD: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.adobe.partial-upload",
+    essence: "application/vnd.adobe.partial-upload",
+    slash: 11,
 };
 
 /// `application/vnd.adobe.xdp+xml`
 ///
 /// Reference: \[John\_Brinkman\]
 pub const VND_ADOBE_XDP_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.adobe.xdp+xml",
+    essence: "application/vnd.adobe.xdp+xml",
+    slash: 11,
 };
 
 /// `application/vnd.aep+zip`
 ///
 /// Reference: \[Anton\_Sokolov\]
 pub const VND_AEP_ZIP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.aep+zip",
+    essence: "application/vnd.aep+zip",
+    slash: 11,
 };
 
 /// `application/vnd.aethel.package`
 ///
 /// Reference: \[Ewerson\_Silva\]
 pub const VND_AETHEL_PACKAGE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.aethel.package",
+    essence: "application/vnd.aethel.package",
+    slash: 11,
 };
 
 /// `application/vnd.aether.imp`
 ///
 /// Reference: \[Jay\_Moskowitz\]
 pub const VND_AETHER_IMP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.aether.imp",
+    essence: "application/vnd.aether.imp",
+    slash: 11,
 };
 
 /// `application/vnd.afpc.afplinedata`
 ///
 /// Reference: \[Jörg\_Palmer\]
 pub const VND_AFPC_AFPLINEDATA: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.afpc.afplinedata",
+    essence: "application/vnd.afpc.afplinedata",
+    slash: 11,
 };
 
 /// `application/vnd.afpc.afplinedata-pagedef`
 ///
 /// Reference: \[Jörg\_Palmer\]
 pub const VND_AFPC_AFPLINEDATA_PAGEDEF: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.afpc.afplinedata-pagedef",
+    essence: "application/vnd.afpc.afplinedata-pagedef",
+    slash: 11,
 };
 
 /// `application/vnd.afpc.cmoca-cmresource`
 ///
 /// Reference: \[Jörg\_Palmer\]
 pub const VND_AFPC_CMOCA_CMRESOURCE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.afpc.cmoca-cmresource",
+    essence: "application/vnd.afpc.cmoca-cmresource",
+    slash: 11,
 };
 
 /// `application/vnd.afpc.foca-charset`
 ///
 /// Reference: \[Jörg\_Palmer\]
 pub const VND_AFPC_FOCA_CHARSET: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.afpc.foca-charset",
+    essence: "application/vnd.afpc.foca-charset",
+    slash: 11,
 };
 
 /// `application/vnd.afpc.foca-codedfont`
 ///
 /// Reference: \[Jörg\_Palmer\]
 pub const VND_AFPC_FOCA_CODEDFONT: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.afpc.foca-codedfont",
+    essence: "application/vnd.afpc.foca-codedfont",
+    slash: 11,
 };
 
 /// `application/vnd.afpc.foca-codepage`
 ///
 /// Reference: \[Jörg\_Palmer\]
 pub const VND_AFPC_FOCA_CODEPAGE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.afpc.foca-codepage",
+    essence: "application/vnd.afpc.foca-codepage",
+    slash: 11,
 };
 
 /// `application/vnd.afpc.modca`
 ///
 /// Reference: \[Jörg\_Palmer\]
 pub const VND_AFPC_MODCA: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.afpc.modca",
+    essence: "application/vnd.afpc.modca",
+    slash: 11,
 };
 
 /// `application/vnd.afpc.modca-cmtable`
 ///
 /// Reference: \[Jörg\_Palmer\]
 pub const VND_AFPC_MODCA_CMTABLE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.afpc.modca-cmtable",
+    essence: "application/vnd.afpc.modca-cmtable",
+    slash: 11,
 };
 
 /// `application/vnd.afpc.modca-formdef`
 ///
 /// Reference: \[Jörg\_Palmer\]
 pub const VND_AFPC_MODCA_FORMDEF: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.afpc.modca-formdef",
+    essence: "application/vnd.afpc.modca-formdef",
+    slash: 11,
 };
 
 /// `application/vnd.afpc.modca-mediummap`
 ///
 /// Reference: \[Jörg\_Palmer\]
 pub const VND_AFPC_MODCA_MEDIUMMAP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.afpc.modca-mediummap",
+    essence: "application/vnd.afpc.modca-mediummap",
+    slash: 11,
 };
 
 /// `application/vnd.afpc.modca-objectcontainer`
 ///
 /// Reference: \[Jörg\_Palmer\]
 pub const VND_AFPC_MODCA_OBJECTCONTAINER: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.afpc.modca-objectcontainer",
+    essence: "application/vnd.afpc.modca-objectcontainer",
+    slash: 11,
 };
 
 /// `application/vnd.afpc.modca-overlay`
 ///
 /// Reference: \[Jörg\_Palmer\]
 pub const VND_AFPC_MODCA_OVERLAY: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.afpc.modca-overlay",
+    essence: "application/vnd.afpc.modca-overlay",
+    slash: 11,
 };
 
 /// `application/vnd.afpc.modca-pagesegment`
 ///
 /// Reference: \[Jörg\_Palmer\]
 pub const VND_AFPC_MODCA_PAGESEGMENT: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.afpc.modca-pagesegment",
+    essence: "application/vnd.afpc.modca-pagesegment",
+    slash: 11,
 };
 
 /// `application/vnd.age`
 ///
 /// Reference: \[Filippo\_Valsorda\]
 pub const VND_AGE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.age",
+    essence: "application/vnd.age",
+    slash: 11,
 };
 
 /// `application/vnd.agentmug.agent+json`
 ///
 /// Reference: \[Abdullah\_Jamal\_Aldahshan\]
 pub const VND_AGENTMUG_AGENT_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.agentmug.agent+json",
+    essence: "application/vnd.agentmug.agent+json",
+    slash: 11,
 };
 
 /// `application/vnd.agtp.identity+json`
 ///
 /// Reference: \[Chris\_Hood\]
 pub const VND_AGTP_IDENTITY_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.agtp.identity+json",
+    essence: "application/vnd.agtp.identity+json",
+    slash: 11,
 };
 
 /// `application/vnd.agtp.identity+yaml`
 ///
 /// Reference: \[Chris\_Hood\]
 pub const VND_AGTP_IDENTITY_YAML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.agtp.identity+yaml",
+    essence: "application/vnd.agtp.identity+yaml",
+    slash: 11,
 };
 
 /// `application/vnd.ah-barcode`
 ///
 /// Reference: \[Katsuhiko\_Ichinose\]
 pub const VND_AH_BARCODE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ah-barcode",
+    essence: "application/vnd.ah-barcode",
+    slash: 11,
 };
 
 /// `application/vnd.ahead.space`
 ///
 /// Reference: \[Tor\_Kristensen\]
 pub const VND_AHEAD_SPACE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ahead.space",
+    essence: "application/vnd.ahead.space",
+    slash: 11,
 };
 
 /// `application/vnd.aia`
 ///
 /// Reference: \[Alan\_Johnson\]
 pub const VND_AIA: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.aia",
+    essence: "application/vnd.aia",
+    slash: 11,
 };
 
 /// `application/vnd.airzip.filesecure.azf`
 ///
 /// Reference: \[Daniel\_Mould\]; \[Gary\_Clueit\]
 pub const VND_AIRZIP_FILESECURE_AZF: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.airzip.filesecure.azf",
+    essence: "application/vnd.airzip.filesecure.azf",
+    slash: 11,
 };
 
 /// `application/vnd.airzip.filesecure.azs`
 ///
 /// Reference: \[Daniel\_Mould\]; \[Gary\_Clueit\]
 pub const VND_AIRZIP_FILESECURE_AZS: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.airzip.filesecure.azs",
+    essence: "application/vnd.airzip.filesecure.azs",
+    slash: 11,
 };
 
 /// `application/vnd.amadeus+json`
 ///
 /// Reference: \[Patrick\_Brosse\]
 pub const VND_AMADEUS_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.amadeus+json",
+    essence: "application/vnd.amadeus+json",
+    slash: 11,
 };
 
 /// `application/vnd.amazon.mobi8-ebook`
 ///
 /// Reference: \[Kim\_Scarborough\]
 pub const VND_AMAZON_MOBI8_EBOOK: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.amazon.mobi8-ebook",
+    essence: "application/vnd.amazon.mobi8-ebook",
+    slash: 11,
 };
 
 /// `application/vnd.americandynamics.acc`
 ///
 /// Reference: \[Gary\_Sands\]
 pub const VND_AMERICANDYNAMICS_ACC: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.americandynamics.acc",
+    essence: "application/vnd.americandynamics.acc",
+    slash: 11,
 };
 
 /// `application/vnd.amiga.ami`
 ///
 /// Reference: \[Kevin\_Blumberg\]
 pub const VND_AMIGA_AMI: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.amiga.ami",
+    essence: "application/vnd.amiga.ami",
+    slash: 11,
 };
 
 /// `application/vnd.amundsen.maze+xml`
 ///
 /// Reference: \[Mike\_Amundsen\]
 pub const VND_AMUNDSEN_MAZE_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.amundsen.maze+xml",
+    essence: "application/vnd.amundsen.maze+xml",
+    slash: 11,
 };
 
 /// `application/vnd.android.ota`
 ///
 /// Reference: \[Greg\_Kaiser\]
 pub const VND_ANDROID_OTA: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.android.ota",
+    essence: "application/vnd.android.ota",
+    slash: 11,
 };
 
 /// `application/vnd.anki`
 ///
 /// Reference: \[Kerrick\_Staley\]
 pub const VND_ANKI: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.anki",
+    essence: "application/vnd.anki",
+    slash: 11,
 };
 
 /// `application/vnd.anser-web-certificate-issue-initiation`
 ///
 /// Reference: \[Hiroyoshi\_Mori\]
 pub const VND_ANSER_WEB_CERTIFICATE_ISSUE_INITIATION: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.anser-web-certificate-issue-initiation",
+    essence: "application/vnd.anser-web-certificate-issue-initiation",
+    slash: 11,
 };
 
 /// `application/vnd.antix.game-component`
 ///
 /// Reference: \[Daniel\_Shelton\]
 pub const VND_ANTIX_GAME_COMPONENT: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.antix.game-component",
+    essence: "application/vnd.antix.game-component",
+    slash: 11,
 };
 
 /// `application/vnd.apache.arrow.file`
 ///
 /// Reference: \[Apache\_Arrow\_Project\]
 pub const VND_APACHE_ARROW_FILE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.apache.arrow.file",
+    essence: "application/vnd.apache.arrow.file",
+    slash: 11,
 };
 
 /// `application/vnd.apache.arrow.stream`
 ///
 /// Reference: \[Apache\_Arrow\_Project\]
 pub const VND_APACHE_ARROW_STREAM: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.apache.arrow.stream",
+    essence: "application/vnd.apache.arrow.stream",
+    slash: 11,
 };
 
 /// `application/vnd.apache.parquet`
 ///
 /// Reference: \[Apache\_Parquet\_Project\]
 pub const VND_APACHE_PARQUET: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.apache.parquet",
+    essence: "application/vnd.apache.parquet",
+    slash: 11,
 };
 
 /// `application/vnd.apache.thrift.binary`
 ///
 /// Reference: \[Roger\_Meier\]
 pub const VND_APACHE_THRIFT_BINARY: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.apache.thrift.binary",
+    essence: "application/vnd.apache.thrift.binary",
+    slash: 11,
 };
 
 /// `application/vnd.apache.thrift.compact`
 ///
 /// Reference: \[Roger\_Meier\]
 pub const VND_APACHE_THRIFT_COMPACT: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.apache.thrift.compact",
+    essence: "application/vnd.apache.thrift.compact",
+    slash: 11,
 };
 
 /// `application/vnd.apache.thrift.json`
 ///
 /// Reference: \[Roger\_Meier\]
 pub const VND_APACHE_THRIFT_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.apache.thrift.json",
+    essence: "application/vnd.apache.thrift.json",
+    slash: 11,
 };
 
 /// `application/vnd.apexlang`
 ///
 /// Reference: \[Fawad\_Shaikh\]
 pub const VND_APEXLANG: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.apexlang",
+    essence: "application/vnd.apexlang",
+    slash: 11,
 };
 
 /// `application/vnd.api+json`
 ///
 /// Reference: \[Steve\_Klabnik\]
 pub const VND_API_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.api+json",
+    essence: "application/vnd.api+json",
+    slash: 11,
 };
 
 /// `application/vnd.aplextor.warrp+json`
 ///
 /// Reference: \[Oleg\_Uryutin\]
 pub const VND_APLEXTOR_WARRP_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.aplextor.warrp+json",
+    essence: "application/vnd.aplextor.warrp+json",
+    slash: 11,
 };
 
 /// `application/vnd.apothekende.reservation+json`
 ///
 /// Reference: \[Adrian\_Föder\]
 pub const VND_APOTHEKENDE_RESERVATION_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.apothekende.reservation+json",
+    essence: "application/vnd.apothekende.reservation+json",
+    slash: 11,
 };
 
 /// `application/vnd.apple.installer+xml`
 ///
 /// Reference: \[Peter\_Bierman\]
 pub const VND_APPLE_INSTALLER_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.apple.installer+xml",
+    essence: "application/vnd.apple.installer+xml",
+    slash: 11,
 };
 
 /// `application/vnd.apple.keynote`
 ///
 /// Reference: \[Manichandra\_Sajjanapu\]
 pub const VND_APPLE_KEYNOTE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.apple.keynote",
+    essence: "application/vnd.apple.keynote",
+    slash: 11,
 };
 
 /// `application/vnd.apple.mpegurl`
 ///
 /// Reference: \[RFC-pantos-hls-rfc8216bis-22\]
 pub const VND_APPLE_MPEGURL: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.apple.mpegurl",
+    essence: "application/vnd.apple.mpegurl",
+    slash: 11,
 };
 
 /// `application/vnd.apple.numbers`
 ///
 /// Reference: \[Manichandra\_Sajjanapu\]
 pub const VND_APPLE_NUMBERS: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.apple.numbers",
+    essence: "application/vnd.apple.numbers",
+    slash: 11,
 };
 
 /// `application/vnd.apple.pages`
 ///
 /// Reference: \[Manichandra\_Sajjanapu\]
 pub const VND_APPLE_PAGES: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.apple.pages",
+    essence: "application/vnd.apple.pages",
+    slash: 11,
 };
 
 /// `application/vnd.apple.steering-list`
 ///
 /// Reference: \[RFC-pantos-content-steering-05\]
 pub const VND_APPLE_STEERING_LIST: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.apple.steering-list",
+    essence: "application/vnd.apple.steering-list",
+    slash: 11,
 };
 
 /// `application/vnd.arastra.swi`
@@ -5788,1360 +5788,1360 @@ pub const VND_APPLE_STEERING_LIST: Mime = Mime {
 ///
 /// Reference: \[Bill\_Fenner\]
 pub const VND_ARASTRA_SWI: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.arastra.swi",
+    essence: "application/vnd.arastra.swi",
+    slash: 11,
 };
 
 /// `application/vnd.aristanetworks.swi`
 ///
 /// Reference: \[Bill\_Fenner\]
 pub const VND_ARISTANETWORKS_SWI: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.aristanetworks.swi",
+    essence: "application/vnd.aristanetworks.swi",
+    slash: 11,
 };
 
 /// `application/vnd.artisan+json`
 ///
 /// Reference: \[Brad\_Turner\]
 pub const VND_ARTISAN_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.artisan+json",
+    essence: "application/vnd.artisan+json",
+    slash: 11,
 };
 
 /// `application/vnd.artsquare`
 ///
 /// Reference: \[Christopher\_Smith\]
 pub const VND_ARTSQUARE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.artsquare",
+    essence: "application/vnd.artsquare",
+    slash: 11,
 };
 
 /// `application/vnd.as207960.vas.config+jer`
 ///
 /// Reference: \[AS207960\_Cyfyngedig\]
 pub const VND_AS207960_VAS_CONFIG_JER: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.as207960.vas.config+jer",
+    essence: "application/vnd.as207960.vas.config+jer",
+    slash: 11,
 };
 
 /// `application/vnd.as207960.vas.config+uper`
 ///
 /// Reference: \[AS207960\_Cyfyngedig\]
 pub const VND_AS207960_VAS_CONFIG_UPER: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.as207960.vas.config+uper",
+    essence: "application/vnd.as207960.vas.config+uper",
+    slash: 11,
 };
 
 /// `application/vnd.as207960.vas.tap+jer`
 ///
 /// Reference: \[AS207960\_Cyfyngedig\]
 pub const VND_AS207960_VAS_TAP_JER: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.as207960.vas.tap+jer",
+    essence: "application/vnd.as207960.vas.tap+jer",
+    slash: 11,
 };
 
 /// `application/vnd.as207960.vas.tap+uper`
 ///
 /// Reference: \[AS207960\_Cyfyngedig\]
 pub const VND_AS207960_VAS_TAP_UPER: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.as207960.vas.tap+uper",
+    essence: "application/vnd.as207960.vas.tap+uper",
+    slash: 11,
 };
 
 /// `application/vnd.astraea-software.iota`
 ///
 /// Reference: \[Christopher\_Snazell\]
 pub const VND_ASTRAEA_SOFTWARE_IOTA: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.astraea-software.iota",
+    essence: "application/vnd.astraea-software.iota",
+    slash: 11,
 };
 
 /// `application/vnd.audiograph`
 ///
 /// Reference: \[Horia\_Cristian\_Slusanschi\]
 pub const VND_AUDIOGRAPH: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.audiograph",
+    essence: "application/vnd.audiograph",
+    slash: 11,
 };
 
 /// `application/vnd.aumtrix.aum`
 ///
 /// Reference: \[Gaurav\_Gupta\]
 pub const VND_AUMTRIX_AUM: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.aumtrix.aum",
+    essence: "application/vnd.aumtrix.aum",
+    slash: 11,
 };
 
 /// `application/vnd.autopackage`
 ///
 /// Reference: \[Mike\_Hearn\]
 pub const VND_AUTOPACKAGE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.autopackage",
+    essence: "application/vnd.autopackage",
+    slash: 11,
 };
 
 /// `application/vnd.avalon+json`
 ///
 /// Reference: \[Ben\_Hinman\]
 pub const VND_AVALON_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.avalon+json",
+    essence: "application/vnd.avalon+json",
+    slash: 11,
 };
 
 /// `application/vnd.avistar+xml`
 ///
 /// Reference: \[Vladimir\_Vysotsky\]
 pub const VND_AVISTAR_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.avistar+xml",
+    essence: "application/vnd.avistar+xml",
+    slash: 11,
 };
 
 /// `application/vnd.balsamiq.bmml+xml`
 ///
 /// Reference: \[Giacomo\_Guilizzoni\]
 pub const VND_BALSAMIQ_BMML_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.balsamiq.bmml+xml",
+    essence: "application/vnd.balsamiq.bmml+xml",
+    slash: 11,
 };
 
 /// `application/vnd.balsamiq.bmpr`
 ///
 /// Reference: \[Giacomo\_Guilizzoni\]
 pub const VND_BALSAMIQ_BMPR: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.balsamiq.bmpr",
+    essence: "application/vnd.balsamiq.bmpr",
+    slash: 11,
 };
 
 /// `application/vnd.banana-accounting`
 ///
 /// Reference: \[José\_Del\_Romano\]
 pub const VND_BANANA_ACCOUNTING: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.banana-accounting",
+    essence: "application/vnd.banana-accounting",
+    slash: 11,
 };
 
 /// `application/vnd.bbf.usp.error`
 ///
 /// Reference: \[Broadband\_Forum\]
 pub const VND_BBF_USP_ERROR: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.bbf.usp.error",
+    essence: "application/vnd.bbf.usp.error",
+    slash: 11,
 };
 
 /// `application/vnd.bbf.usp.msg`
 ///
 /// Reference: \[Broadband\_Forum\]
 pub const VND_BBF_USP_MSG: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.bbf.usp.msg",
+    essence: "application/vnd.bbf.usp.msg",
+    slash: 11,
 };
 
 /// `application/vnd.bbf.usp.msg+json`
 ///
 /// Reference: \[Broadband\_Forum\]
 pub const VND_BBF_USP_MSG_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.bbf.usp.msg+json",
+    essence: "application/vnd.bbf.usp.msg+json",
+    slash: 11,
 };
 
 /// `application/vnd.BCG.TrustDeclaration`
 ///
 /// Reference: \[Dick\_Brooks\]
 pub const VND_BCG_TRUSTDECLARATION: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.BCG.TrustDeclaration",
+    essence: "application/vnd.BCG.TrustDeclaration",
+    slash: 11,
 };
 
 /// `application/vnd.bekitzur-stech+json`
 ///
 /// Reference: \[Jegulsky\]
 pub const VND_BEKITZUR_STECH_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.bekitzur-stech+json",
+    essence: "application/vnd.bekitzur-stech+json",
+    slash: 11,
 };
 
 /// `application/vnd.belightsoft.lhzd+zip`
 ///
 /// Reference: \[Dmytro\_Yunchyk\]
 pub const VND_BELIGHTSOFT_LHZD_ZIP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.belightsoft.lhzd+zip",
+    essence: "application/vnd.belightsoft.lhzd+zip",
+    slash: 11,
 };
 
 /// `application/vnd.belightsoft.lhzl+zip`
 ///
 /// Reference: \[Dmytro\_Yunchyk\]
 pub const VND_BELIGHTSOFT_LHZL_ZIP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.belightsoft.lhzl+zip",
+    essence: "application/vnd.belightsoft.lhzl+zip",
+    slash: 11,
 };
 
 /// `application/vnd.bint.med-content`
 ///
 /// Reference: \[Heinz-Peter\_Schütz\]
 pub const VND_BINT_MED_CONTENT: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.bint.med-content",
+    essence: "application/vnd.bint.med-content",
+    slash: 11,
 };
 
 /// `application/vnd.biopax.rdf+xml`
 ///
 /// Reference: \[Pathway\_Commons\]
 pub const VND_BIOPAX_RDF_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.biopax.rdf+xml",
+    essence: "application/vnd.biopax.rdf+xml",
+    slash: 11,
 };
 
 /// `application/vnd.blink-idb-value-wrapper`
 ///
 /// Reference: \[Victor\_Costan\]
 pub const VND_BLINK_IDB_VALUE_WRAPPER: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.blink-idb-value-wrapper",
+    essence: "application/vnd.blink-idb-value-wrapper",
+    slash: 11,
 };
 
 /// `application/vnd.blockfact.facts`
 ///
 /// Reference: \[Egbert\_von\_Frankenberg\]
 pub const VND_BLOCKFACT_FACTS: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.blockfact.facts",
+    essence: "application/vnd.blockfact.facts",
+    slash: 11,
 };
 
 /// `application/vnd.blueice.multipass`
 ///
 /// Reference: \[Thomas\_Holmstrom\]
 pub const VND_BLUEICE_MULTIPASS: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.blueice.multipass",
+    essence: "application/vnd.blueice.multipass",
+    slash: 11,
 };
 
 /// `application/vnd.bluetooth.ep.oob`
 ///
 /// Reference: \[Mike\_Foley\]
 pub const VND_BLUETOOTH_EP_OOB: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.bluetooth.ep.oob",
+    essence: "application/vnd.bluetooth.ep.oob",
+    slash: 11,
 };
 
 /// `application/vnd.bluetooth.le.oob`
 ///
 /// Reference: \[Mark\_Powell\]
 pub const VND_BLUETOOTH_LE_OOB: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.bluetooth.le.oob",
+    essence: "application/vnd.bluetooth.le.oob",
+    slash: 11,
 };
 
 /// `application/vnd.bmi`
 ///
 /// Reference: \[Tadashi\_Gotoh\]
 pub const VND_BMI: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.bmi",
+    essence: "application/vnd.bmi",
+    slash: 11,
 };
 
 /// `application/vnd.bpf`
 ///
 /// Reference: \[NCGIS\]; \[Bryan\_Blank\]
 pub const VND_BPF: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.bpf",
+    essence: "application/vnd.bpf",
+    slash: 11,
 };
 
 /// `application/vnd.bpf3`
 ///
 /// Reference: \[NCGIS\]; \[Bryan\_Blank\]
 pub const VND_BPF3: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.bpf3",
+    essence: "application/vnd.bpf3",
+    slash: 11,
 };
 
 /// `application/vnd.businessobjects`
 ///
 /// Reference: \[Philippe\_Imoucha\]
 pub const VND_BUSINESSOBJECTS: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.businessobjects",
+    essence: "application/vnd.businessobjects",
+    slash: 11,
 };
 
 /// `application/vnd.byu.uapi+json`
 ///
 /// Reference: \[Brent\_Moore\]
 pub const VND_BYU_UAPI_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.byu.uapi+json",
+    essence: "application/vnd.byu.uapi+json",
+    slash: 11,
 };
 
 /// `application/vnd.bzip3`
 ///
 /// Reference: \[Kamila\_Szewczyk\]
 pub const VND_BZIP3: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.bzip3",
+    essence: "application/vnd.bzip3",
+    slash: 11,
 };
 
 /// `application/vnd.c3voc.schedule+json`
 ///
 /// Reference: \[Andreas\_Hubel\]
 pub const VND_C3VOC_SCHEDULE_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.c3voc.schedule+json",
+    essence: "application/vnd.c3voc.schedule+json",
+    slash: 11,
 };
 
 /// `application/vnd.c3voc.schedule+xml`
 ///
 /// Reference: \[Andreas\_Hubel\]
 pub const VND_C3VOC_SCHEDULE_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.c3voc.schedule+xml",
+    essence: "application/vnd.c3voc.schedule+xml",
+    slash: 11,
 };
 
 /// `application/vnd.cab-jscript`
 ///
 /// Reference: \[Joerg\_Falkenberg\]
 pub const VND_CAB_JSCRIPT: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.cab-jscript",
+    essence: "application/vnd.cab-jscript",
+    slash: 11,
 };
 
 /// `application/vnd.canon-cpdl`
 ///
 /// Reference: \[Shin\_Muto\]
 pub const VND_CANON_CPDL: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.canon-cpdl",
+    essence: "application/vnd.canon-cpdl",
+    slash: 11,
 };
 
 /// `application/vnd.canon-lips`
 ///
 /// Reference: \[Shin\_Muto\]
 pub const VND_CANON_LIPS: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.canon-lips",
+    essence: "application/vnd.canon-lips",
+    slash: 11,
 };
 
 /// `application/vnd.capasystems-pg+json`
 ///
 /// Reference: \[Yüksel\_Aydemir\]
 pub const VND_CAPASYSTEMS_PG_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.capasystems-pg+json",
+    essence: "application/vnd.capasystems-pg+json",
+    slash: 11,
 };
 
 /// `application/vnd.cel`
 ///
 /// Reference: \[Tristan\_Swadell\]
 pub const VND_CEL: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.cel",
+    essence: "application/vnd.cel",
+    slash: 11,
 };
 
 /// `application/vnd.cendio.thinlinc.clientconf`
 ///
 /// Reference: \[Peter\_Astrand\]
 pub const VND_CENDIO_THINLINC_CLIENTCONF: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.cendio.thinlinc.clientconf",
+    essence: "application/vnd.cendio.thinlinc.clientconf",
+    slash: 11,
 };
 
 /// `application/vnd.century-systems.tcp_stream`
 ///
 /// Reference: \[Shuji\_Fujii\]
 pub const VND_CENTURY_SYSTEMS_TCP_STREAM: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.century-systems.tcp_stream",
+    essence: "application/vnd.century-systems.tcp_stream",
+    slash: 11,
 };
 
 /// `application/vnd.chemdraw+xml`
 ///
 /// Reference: \[Glenn\_Howes\]
 pub const VND_CHEMDRAW_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.chemdraw+xml",
+    essence: "application/vnd.chemdraw+xml",
+    slash: 11,
 };
 
 /// `application/vnd.chess-pgn`
 ///
 /// Reference: \[Kim\_Scarborough\]
 pub const VND_CHESS_PGN: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.chess-pgn",
+    essence: "application/vnd.chess-pgn",
+    slash: 11,
 };
 
 /// `application/vnd.chipnuts.karaoke-mmd`
 ///
 /// Reference: \[Chunyun\_Xiong\]
 pub const VND_CHIPNUTS_KARAOKE_MMD: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.chipnuts.karaoke-mmd",
+    essence: "application/vnd.chipnuts.karaoke-mmd",
+    slash: 11,
 };
 
 /// `application/vnd.ciedi`
 ///
 /// Reference: \[Hidekazu\_Enjo\]
 pub const VND_CIEDI: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ciedi",
+    essence: "application/vnd.ciedi",
+    slash: 11,
 };
 
 /// `application/vnd.cinderella`
 ///
 /// Reference: \[Ulrich\_Kortenkamp\]
 pub const VND_CINDERELLA: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.cinderella",
+    essence: "application/vnd.cinderella",
+    slash: 11,
 };
 
 /// `application/vnd.cirpack.isdn-ext`
 ///
 /// Reference: \[Pascal\_Mayeux\]
 pub const VND_CIRPACK_ISDN_EXT: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.cirpack.isdn-ext",
+    essence: "application/vnd.cirpack.isdn-ext",
+    slash: 11,
 };
 
 /// `application/vnd.citationstyles.style+xml`
 ///
 /// Reference: \[Rintze\_M.\_Zelle\]
 pub const VND_CITATIONSTYLES_STYLE_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.citationstyles.style+xml",
+    essence: "application/vnd.citationstyles.style+xml",
+    slash: 11,
 };
 
 /// `application/vnd.claymore`
 ///
 /// Reference: \[Ray\_Simpson\]
 pub const VND_CLAYMORE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.claymore",
+    essence: "application/vnd.claymore",
+    slash: 11,
 };
 
 /// `application/vnd.cloanto.rp9`
 ///
 /// Reference: \[Mike\_Labatt\]
 pub const VND_CLOANTO_RP9: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.cloanto.rp9",
+    essence: "application/vnd.cloanto.rp9",
+    slash: 11,
 };
 
 /// `application/vnd.clonk.c4group`
 ///
 /// Reference: \[Guenther\_Brammer\]
 pub const VND_CLONK_C4GROUP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.clonk.c4group",
+    essence: "application/vnd.clonk.c4group",
+    slash: 11,
 };
 
 /// `application/vnd.cluetrust.cartomobile-config`
 ///
 /// Reference: \[Gaige\_Paulsen\]
 pub const VND_CLUETRUST_CARTOMOBILE_CONFIG: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.cluetrust.cartomobile-config",
+    essence: "application/vnd.cluetrust.cartomobile-config",
+    slash: 11,
 };
 
 /// `application/vnd.cluetrust.cartomobile-config-pkg`
 ///
 /// Reference: \[Gaige\_Paulsen\]
 pub const VND_CLUETRUST_CARTOMOBILE_CONFIG_PKG: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.cluetrust.cartomobile-config-pkg",
+    essence: "application/vnd.cluetrust.cartomobile-config-pkg",
+    slash: 11,
 };
 
 /// `application/vnd.cmmf-configuration-information+json`
 ///
 /// Reference: \[Jason\_Cloud\]
 pub const VND_CMMF_CONFIGURATION_INFORMATION_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.cmmf-configuration-information+json",
+    essence: "application/vnd.cmmf-configuration-information+json",
+    slash: 11,
 };
 
 /// `application/vnd.cmmf-efd+xml`
 ///
 /// Reference: \[Jason\_Cloud\]
 pub const VND_CMMF_EFD_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.cmmf-efd+xml",
+    essence: "application/vnd.cmmf-efd+xml",
+    slash: 11,
 };
 
 /// `application/vnd.cmmf-encoder-configuration+json`
 ///
 /// Reference: \[Jason\_Cloud\]
 pub const VND_CMMF_ENCODER_CONFIGURATION_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.cmmf-encoder-configuration+json",
+    essence: "application/vnd.cmmf-encoder-configuration+json",
+    slash: 11,
 };
 
 /// `application/vnd.cncf.helm.chart.content.v1.tar+gzip`
 ///
 /// Reference: \[Andrew\_Block\]
 pub const VND_CNCF_HELM_CHART_CONTENT_V1_TAR_GZIP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.cncf.helm.chart.content.v1.tar+gzip",
+    essence: "application/vnd.cncf.helm.chart.content.v1.tar+gzip",
+    slash: 11,
 };
 
 /// `application/vnd.cncf.helm.chart.provenance.v1.prov`
 ///
 /// Reference: \[Andrew\_Block\]
 pub const VND_CNCF_HELM_CHART_PROVENANCE_V1_PROV: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.cncf.helm.chart.provenance.v1.prov",
+    essence: "application/vnd.cncf.helm.chart.provenance.v1.prov",
+    slash: 11,
 };
 
 /// `application/vnd.cncf.helm.config.v1+json`
 ///
 /// Reference: \[Andrew\_Block\]
 pub const VND_CNCF_HELM_CONFIG_V1_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.cncf.helm.config.v1+json",
+    essence: "application/vnd.cncf.helm.config.v1+json",
+    slash: 11,
 };
 
 /// `application/vnd.codynamicslab.latch`
 ///
 /// Reference: \[Mike\_Holford\]
 pub const VND_CODYNAMICSLAB_LATCH: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.codynamicslab.latch",
+    essence: "application/vnd.codynamicslab.latch",
+    slash: 11,
 };
 
 /// `application/vnd.codynamicslab.latchdoc`
 ///
 /// Reference: \[Mike\_Holford\]
 pub const VND_CODYNAMICSLAB_LATCHDOC: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.codynamicslab.latchdoc",
+    essence: "application/vnd.codynamicslab.latchdoc",
+    slash: 11,
 };
 
 /// `application/vnd.coffeescript`
 ///
 /// Reference: \[Devyn\_Collier\_Johnson\]
 pub const VND_COFFEESCRIPT: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.coffeescript",
+    essence: "application/vnd.coffeescript",
+    slash: 11,
 };
 
 /// `application/vnd.colabox.fppd+json`
 ///
 /// Reference: \[Oleksandr\_Prokopchuk\]
 pub const VND_COLABOX_FPPD_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.colabox.fppd+json",
+    essence: "application/vnd.colabox.fppd+json",
+    slash: 11,
 };
 
 /// `application/vnd.collabio.xodocuments.document`
 ///
 /// Reference: \[Alexey\_Meandrov\]
 pub const VND_COLLABIO_XODOCUMENTS_DOCUMENT: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.collabio.xodocuments.document",
+    essence: "application/vnd.collabio.xodocuments.document",
+    slash: 11,
 };
 
 /// `application/vnd.collabio.xodocuments.document-template`
 ///
 /// Reference: \[Alexey\_Meandrov\]
 pub const VND_COLLABIO_XODOCUMENTS_DOCUMENT_TEMPLATE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.collabio.xodocuments.document-template",
+    essence: "application/vnd.collabio.xodocuments.document-template",
+    slash: 11,
 };
 
 /// `application/vnd.collabio.xodocuments.presentation`
 ///
 /// Reference: \[Alexey\_Meandrov\]
 pub const VND_COLLABIO_XODOCUMENTS_PRESENTATION: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.collabio.xodocuments.presentation",
+    essence: "application/vnd.collabio.xodocuments.presentation",
+    slash: 11,
 };
 
 /// `application/vnd.collabio.xodocuments.presentation-template`
 ///
 /// Reference: \[Alexey\_Meandrov\]
 pub const VND_COLLABIO_XODOCUMENTS_PRESENTATION_TEMPLATE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.collabio.xodocuments.presentation-template",
+    essence: "application/vnd.collabio.xodocuments.presentation-template",
+    slash: 11,
 };
 
 /// `application/vnd.collabio.xodocuments.spreadsheet`
 ///
 /// Reference: \[Alexey\_Meandrov\]
 pub const VND_COLLABIO_XODOCUMENTS_SPREADSHEET: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.collabio.xodocuments.spreadsheet",
+    essence: "application/vnd.collabio.xodocuments.spreadsheet",
+    slash: 11,
 };
 
 /// `application/vnd.collabio.xodocuments.spreadsheet-template`
 ///
 /// Reference: \[Alexey\_Meandrov\]
 pub const VND_COLLABIO_XODOCUMENTS_SPREADSHEET_TEMPLATE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.collabio.xodocuments.spreadsheet-template",
+    essence: "application/vnd.collabio.xodocuments.spreadsheet-template",
+    slash: 11,
 };
 
 /// `application/vnd.collection.doc+json`
 ///
 /// Reference: \[Irakli\_Nadareishvili\]
 pub const VND_COLLECTION_DOC_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.collection.doc+json",
+    essence: "application/vnd.collection.doc+json",
+    slash: 11,
 };
 
 /// `application/vnd.collection+json`
 ///
 /// Reference: \[Mike\_Amundsen\]
 pub const VND_COLLECTION_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.collection+json",
+    essence: "application/vnd.collection+json",
+    slash: 11,
 };
 
 /// `application/vnd.collection.next+json`
 ///
 /// Reference: \[Ioseb\_Dzmanashvili\]
 pub const VND_COLLECTION_NEXT_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.collection.next+json",
+    essence: "application/vnd.collection.next+json",
+    slash: 11,
 };
 
 /// `application/vnd.comicbook-rar`
 ///
 /// Reference: \[Kim\_Scarborough\]
 pub const VND_COMICBOOK_RAR: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.comicbook-rar",
+    essence: "application/vnd.comicbook-rar",
+    slash: 11,
 };
 
 /// `application/vnd.comicbook+zip`
 ///
 /// Reference: \[Kim\_Scarborough\]
 pub const VND_COMICBOOK_ZIP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.comicbook+zip",
+    essence: "application/vnd.comicbook+zip",
+    slash: 11,
 };
 
 /// `application/vnd.commerce-battelle`
 ///
 /// Reference: \[David\_Applebaum\]
 pub const VND_COMMERCE_BATTELLE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.commerce-battelle",
+    essence: "application/vnd.commerce-battelle",
+    slash: 11,
 };
 
 /// `application/vnd.commonspace`
 ///
 /// Reference: \[Ravinder\_Chandhok\]
 pub const VND_COMMONSPACE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.commonspace",
+    essence: "application/vnd.commonspace",
+    slash: 11,
 };
 
 /// `application/vnd.coreos.ignition+json`
 ///
 /// Reference: \[Alex\_Crawford\]
 pub const VND_COREOS_IGNITION_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.coreos.ignition+json",
+    essence: "application/vnd.coreos.ignition+json",
+    slash: 11,
 };
 
 /// `application/vnd.cosmocaller`
 ///
 /// Reference: \[Steve\_Dellutri\]
 pub const VND_COSMOCALLER: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.cosmocaller",
+    essence: "application/vnd.cosmocaller",
+    slash: 11,
 };
 
 /// `application/vnd.contact.cmsg`
 ///
 /// Reference: \[Frank\_Patz\]
 pub const VND_CONTACT_CMSG: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.contact.cmsg",
+    essence: "application/vnd.contact.cmsg",
+    slash: 11,
 };
 
 /// `application/vnd.crick.clicker`
 ///
 /// Reference: \[Andrew\_Burt\]
 pub const VND_CRICK_CLICKER: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.crick.clicker",
+    essence: "application/vnd.crick.clicker",
+    slash: 11,
 };
 
 /// `application/vnd.crick.clicker.keyboard`
 ///
 /// Reference: \[Andrew\_Burt\]
 pub const VND_CRICK_CLICKER_KEYBOARD: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.crick.clicker.keyboard",
+    essence: "application/vnd.crick.clicker.keyboard",
+    slash: 11,
 };
 
 /// `application/vnd.crick.clicker.palette`
 ///
 /// Reference: \[Andrew\_Burt\]
 pub const VND_CRICK_CLICKER_PALETTE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.crick.clicker.palette",
+    essence: "application/vnd.crick.clicker.palette",
+    slash: 11,
 };
 
 /// `application/vnd.crick.clicker.template`
 ///
 /// Reference: \[Andrew\_Burt\]
 pub const VND_CRICK_CLICKER_TEMPLATE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.crick.clicker.template",
+    essence: "application/vnd.crick.clicker.template",
+    slash: 11,
 };
 
 /// `application/vnd.crick.clicker.wordbank`
 ///
 /// Reference: \[Andrew\_Burt\]
 pub const VND_CRICK_CLICKER_WORDBANK: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.crick.clicker.wordbank",
+    essence: "application/vnd.crick.clicker.wordbank",
+    slash: 11,
 };
 
 /// `application/vnd.criticaltools.wbs+xml`
 ///
 /// Reference: \[Jim\_Spiller\]
 pub const VND_CRITICALTOOLS_WBS_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.criticaltools.wbs+xml",
+    essence: "application/vnd.criticaltools.wbs+xml",
+    slash: 11,
 };
 
 /// `application/vnd.cryptii.pipe+json`
 ///
 /// Reference: \[Fränz\_Friederes\]
 pub const VND_CRYPTII_PIPE_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.cryptii.pipe+json",
+    essence: "application/vnd.cryptii.pipe+json",
+    slash: 11,
 };
 
 /// `application/vnd.crypto-shade-file`
 ///
 /// Reference: \[Connor\_Horman\]
 pub const VND_CRYPTO_SHADE_FILE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.crypto-shade-file",
+    essence: "application/vnd.crypto-shade-file",
+    slash: 11,
 };
 
 /// `application/vnd.cryptomator.encrypted`
 ///
 /// Reference: \[Sebastian\_Stenzel\]
 pub const VND_CRYPTOMATOR_ENCRYPTED: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.cryptomator.encrypted",
+    essence: "application/vnd.cryptomator.encrypted",
+    slash: 11,
 };
 
 /// `application/vnd.cryptomator.vault`
 ///
 /// Reference: \[Sebastian\_Stenzel\]
 pub const VND_CRYPTOMATOR_VAULT: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.cryptomator.vault",
+    essence: "application/vnd.cryptomator.vault",
+    slash: 11,
 };
 
 /// `application/vnd.ctc-posml`
 ///
 /// Reference: \[Bayard\_Kohlhepp\]
 pub const VND_CTC_POSML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ctc-posml",
+    essence: "application/vnd.ctc-posml",
+    slash: 11,
 };
 
 /// `application/vnd.ctct.ws+xml`
 ///
 /// Reference: \[Jim\_Ancona\]
 pub const VND_CTCT_WS_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ctct.ws+xml",
+    essence: "application/vnd.ctct.ws+xml",
+    slash: 11,
 };
 
 /// `application/vnd.cups-pdf`
 ///
 /// Reference: \[Michael\_Sweet\]
 pub const VND_CUPS_PDF: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.cups-pdf",
+    essence: "application/vnd.cups-pdf",
+    slash: 11,
 };
 
 /// `application/vnd.cups-postscript`
 ///
 /// Reference: \[Michael\_Sweet\]
 pub const VND_CUPS_POSTSCRIPT: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.cups-postscript",
+    essence: "application/vnd.cups-postscript",
+    slash: 11,
 };
 
 /// `application/vnd.cups-ppd`
 ///
 /// Reference: \[Michael\_Sweet\]
 pub const VND_CUPS_PPD: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.cups-ppd",
+    essence: "application/vnd.cups-ppd",
+    slash: 11,
 };
 
 /// `application/vnd.cups-raster`
 ///
 /// Reference: \[Michael\_Sweet\]
 pub const VND_CUPS_RASTER: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.cups-raster",
+    essence: "application/vnd.cups-raster",
+    slash: 11,
 };
 
 /// `application/vnd.cups-raw`
 ///
 /// Reference: \[Michael\_Sweet\]
 pub const VND_CUPS_RAW: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.cups-raw",
+    essence: "application/vnd.cups-raw",
+    slash: 11,
 };
 
 /// `application/vnd.curl`
 ///
 /// Reference: \[Robert\_Byrnes\]
 pub const VND_CURL: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.curl",
+    essence: "application/vnd.curl",
+    slash: 11,
 };
 
 /// `application/vnd.cxtf`
 ///
 /// Reference: \[Stefan\_Gies\]
 pub const VND_CXTF: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.cxtf",
+    essence: "application/vnd.cxtf",
+    slash: 11,
 };
 
 /// `application/vnd.cxzip`
 ///
 /// Reference: \[Stefan\_Gies\]
 pub const VND_CXZIP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.cxzip",
+    essence: "application/vnd.cxzip",
+    slash: 11,
 };
 
 /// `application/vnd.cyan.dean.root+xml`
 ///
 /// Reference: \[Matt\_Kern\]
 pub const VND_CYAN_DEAN_ROOT_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.cyan.dean.root+xml",
+    essence: "application/vnd.cyan.dean.root+xml",
+    slash: 11,
 };
 
 /// `application/vnd.cybank`
 ///
 /// Reference: \[Nor\_Helmee\]
 pub const VND_CYBANK: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.cybank",
+    essence: "application/vnd.cybank",
+    slash: 11,
 };
 
 /// `application/vnd.cyclonedx+json`
 ///
 /// Reference: \[Patrick\_Dwyer\]
 pub const VND_CYCLONEDX_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.cyclonedx+json",
+    essence: "application/vnd.cyclonedx+json",
+    slash: 11,
 };
 
 /// `application/vnd.cyclonedx+xml`
 ///
 /// Reference: \[Patrick\_Dwyer\]
 pub const VND_CYCLONEDX_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.cyclonedx+xml",
+    essence: "application/vnd.cyclonedx+xml",
+    slash: 11,
 };
 
 /// `application/vnd.d2l.coursepackage1p0+zip`
 ///
 /// Reference: \[Viktor\_Haag\]
 pub const VND_D2L_COURSEPACKAGE1P0_ZIP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.d2l.coursepackage1p0+zip",
+    essence: "application/vnd.d2l.coursepackage1p0+zip",
+    slash: 11,
 };
 
 /// `application/vnd.d3m-dataset`
 ///
 /// Reference: \[Mi\_Tar\]
 pub const VND_D3M_DATASET: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.d3m-dataset",
+    essence: "application/vnd.d3m-dataset",
+    slash: 11,
 };
 
 /// `application/vnd.d3m-problem`
 ///
 /// Reference: \[Mi\_Tar\]
 pub const VND_D3M_PROBLEM: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.d3m-problem",
+    essence: "application/vnd.d3m-problem",
+    slash: 11,
 };
 
 /// `application/vnd.dai`
 ///
 /// Reference: \[Christopher\_Whitlow\]
 pub const VND_DAI: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.dai",
+    essence: "application/vnd.dai",
+    slash: 11,
 };
 
 /// `application/vnd.dart`
 ///
 /// Reference: \[Anders\_Sandholm\]
 pub const VND_DART: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.dart",
+    essence: "application/vnd.dart",
+    slash: 11,
 };
 
 /// `application/vnd.data-vision.rdz`
 ///
 /// Reference: \[James\_Fields\]
 pub const VND_DATA_VISION_RDZ: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.data-vision.rdz",
+    essence: "application/vnd.data-vision.rdz",
+    slash: 11,
 };
 
 /// `application/vnd.datalog`
 ///
 /// Reference: \[Simon\_Johnston\]
 pub const VND_DATALOG: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.datalog",
+    essence: "application/vnd.datalog",
+    slash: 11,
 };
 
 /// `application/vnd.datapackage+json`
 ///
 /// Reference: \[Paul\_Walsh\]
 pub const VND_DATAPACKAGE_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.datapackage+json",
+    essence: "application/vnd.datapackage+json",
+    slash: 11,
 };
 
 /// `application/vnd.dataresource+json`
 ///
 /// Reference: \[Paul\_Walsh\]
 pub const VND_DATARESOURCE_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.dataresource+json",
+    essence: "application/vnd.dataresource+json",
+    slash: 11,
 };
 
 /// `application/vnd.dbf`
 ///
 /// Reference: \[Mi\_Tar\]
 pub const VND_DBF: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.dbf",
+    essence: "application/vnd.dbf",
+    slash: 11,
 };
 
 /// `application/vnd.dcmp+xml`
 ///
 /// Reference: \[Jan\_Boström\]
 pub const VND_DCMP_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.dcmp+xml",
+    essence: "application/vnd.dcmp+xml",
+    slash: 11,
 };
 
 /// `application/vnd.debian.binary-package`
 ///
 /// Reference: \[Debian\_Policy\_mailing\_list\]
 pub const VND_DEBIAN_BINARY_PACKAGE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.debian.binary-package",
+    essence: "application/vnd.debian.binary-package",
+    slash: 11,
 };
 
 /// `application/vnd.dece.data`
 ///
 /// Reference: \[Michael\_A\_Dolan\]
 pub const VND_DECE_DATA: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.dece.data",
+    essence: "application/vnd.dece.data",
+    slash: 11,
 };
 
 /// `application/vnd.dece.ttml+xml`
 ///
 /// Reference: \[Michael\_A\_Dolan\]
 pub const VND_DECE_TTML_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.dece.ttml+xml",
+    essence: "application/vnd.dece.ttml+xml",
+    slash: 11,
 };
 
 /// `application/vnd.dece.unspecified`
 ///
 /// Reference: \[Michael\_A\_Dolan\]
 pub const VND_DECE_UNSPECIFIED: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.dece.unspecified",
+    essence: "application/vnd.dece.unspecified",
+    slash: 11,
 };
 
 /// `application/vnd.dece.zip`
 ///
 /// Reference: \[Michael\_A\_Dolan\]
 pub const VND_DECE_ZIP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.dece.zip",
+    essence: "application/vnd.dece.zip",
+    slash: 11,
 };
 
 /// `application/vnd.deckyard.deck`
 ///
 /// Reference: \[Jaap\_Stronks\]
 pub const VND_DECKYARD_DECK: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.deckyard.deck",
+    essence: "application/vnd.deckyard.deck",
+    slash: 11,
 };
 
 /// `application/vnd.denovo.fcselayout-link`
 ///
 /// Reference: \[Michael\_Dixon\]
 pub const VND_DENOVO_FCSELAYOUT_LINK: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.denovo.fcselayout-link",
+    essence: "application/vnd.denovo.fcselayout-link",
+    slash: 11,
 };
 
 /// `application/vnd.desmume.movie`
 ///
 /// Reference: \[Henrik\_Andersson\]
 pub const VND_DESMUME_MOVIE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.desmume.movie",
+    essence: "application/vnd.desmume.movie",
+    slash: 11,
 };
 
 /// `application/vnd.deut+json`
 ///
 /// Reference: \[Deut.li\]
 pub const VND_DEUT_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.deut+json",
+    essence: "application/vnd.deut+json",
+    slash: 11,
 };
 
 /// `application/vnd.dgl`
 ///
 /// Reference: \[Yusuf\_Vızvız\]
 pub const VND_DGL: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.dgl",
+    essence: "application/vnd.dgl",
+    slash: 11,
 };
 
 /// `application/vnd.digitalstack.document+zip`
 ///
 /// Reference: \[Edwin\_Spradley\]
 pub const VND_DIGITALSTACK_DOCUMENT_ZIP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.digitalstack.document+zip",
+    essence: "application/vnd.digitalstack.document+zip",
+    slash: 11,
 };
 
 /// `application/vnd.dir-bi.plate-dl-nosuffix`
 ///
 /// Reference: \[Yamanaka\]
 pub const VND_DIR_BI_PLATE_DL_NOSUFFIX: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.dir-bi.plate-dl-nosuffix",
+    essence: "application/vnd.dir-bi.plate-dl-nosuffix",
+    slash: 11,
 };
 
 /// `application/vnd.dm.delegation+xml`
 ///
 /// Reference: \[Axel\_Ferrazzini\]
 pub const VND_DM_DELEGATION_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.dm.delegation+xml",
+    essence: "application/vnd.dm.delegation+xml",
+    slash: 11,
 };
 
 /// `application/vnd.dna`
 ///
 /// Reference: \[Meredith\_Searcy\]
 pub const VND_DNA: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.dna",
+    essence: "application/vnd.dna",
+    slash: 11,
 };
 
 /// `application/vnd.document+json`
 ///
 /// Reference: \[Tom\_Christie\]
 pub const VND_DOCUMENT_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.document+json",
+    essence: "application/vnd.document+json",
+    slash: 11,
 };
 
 /// `application/vnd.dolby.mobile.1`
 ///
 /// Reference: \[Steve\_Hattersley\]
 pub const VND_DOLBY_MOBILE_1: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.dolby.mobile.1",
+    essence: "application/vnd.dolby.mobile.1",
+    slash: 11,
 };
 
 /// `application/vnd.dolby.mobile.2`
 ///
 /// Reference: \[Steve\_Hattersley\]
 pub const VND_DOLBY_MOBILE_2: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.dolby.mobile.2",
+    essence: "application/vnd.dolby.mobile.2",
+    slash: 11,
 };
 
 /// `application/vnd.doremir.scorecloud-binary-document`
 ///
 /// Reference: \[Erik\_Ronström\]
 pub const VND_DOREMIR_SCORECLOUD_BINARY_DOCUMENT: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.doremir.scorecloud-binary-document",
+    essence: "application/vnd.doremir.scorecloud-binary-document",
+    slash: 11,
 };
 
 /// `application/vnd.dpgraph`
 ///
 /// Reference: \[David\_Parker\]
 pub const VND_DPGRAPH: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.dpgraph",
+    essence: "application/vnd.dpgraph",
+    slash: 11,
 };
 
 /// `application/vnd.drawoble.drawing+zip`
 ///
 /// Reference: \[Drawoble\]
 pub const VND_DRAWOBLE_DRAWING_ZIP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.drawoble.drawing+zip",
+    essence: "application/vnd.drawoble.drawing+zip",
+    slash: 11,
 };
 
 /// `application/vnd.dreamfactory`
 ///
 /// Reference: \[William\_C.\_Appleton\]
 pub const VND_DREAMFACTORY: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.dreamfactory",
+    essence: "application/vnd.dreamfactory",
+    slash: 11,
 };
 
 /// `application/vnd.drive+json`
 ///
 /// Reference: \[Keith\_Kester\]
 pub const VND_DRIVE_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.drive+json",
+    essence: "application/vnd.drive+json",
+    slash: 11,
 };
 
 /// `application/vnd.dtg.local`
 ///
 /// Reference: \[Ali\_Teffahi\]
 pub const VND_DTG_LOCAL: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.dtg.local",
+    essence: "application/vnd.dtg.local",
+    slash: 11,
 };
 
 /// `application/vnd.dtg.local.flash`
 ///
 /// Reference: \[Ali\_Teffahi\]
 pub const VND_DTG_LOCAL_FLASH: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.dtg.local.flash",
+    essence: "application/vnd.dtg.local.flash",
+    slash: 11,
 };
 
 /// `application/vnd.dtg.local.html`
 ///
 /// Reference: \[Ali\_Teffahi\]
 pub const VND_DTG_LOCAL_HTML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.dtg.local.html",
+    essence: "application/vnd.dtg.local.html",
+    slash: 11,
 };
 
 /// `application/vnd.dvb.ait`
 ///
 /// Reference: \[Peter\_Siebert\]; \[Michael\_Lagally\]
 pub const VND_DVB_AIT: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.dvb.ait",
+    essence: "application/vnd.dvb.ait",
+    slash: 11,
 };
 
 /// `application/vnd.dvb.dash-playlist+xml`
 ///
 /// Reference: \[Emily\_DUBS\]
 pub const VND_DVB_DASH_PLAYLIST_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.dvb.dash-playlist+xml",
+    essence: "application/vnd.dvb.dash-playlist+xml",
+    slash: 11,
 };
 
 /// `application/vnd.dvb.dvbisl+xml`
 ///
 /// Reference: \[Emily\_DUBS\]
 pub const VND_DVB_DVBISL_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.dvb.dvbisl+xml",
+    essence: "application/vnd.dvb.dvbisl+xml",
+    slash: 11,
 };
 
 /// `application/vnd.dvb.dvbj`
 ///
 /// Reference: \[Peter\_Siebert\]; \[Michael\_Lagally\]
 pub const VND_DVB_DVBJ: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.dvb.dvbj",
+    essence: "application/vnd.dvb.dvbj",
+    slash: 11,
 };
 
 /// `application/vnd.dvb.esgcontainer`
 ///
 /// Reference: \[Joerg\_Heuer\]
 pub const VND_DVB_ESGCONTAINER: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.dvb.esgcontainer",
+    essence: "application/vnd.dvb.esgcontainer",
+    slash: 11,
 };
 
 /// `application/vnd.dvb.ipdcdftnotifaccess`
 ///
 /// Reference: \[Roy\_Yue\]
 pub const VND_DVB_IPDCDFTNOTIFACCESS: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.dvb.ipdcdftnotifaccess",
+    essence: "application/vnd.dvb.ipdcdftnotifaccess",
+    slash: 11,
 };
 
 /// `application/vnd.dvb.ipdcesgaccess`
 ///
 /// Reference: \[Joerg\_Heuer\]
 pub const VND_DVB_IPDCESGACCESS: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.dvb.ipdcesgaccess",
+    essence: "application/vnd.dvb.ipdcesgaccess",
+    slash: 11,
 };
 
 /// `application/vnd.dvb.ipdcesgaccess2`
 ///
 /// Reference: \[Jerome\_Marcon\]
 pub const VND_DVB_IPDCESGACCESS2: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.dvb.ipdcesgaccess2",
+    essence: "application/vnd.dvb.ipdcesgaccess2",
+    slash: 11,
 };
 
 /// `application/vnd.dvb.ipdcesgpdd`
 ///
 /// Reference: \[Jerome\_Marcon\]
 pub const VND_DVB_IPDCESGPDD: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.dvb.ipdcesgpdd",
+    essence: "application/vnd.dvb.ipdcesgpdd",
+    slash: 11,
 };
 
 /// `application/vnd.dvb.ipdcroaming`
 ///
 /// Reference: \[Yiling\_Xu\]
 pub const VND_DVB_IPDCROAMING: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.dvb.ipdcroaming",
+    essence: "application/vnd.dvb.ipdcroaming",
+    slash: 11,
 };
 
 /// `application/vnd.dvb.iptv.alfec-base`
 ///
 /// Reference: \[Jean-Baptiste\_Henry\]
 pub const VND_DVB_IPTV_ALFEC_BASE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.dvb.iptv.alfec-base",
+    essence: "application/vnd.dvb.iptv.alfec-base",
+    slash: 11,
 };
 
 /// `application/vnd.dvb.iptv.alfec-enhancement`
 ///
 /// Reference: \[Jean-Baptiste\_Henry\]
 pub const VND_DVB_IPTV_ALFEC_ENHANCEMENT: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.dvb.iptv.alfec-enhancement",
+    essence: "application/vnd.dvb.iptv.alfec-enhancement",
+    slash: 11,
 };
 
 /// `application/vnd.dvb.notif-aggregate-root+xml`
 ///
 /// Reference: \[Roy\_Yue\]
 pub const VND_DVB_NOTIF_AGGREGATE_ROOT_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.dvb.notif-aggregate-root+xml",
+    essence: "application/vnd.dvb.notif-aggregate-root+xml",
+    slash: 11,
 };
 
 /// `application/vnd.dvb.notif-container+xml`
 ///
 /// Reference: \[Roy\_Yue\]
 pub const VND_DVB_NOTIF_CONTAINER_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.dvb.notif-container+xml",
+    essence: "application/vnd.dvb.notif-container+xml",
+    slash: 11,
 };
 
 /// `application/vnd.dvb.notif-generic+xml`
 ///
 /// Reference: \[Roy\_Yue\]
 pub const VND_DVB_NOTIF_GENERIC_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.dvb.notif-generic+xml",
+    essence: "application/vnd.dvb.notif-generic+xml",
+    slash: 11,
 };
 
 /// `application/vnd.dvb.notif-ia-msglist+xml`
 ///
 /// Reference: \[Roy\_Yue\]
 pub const VND_DVB_NOTIF_IA_MSGLIST_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.dvb.notif-ia-msglist+xml",
+    essence: "application/vnd.dvb.notif-ia-msglist+xml",
+    slash: 11,
 };
 
 /// `application/vnd.dvb.notif-ia-registration-request+xml`
 ///
 /// Reference: \[Roy\_Yue\]
 pub const VND_DVB_NOTIF_IA_REGISTRATION_REQUEST_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.dvb.notif-ia-registration-request+xml",
+    essence: "application/vnd.dvb.notif-ia-registration-request+xml",
+    slash: 11,
 };
 
 /// `application/vnd.dvb.notif-ia-registration-response+xml`
 ///
 /// Reference: \[Roy\_Yue\]
 pub const VND_DVB_NOTIF_IA_REGISTRATION_RESPONSE_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.dvb.notif-ia-registration-response+xml",
+    essence: "application/vnd.dvb.notif-ia-registration-response+xml",
+    slash: 11,
 };
 
 /// `application/vnd.dvb.notif-init+xml`
 ///
 /// Reference: \[Roy\_Yue\]
 pub const VND_DVB_NOTIF_INIT_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.dvb.notif-init+xml",
+    essence: "application/vnd.dvb.notif-init+xml",
+    slash: 11,
 };
 
 /// `application/vnd.dvb.pfr`
 ///
 /// Reference: \[Peter\_Siebert\]; \[Michael\_Lagally\]
 pub const VND_DVB_PFR: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.dvb.pfr",
+    essence: "application/vnd.dvb.pfr",
+    slash: 11,
 };
 
 /// `application/vnd.dvb.service`
 ///
 /// Reference: \[Peter\_Siebert\]; \[Michael\_Lagally\]
 pub const VND_DVB_SERVICE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.dvb.service",
+    essence: "application/vnd.dvb.service",
+    slash: 11,
 };
 
 /// `application/vnd.dxr`
 ///
 /// Reference: \[Michael\_Duffy\]
 pub const VND_DXR: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.dxr",
+    essence: "application/vnd.dxr",
+    slash: 11,
 };
 
 /// `application/vnd.dynageo`
 ///
 /// Reference: \[Roland\_Mechling\]
 pub const VND_DYNAGEO: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.dynageo",
+    essence: "application/vnd.dynageo",
+    slash: 11,
 };
 
 /// `application/vnd.dzr`
 ///
 /// Reference: \[Carl\_Anderson\]
 pub const VND_DZR: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.dzr",
+    essence: "application/vnd.dzr",
+    slash: 11,
 };
 
 /// `application/vnd.easykaraoke.cdgdownload`
 ///
 /// Reference: \[Iain\_Downs\]
 pub const VND_EASYKARAOKE_CDGDOWNLOAD: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.easykaraoke.cdgdownload",
+    essence: "application/vnd.easykaraoke.cdgdownload",
+    slash: 11,
 };
 
 /// `application/vnd.ecip.rlp`
 ///
 /// Reference: \[Wei\_Tang\]
 pub const VND_ECIP_RLP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ecip.rlp",
+    essence: "application/vnd.ecip.rlp",
+    slash: 11,
 };
 
 /// `application/vnd.edulith.edux+json`
@@ -7150,680 +7150,680 @@ pub const VND_ECIP_RLP: Mime = Mime {
 ///
 /// Reference: \[IESG (original contact/change controller removed by request)\]
 pub const VND_EDULITH_EDUX_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.edulith.edux+json",
+    essence: "application/vnd.edulith.edux+json",
+    slash: 11,
 };
 
 /// `application/vnd.ecdis-update`
 ///
 /// Reference: \[Gert\_Buettgenbach\]
 pub const VND_ECDIS_UPDATE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ecdis-update",
+    essence: "application/vnd.ecdis-update",
+    slash: 11,
 };
 
 /// `application/vnd.eclipse.ditto+json`
 ///
 /// Reference: \[Eclipse\_Ditto\_developers\]
 pub const VND_ECLIPSE_DITTO_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.eclipse.ditto+json",
+    essence: "application/vnd.eclipse.ditto+json",
+    slash: 11,
 };
 
 /// `application/vnd.ecowin.chart`
 ///
 /// Reference: \[Thomas\_Olsson\]
 pub const VND_ECOWIN_CHART: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ecowin.chart",
+    essence: "application/vnd.ecowin.chart",
+    slash: 11,
 };
 
 /// `application/vnd.ecowin.filerequest`
 ///
 /// Reference: \[Thomas\_Olsson\]
 pub const VND_ECOWIN_FILEREQUEST: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ecowin.filerequest",
+    essence: "application/vnd.ecowin.filerequest",
+    slash: 11,
 };
 
 /// `application/vnd.ecowin.fileupdate`
 ///
 /// Reference: \[Thomas\_Olsson\]
 pub const VND_ECOWIN_FILEUPDATE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ecowin.fileupdate",
+    essence: "application/vnd.ecowin.fileupdate",
+    slash: 11,
 };
 
 /// `application/vnd.ecowin.series`
 ///
 /// Reference: \[Thomas\_Olsson\]
 pub const VND_ECOWIN_SERIES: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ecowin.series",
+    essence: "application/vnd.ecowin.series",
+    slash: 11,
 };
 
 /// `application/vnd.ecowin.seriesrequest`
 ///
 /// Reference: \[Thomas\_Olsson\]
 pub const VND_ECOWIN_SERIESREQUEST: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ecowin.seriesrequest",
+    essence: "application/vnd.ecowin.seriesrequest",
+    slash: 11,
 };
 
 /// `application/vnd.ecowin.seriesupdate`
 ///
 /// Reference: \[Thomas\_Olsson\]
 pub const VND_ECOWIN_SERIESUPDATE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ecowin.seriesupdate",
+    essence: "application/vnd.ecowin.seriesupdate",
+    slash: 11,
 };
 
 /// `application/vnd.efi.img`
 ///
 /// Reference: \[UEFI\_Forum\]; \[Fu\_Siyuan\]
 pub const VND_EFI_IMG: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.efi.img",
+    essence: "application/vnd.efi.img",
+    slash: 11,
 };
 
 /// `application/vnd.efi.iso`
 ///
 /// Reference: \[UEFI\_Forum\]; \[Fu\_Siyuan\]
 pub const VND_EFI_ISO: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.efi.iso",
+    essence: "application/vnd.efi.iso",
+    slash: 11,
 };
 
 /// `application/vnd.eln+zip`
 ///
 /// Reference: \[Nicolas\_CARPI\]
 pub const VND_ELN_ZIP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.eln+zip",
+    essence: "application/vnd.eln+zip",
+    slash: 11,
 };
 
 /// `application/vnd.emclient.accessrequest+xml`
 ///
 /// Reference: \[Filip\_Navara\]
 pub const VND_EMCLIENT_ACCESSREQUEST_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.emclient.accessrequest+xml",
+    essence: "application/vnd.emclient.accessrequest+xml",
+    slash: 11,
 };
 
 /// `application/vnd.emilia.authorization-evidence-challenge+json`
 ///
 /// Reference: \[Iman\_Schrock\]
 pub const VND_EMILIA_AUTHORIZATION_EVIDENCE_CHALLENGE_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.emilia.authorization-evidence-challenge+json",
+    essence: "application/vnd.emilia.authorization-evidence-challenge+json",
+    slash: 11,
 };
 
 /// `application/vnd.emirian.blueprint`
 ///
 /// Reference: \[Archiplexus\_Architects\_LLC\]
 pub const VND_EMIRIAN_BLUEPRINT: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.emirian.blueprint",
+    essence: "application/vnd.emirian.blueprint",
+    slash: 11,
 };
 
 /// `application/vnd.enliven`
 ///
 /// Reference: \[Paul\_Santinelli\_Jr.\]
 pub const VND_ENLIVEN: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.enliven",
+    essence: "application/vnd.enliven",
+    slash: 11,
 };
 
 /// `application/vnd.enphase.envoy`
 ///
 /// Reference: \[Chris\_Eich\]
 pub const VND_ENPHASE_ENVOY: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.enphase.envoy",
+    essence: "application/vnd.enphase.envoy",
+    slash: 11,
 };
 
 /// `application/vnd.eprints.data+xml`
 ///
 /// Reference: \[Tim\_Brody\]
 pub const VND_EPRINTS_DATA_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.eprints.data+xml",
+    essence: "application/vnd.eprints.data+xml",
+    slash: 11,
 };
 
 /// `application/vnd.epson.esf`
 ///
 /// Reference: \[Shoji\_Hoshina\]
 pub const VND_EPSON_ESF: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.epson.esf",
+    essence: "application/vnd.epson.esf",
+    slash: 11,
 };
 
 /// `application/vnd.epson.msf`
 ///
 /// Reference: \[Shoji\_Hoshina\]
 pub const VND_EPSON_MSF: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.epson.msf",
+    essence: "application/vnd.epson.msf",
+    slash: 11,
 };
 
 /// `application/vnd.epson.quickanime`
 ///
 /// Reference: \[Yu\_Gu\]
 pub const VND_EPSON_QUICKANIME: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.epson.quickanime",
+    essence: "application/vnd.epson.quickanime",
+    slash: 11,
 };
 
 /// `application/vnd.epson.salt`
 ///
 /// Reference: \[Yasuhito\_Nagatomo\]
 pub const VND_EPSON_SALT: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.epson.salt",
+    essence: "application/vnd.epson.salt",
+    slash: 11,
 };
 
 /// `application/vnd.epson.ssf`
 ///
 /// Reference: \[Shoji\_Hoshina\]
 pub const VND_EPSON_SSF: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.epson.ssf",
+    essence: "application/vnd.epson.ssf",
+    slash: 11,
 };
 
 /// `application/vnd.ericsson.quickcall`
 ///
 /// Reference: \[Paul\_Tidwell\]
 pub const VND_ERICSSON_QUICKCALL: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ericsson.quickcall",
+    essence: "application/vnd.ericsson.quickcall",
+    slash: 11,
 };
 
 /// `application/vnd.erofs`
 ///
 /// Reference: \[Xiang\_Gao\]
 pub const VND_EROFS: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.erofs",
+    essence: "application/vnd.erofs",
+    slash: 11,
 };
 
 /// `application/vnd.espass-espass+zip`
 ///
 /// Reference: \[Marcus\_Ligi\_Büschleb\]
 pub const VND_ESPASS_ESPASS_ZIP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.espass-espass+zip",
+    essence: "application/vnd.espass-espass+zip",
+    slash: 11,
 };
 
 /// `application/vnd.eszigno3+xml`
 ///
 /// Reference: \[Szilveszter\_Tóth\]
 pub const VND_ESZIGNO3_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.eszigno3+xml",
+    essence: "application/vnd.eszigno3+xml",
+    slash: 11,
 };
 
 /// `application/vnd.etsi.aoc+xml`
 ///
 /// Reference: \[Shicheng\_Hu\]
 pub const VND_ETSI_AOC_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.etsi.aoc+xml",
+    essence: "application/vnd.etsi.aoc+xml",
+    slash: 11,
 };
 
 /// `application/vnd.etsi.asic-s+zip`
 ///
 /// Reference: \[Miguel\_Angel\_Reina\_Ortega\]
 pub const VND_ETSI_ASIC_S_ZIP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.etsi.asic-s+zip",
+    essence: "application/vnd.etsi.asic-s+zip",
+    slash: 11,
 };
 
 /// `application/vnd.etsi.asic-e+zip`
 ///
 /// Reference: \[Miguel\_Angel\_Reina\_Ortega\]
 pub const VND_ETSI_ASIC_E_ZIP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.etsi.asic-e+zip",
+    essence: "application/vnd.etsi.asic-e+zip",
+    slash: 11,
 };
 
 /// `application/vnd.etsi.cug+xml`
 ///
 /// Reference: \[Shicheng\_Hu\]
 pub const VND_ETSI_CUG_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.etsi.cug+xml",
+    essence: "application/vnd.etsi.cug+xml",
+    slash: 11,
 };
 
 /// `application/vnd.etsi.iptvcommand+xml`
 ///
 /// Reference: \[Shicheng\_Hu\]
 pub const VND_ETSI_IPTVCOMMAND_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.etsi.iptvcommand+xml",
+    essence: "application/vnd.etsi.iptvcommand+xml",
+    slash: 11,
 };
 
 /// `application/vnd.etsi.iptvdiscovery+xml`
 ///
 /// Reference: \[Shicheng\_Hu\]
 pub const VND_ETSI_IPTVDISCOVERY_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.etsi.iptvdiscovery+xml",
+    essence: "application/vnd.etsi.iptvdiscovery+xml",
+    slash: 11,
 };
 
 /// `application/vnd.etsi.iptvprofile+xml`
 ///
 /// Reference: \[Shicheng\_Hu\]
 pub const VND_ETSI_IPTVPROFILE_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.etsi.iptvprofile+xml",
+    essence: "application/vnd.etsi.iptvprofile+xml",
+    slash: 11,
 };
 
 /// `application/vnd.etsi.iptvsad-bc+xml`
 ///
 /// Reference: \[Shicheng\_Hu\]
 pub const VND_ETSI_IPTVSAD_BC_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.etsi.iptvsad-bc+xml",
+    essence: "application/vnd.etsi.iptvsad-bc+xml",
+    slash: 11,
 };
 
 /// `application/vnd.etsi.iptvsad-cod+xml`
 ///
 /// Reference: \[Shicheng\_Hu\]
 pub const VND_ETSI_IPTVSAD_COD_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.etsi.iptvsad-cod+xml",
+    essence: "application/vnd.etsi.iptvsad-cod+xml",
+    slash: 11,
 };
 
 /// `application/vnd.etsi.iptvsad-npvr+xml`
 ///
 /// Reference: \[Shicheng\_Hu\]
 pub const VND_ETSI_IPTVSAD_NPVR_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.etsi.iptvsad-npvr+xml",
+    essence: "application/vnd.etsi.iptvsad-npvr+xml",
+    slash: 11,
 };
 
 /// `application/vnd.etsi.iptvservice+xml`
 ///
 /// Reference: \[Miguel\_Angel\_Reina\_Ortega\]
 pub const VND_ETSI_IPTVSERVICE_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.etsi.iptvservice+xml",
+    essence: "application/vnd.etsi.iptvservice+xml",
+    slash: 11,
 };
 
 /// `application/vnd.etsi.iptvsync+xml`
 ///
 /// Reference: \[Miguel\_Angel\_Reina\_Ortega\]
 pub const VND_ETSI_IPTVSYNC_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.etsi.iptvsync+xml",
+    essence: "application/vnd.etsi.iptvsync+xml",
+    slash: 11,
 };
 
 /// `application/vnd.etsi.iptvueprofile+xml`
 ///
 /// Reference: \[Shicheng\_Hu\]
 pub const VND_ETSI_IPTVUEPROFILE_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.etsi.iptvueprofile+xml",
+    essence: "application/vnd.etsi.iptvueprofile+xml",
+    slash: 11,
 };
 
 /// `application/vnd.etsi.mcid+xml`
 ///
 /// Reference: \[Shicheng\_Hu\]
 pub const VND_ETSI_MCID_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.etsi.mcid+xml",
+    essence: "application/vnd.etsi.mcid+xml",
+    slash: 11,
 };
 
 /// `application/vnd.etsi.mheg5`
 ///
 /// Reference: \[Miguel\_Angel\_Reina\_Ortega\]; \[Ian\_Medland\]
 pub const VND_ETSI_MHEG5: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.etsi.mheg5",
+    essence: "application/vnd.etsi.mheg5",
+    slash: 11,
 };
 
 /// `application/vnd.etsi.overload-control-policy-dataset+xml`
 ///
 /// Reference: \[Miguel\_Angel\_Reina\_Ortega\]
 pub const VND_ETSI_OVERLOAD_CONTROL_POLICY_DATASET_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.etsi.overload-control-policy-dataset+xml",
+    essence: "application/vnd.etsi.overload-control-policy-dataset+xml",
+    slash: 11,
 };
 
 /// `application/vnd.etsi.pstn+xml`
 ///
 /// Reference: \[Jiwan\_Han\]; \[Thomas\_Belling\]
 pub const VND_ETSI_PSTN_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.etsi.pstn+xml",
+    essence: "application/vnd.etsi.pstn+xml",
+    slash: 11,
 };
 
 /// `application/vnd.etsi.sci+xml`
 ///
 /// Reference: \[Shicheng\_Hu\]
 pub const VND_ETSI_SCI_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.etsi.sci+xml",
+    essence: "application/vnd.etsi.sci+xml",
+    slash: 11,
 };
 
 /// `application/vnd.etsi.simservs+xml`
 ///
 /// Reference: \[Shicheng\_Hu\]
 pub const VND_ETSI_SIMSERVS_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.etsi.simservs+xml",
+    essence: "application/vnd.etsi.simservs+xml",
+    slash: 11,
 };
 
 /// `application/vnd.etsi.timestamp-token`
 ///
 /// Reference: \[Miguel\_Angel\_Reina\_Ortega\]
 pub const VND_ETSI_TIMESTAMP_TOKEN: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.etsi.timestamp-token",
+    essence: "application/vnd.etsi.timestamp-token",
+    slash: 11,
 };
 
 /// `application/vnd.etsi.tsl+xml`
 ///
 /// Reference: \[Shicheng\_Hu\]
 pub const VND_ETSI_TSL_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.etsi.tsl+xml",
+    essence: "application/vnd.etsi.tsl+xml",
+    slash: 11,
 };
 
 /// `application/vnd.etsi.tsl.der`
 ///
 /// Reference: \[Shicheng\_Hu\]
 pub const VND_ETSI_TSL_DER: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.etsi.tsl.der",
+    essence: "application/vnd.etsi.tsl.der",
+    slash: 11,
 };
 
 /// `application/vnd.eu.kasparian.car+json`
 ///
 /// Reference: \[Hervé\_Kasparian\]
 pub const VND_EU_KASPARIAN_CAR_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.eu.kasparian.car+json",
+    essence: "application/vnd.eu.kasparian.car+json",
+    slash: 11,
 };
 
 /// `application/vnd.eudora.data`
 ///
 /// Reference: \[Pete\_Resnick\]
 pub const VND_EUDORA_DATA: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.eudora.data",
+    essence: "application/vnd.eudora.data",
+    slash: 11,
 };
 
 /// `application/vnd.evdelion.utlagg+json`
 ///
 /// Reference: \[Mattias\_Johansson\]
 pub const VND_EVDELION_UTLAGG_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.evdelion.utlagg+json",
+    essence: "application/vnd.evdelion.utlagg+json",
+    slash: 11,
 };
 
 /// `application/vnd.evolv.ecig.profile`
 ///
 /// Reference: \[James\_Bellinger\]
 pub const VND_EVOLV_ECIG_PROFILE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.evolv.ecig.profile",
+    essence: "application/vnd.evolv.ecig.profile",
+    slash: 11,
 };
 
 /// `application/vnd.evolv.ecig.settings`
 ///
 /// Reference: \[James\_Bellinger\]
 pub const VND_EVOLV_ECIG_SETTINGS: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.evolv.ecig.settings",
+    essence: "application/vnd.evolv.ecig.settings",
+    slash: 11,
 };
 
 /// `application/vnd.evolv.ecig.theme`
 ///
 /// Reference: \[James\_Bellinger\]
 pub const VND_EVOLV_ECIG_THEME: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.evolv.ecig.theme",
+    essence: "application/vnd.evolv.ecig.theme",
+    slash: 11,
 };
 
 /// `application/vnd.excelano.slipcase+zip`
 ///
 /// Reference: \[David\_M.\_Anderson\]
 pub const VND_EXCELANO_SLIPCASE_ZIP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.excelano.slipcase+zip",
+    essence: "application/vnd.excelano.slipcase+zip",
+    slash: 11,
 };
 
 /// `application/vnd.exstream-empower+zip`
 ///
 /// Reference: \[Bill\_Kidwell\]
 pub const VND_EXSTREAM_EMPOWER_ZIP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.exstream-empower+zip",
+    essence: "application/vnd.exstream-empower+zip",
+    slash: 11,
 };
 
 /// `application/vnd.exstream-package`
 ///
 /// Reference: \[Bill\_Kidwell\]
 pub const VND_EXSTREAM_PACKAGE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.exstream-package",
+    essence: "application/vnd.exstream-package",
+    slash: 11,
 };
 
 /// `application/vnd.ezpix-album`
 ///
 /// Reference: \[ElectronicZombieCorp\]
 pub const VND_EZPIX_ALBUM: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ezpix-album",
+    essence: "application/vnd.ezpix-album",
+    slash: 11,
 };
 
 /// `application/vnd.ezpix-package`
 ///
 /// Reference: \[ElectronicZombieCorp\]
 pub const VND_EZPIX_PACKAGE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ezpix-package",
+    essence: "application/vnd.ezpix-package",
+    slash: 11,
 };
 
 /// `application/vnd.f-secure.mobile`
 ///
 /// Reference: \[Samu\_Sarivaara\]
 pub const VND_F_SECURE_MOBILE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.f-secure.mobile",
+    essence: "application/vnd.f-secure.mobile",
+    slash: 11,
 };
 
 /// `application/vnd.fabylon.book`
 ///
 /// Reference: \[MHH\_Benders\]
 pub const VND_FABYLON_BOOK: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.fabylon.book",
+    essence: "application/vnd.fabylon.book",
+    slash: 11,
 };
 
 /// `application/vnd.faf+yaml`
 ///
 /// Reference: \[James\_Wolfe\]
 pub const VND_FAF_YAML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.faf+yaml",
+    essence: "application/vnd.faf+yaml",
+    slash: 11,
 };
 
 /// `application/vnd.fafa+yaml`
 ///
 /// Reference: \[James\_Wolfe\]
 pub const VND_FAFA_YAML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.fafa+yaml",
+    essence: "application/vnd.fafa+yaml",
+    slash: 11,
 };
 
 /// `application/vnd.fafm+yaml`
 ///
 /// Reference: \[James\_Wolfe\]
 pub const VND_FAFM_YAML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.fafm+yaml",
+    essence: "application/vnd.fafm+yaml",
+    slash: 11,
 };
 
 /// `application/vnd.fastcopy-disk-image`
 ///
 /// Reference: \[Thomas\_Huth\]
 pub const VND_FASTCOPY_DISK_IMAGE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.fastcopy-disk-image",
+    essence: "application/vnd.fastcopy-disk-image",
+    slash: 11,
 };
 
 /// `application/vnd.familysearch.gedcom+zip`
 ///
 /// Reference: \[Gordon\_Clarke\]
 pub const VND_FAMILYSEARCH_GEDCOM_ZIP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.familysearch.gedcom+zip",
+    essence: "application/vnd.familysearch.gedcom+zip",
+    slash: 11,
 };
 
 /// `application/vnd.fdsn.mseed`
 ///
 /// Reference: \[International\_FDSN\]
 pub const VND_FDSN_MSEED: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.fdsn.mseed",
+    essence: "application/vnd.fdsn.mseed",
+    slash: 11,
 };
 
 /// `application/vnd.fdsn.seed`
 ///
 /// Reference: \[Chad\_Trabant\]
 pub const VND_FDSN_SEED: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.fdsn.seed",
+    essence: "application/vnd.fdsn.seed",
+    slash: 11,
 };
 
 /// `application/vnd.fdsn.stationxml+xml`
 ///
 /// Reference: \[International\_FDSN\]
 pub const VND_FDSN_STATIONXML_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.fdsn.stationxml+xml",
+    essence: "application/vnd.fdsn.stationxml+xml",
+    slash: 11,
 };
 
 /// `application/vnd.ffsns`
 ///
 /// Reference: \[Holstage\]
 pub const VND_FFSNS: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ffsns",
+    essence: "application/vnd.ffsns",
+    slash: 11,
 };
 
 /// `application/vnd.fgb`
 ///
 /// Reference: \[Björn\_Harrtell\]
 pub const VND_FGB: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.fgb",
+    essence: "application/vnd.fgb",
+    slash: 11,
 };
 
 /// `application/vnd.ficlab.flb+zip`
 ///
 /// Reference: \[Steve\_Gilberd\]
 pub const VND_FICLAB_FLB_ZIP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ficlab.flb+zip",
+    essence: "application/vnd.ficlab.flb+zip",
+    slash: 11,
 };
 
 /// `application/vnd.fiduswriter.book+zip`
 ///
 /// Reference: \[Johannes\_Wilm\]
 pub const VND_FIDUSWRITER_BOOK_ZIP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.fiduswriter.book+zip",
+    essence: "application/vnd.fiduswriter.book+zip",
+    slash: 11,
 };
 
 /// `application/vnd.fiduswriter.template+zip`
 ///
 /// Reference: \[Johannes\_Wilm\]
 pub const VND_FIDUSWRITER_TEMPLATE_ZIP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.fiduswriter.template+zip",
+    essence: "application/vnd.fiduswriter.template+zip",
+    slash: 11,
 };
 
 /// `application/vnd.fiduswriter+zip`
 ///
 /// Reference: \[Johannes\_Wilm\]
 pub const VND_FIDUSWRITER_ZIP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.fiduswriter+zip",
+    essence: "application/vnd.fiduswriter+zip",
+    slash: 11,
 };
 
 /// `application/vnd.filmit.zfc`
 ///
 /// Reference: \[Harms\_Moeller\]
 pub const VND_FILMIT_ZFC: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.filmit.zfc",
+    essence: "application/vnd.filmit.zfc",
+    slash: 11,
 };
 
 /// `application/vnd.fints`
 ///
 /// Reference: \[Ingo\_Hammann\]
 pub const VND_FINTS: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.fints",
+    essence: "application/vnd.fints",
+    slash: 11,
 };
 
 /// `application/vnd.firemonkeys.cloudcell`
 ///
 /// Reference: \[Alex\_Dubov\]
 pub const VND_FIREMONKEYS_CLOUDCELL: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.firemonkeys.cloudcell",
+    essence: "application/vnd.firemonkeys.cloudcell",
+    slash: 11,
 };
 
 /// `application/vnd.FloGraphIt`
 ///
 /// Reference: \[Dick\_Floersch\]
 pub const VND_FLOGRAPHIT: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.FloGraphIt",
+    essence: "application/vnd.FloGraphIt",
+    slash: 11,
 };
 
 /// `application/vnd.fluxtime.clip`
 ///
 /// Reference: \[Marc\_Winter\]
 pub const VND_FLUXTIME_CLIP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.fluxtime.clip",
+    essence: "application/vnd.fluxtime.clip",
+    slash: 11,
 };
 
 /// `application/vnd.font-fontforge-sfd`
 ///
 /// Reference: \[George\_Williams\]
 pub const VND_FONT_FONTFORGE_SFD: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.font-fontforge-sfd",
+    essence: "application/vnd.font-fontforge-sfd",
+    slash: 11,
 };
 
 /// `application/vnd.foritech.container`
 ///
 /// Reference: \[Hristofor\_Lydmilov\_Hristov\]
 pub const VND_FORITECH_CONTAINER: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.foritech.container",
+    essence: "application/vnd.foritech.container",
+    slash: 11,
 };
 
 /// `application/vnd.framemaker`
 ///
 /// Reference: \[Mike\_Wexler\]
 pub const VND_FRAMEMAKER: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.framemaker",
+    essence: "application/vnd.framemaker",
+    slash: 11,
 };
 
 /// `application/vnd.freelog.comic`
 ///
 /// Reference: \[Liu\_Qiancen\]
 pub const VND_FREELOG_COMIC: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.freelog.comic",
+    essence: "application/vnd.freelog.comic",
+    slash: 11,
 };
 
 /// `application/vnd.frogans.fnc`
@@ -7832,8 +7832,8 @@ pub const VND_FREELOG_COMIC: Mime = Mime {
 ///
 /// Reference: \[OP3FT\]; \[Alexis\_Tamas\]
 pub const VND_FROGANS_FNC: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.frogans.fnc",
+    essence: "application/vnd.frogans.fnc",
+    slash: 11,
 };
 
 /// `application/vnd.frogans.ltf`
@@ -7842,272 +7842,272 @@ pub const VND_FROGANS_FNC: Mime = Mime {
 ///
 /// Reference: \[OP3FT\]; \[Alexis\_Tamas\]
 pub const VND_FROGANS_LTF: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.frogans.ltf",
+    essence: "application/vnd.frogans.ltf",
+    slash: 11,
 };
 
 /// `application/vnd.fsc.weblaunch`
 ///
 /// Reference: \[Derek\_Smith\]
 pub const VND_FSC_WEBLAUNCH: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.fsc.weblaunch",
+    essence: "application/vnd.fsc.weblaunch",
+    slash: 11,
 };
 
 /// `application/vnd.fujifilm.fb.docuworks`
 ///
 /// Reference: \[Kazuya\_Iimura\]
 pub const VND_FUJIFILM_FB_DOCUWORKS: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.fujifilm.fb.docuworks",
+    essence: "application/vnd.fujifilm.fb.docuworks",
+    slash: 11,
 };
 
 /// `application/vnd.fujifilm.fb.docuworks.binder`
 ///
 /// Reference: \[Kazuya\_Iimura\]
 pub const VND_FUJIFILM_FB_DOCUWORKS_BINDER: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.fujifilm.fb.docuworks.binder",
+    essence: "application/vnd.fujifilm.fb.docuworks.binder",
+    slash: 11,
 };
 
 /// `application/vnd.fujifilm.fb.docuworks.container`
 ///
 /// Reference: \[Kazuya\_Iimura\]
 pub const VND_FUJIFILM_FB_DOCUWORKS_CONTAINER: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.fujifilm.fb.docuworks.container",
+    essence: "application/vnd.fujifilm.fb.docuworks.container",
+    slash: 11,
 };
 
 /// `application/vnd.fujifilm.fb.jfi+xml`
 ///
 /// Reference: \[Keitaro\_Ishida\]
 pub const VND_FUJIFILM_FB_JFI_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.fujifilm.fb.jfi+xml",
+    essence: "application/vnd.fujifilm.fb.jfi+xml",
+    slash: 11,
 };
 
 /// `application/vnd.fujitsu.oasys`
 ///
 /// Reference: \[Nobukazu\_Togashi\]
 pub const VND_FUJITSU_OASYS: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.fujitsu.oasys",
+    essence: "application/vnd.fujitsu.oasys",
+    slash: 11,
 };
 
 /// `application/vnd.fujitsu.oasys2`
 ///
 /// Reference: \[Nobukazu\_Togashi\]
 pub const VND_FUJITSU_OASYS2: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.fujitsu.oasys2",
+    essence: "application/vnd.fujitsu.oasys2",
+    slash: 11,
 };
 
 /// `application/vnd.fujitsu.oasys3`
 ///
 /// Reference: \[Seiji\_Okudaira\]
 pub const VND_FUJITSU_OASYS3: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.fujitsu.oasys3",
+    essence: "application/vnd.fujitsu.oasys3",
+    slash: 11,
 };
 
 /// `application/vnd.fujitsu.oasysgp`
 ///
 /// Reference: \[Masahiko\_Sugimoto\]
 pub const VND_FUJITSU_OASYSGP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.fujitsu.oasysgp",
+    essence: "application/vnd.fujitsu.oasysgp",
+    slash: 11,
 };
 
 /// `application/vnd.fujitsu.oasysprs`
 ///
 /// Reference: \[Masumi\_Ogita\]
 pub const VND_FUJITSU_OASYSPRS: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.fujitsu.oasysprs",
+    essence: "application/vnd.fujitsu.oasysprs",
+    slash: 11,
 };
 
 /// `application/vnd.fujixerox.ART4`
 ///
 /// Reference: \[Fumio\_Tanabe\]
 pub const VND_FUJIXEROX_ART4: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.fujixerox.ART4",
+    essence: "application/vnd.fujixerox.ART4",
+    slash: 11,
 };
 
 /// `application/vnd.fujixerox.ART-EX`
 ///
 /// Reference: \[Fumio\_Tanabe\]
 pub const VND_FUJIXEROX_ART_EX: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.fujixerox.ART-EX",
+    essence: "application/vnd.fujixerox.ART-EX",
+    slash: 11,
 };
 
 /// `application/vnd.fujixerox.ddd`
 ///
 /// Reference: \[Masanori\_Onda\]
 pub const VND_FUJIXEROX_DDD: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.fujixerox.ddd",
+    essence: "application/vnd.fujixerox.ddd",
+    slash: 11,
 };
 
 /// `application/vnd.fujixerox.docuworks`
 ///
 /// Reference: \[Takatomo\_Wakibayashi\]
 pub const VND_FUJIXEROX_DOCUWORKS: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.fujixerox.docuworks",
+    essence: "application/vnd.fujixerox.docuworks",
+    slash: 11,
 };
 
 /// `application/vnd.fujixerox.docuworks.binder`
 ///
 /// Reference: \[Takashi\_Matsumoto\]
 pub const VND_FUJIXEROX_DOCUWORKS_BINDER: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.fujixerox.docuworks.binder",
+    essence: "application/vnd.fujixerox.docuworks.binder",
+    slash: 11,
 };
 
 /// `application/vnd.fujixerox.docuworks.container`
 ///
 /// Reference: \[Kiyoshi\_Tashiro\]
 pub const VND_FUJIXEROX_DOCUWORKS_CONTAINER: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.fujixerox.docuworks.container",
+    essence: "application/vnd.fujixerox.docuworks.container",
+    slash: 11,
 };
 
 /// `application/vnd.fujixerox.HBPL`
 ///
 /// Reference: \[Fumio\_Tanabe\]
 pub const VND_FUJIXEROX_HBPL: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.fujixerox.HBPL",
+    essence: "application/vnd.fujixerox.HBPL",
+    slash: 11,
 };
 
 /// `application/vnd.fut-misnet`
 ///
 /// Reference: \[Jann\_Pruulman\]
 pub const VND_FUT_MISNET: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.fut-misnet",
+    essence: "application/vnd.fut-misnet",
+    slash: 11,
 };
 
 /// `application/vnd.futoin+cbor`
 ///
 /// Reference: \[Andrey\_Galkin\]
 pub const VND_FUTOIN_CBOR: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.futoin+cbor",
+    essence: "application/vnd.futoin+cbor",
+    slash: 11,
 };
 
 /// `application/vnd.futoin+json`
 ///
 /// Reference: \[Andrey\_Galkin\]
 pub const VND_FUTOIN_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.futoin+json",
+    essence: "application/vnd.futoin+json",
+    slash: 11,
 };
 
 /// `application/vnd.fuzzysheet`
 ///
 /// Reference: \[Simon\_Birtwistle\]
 pub const VND_FUZZYSHEET: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.fuzzysheet",
+    essence: "application/vnd.fuzzysheet",
+    slash: 11,
 };
 
 /// `application/vnd.g3pix.g3fc`
 ///
 /// Reference: \[Lucas\_Guimarães\]
 pub const VND_G3PIX_G3FC: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.g3pix.g3fc",
+    essence: "application/vnd.g3pix.g3fc",
+    slash: 11,
 };
 
 /// `application/vnd.ga4gh.passport+jwt`
 ///
 /// Reference: \[GA4GH\_Secretariat\]
 pub const VND_GA4GH_PASSPORT_JWT: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ga4gh.passport+jwt",
+    essence: "application/vnd.ga4gh.passport+jwt",
+    slash: 11,
 };
 
 /// `application/vnd.genomatix.tuxedo`
 ///
 /// Reference: \[Torben\_Frey\]
 pub const VND_GENOMATIX_TUXEDO: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.genomatix.tuxedo",
+    essence: "application/vnd.genomatix.tuxedo",
+    slash: 11,
 };
 
 /// `application/vnd.genozip`
 ///
 /// Reference: \[Divon\_Lan\]
 pub const VND_GENOZIP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.genozip",
+    essence: "application/vnd.genozip",
+    slash: 11,
 };
 
 /// `application/vnd.gentics.grd+json`
 ///
 /// Reference: \[Philipp\_Gortan\]
 pub const VND_GENTICS_GRD_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.gentics.grd+json",
+    essence: "application/vnd.gentics.grd+json",
+    slash: 11,
 };
 
 /// `application/vnd.gentoo.catmetadata+xml`
 ///
 /// Reference: \[Michał\_Górny\]
 pub const VND_GENTOO_CATMETADATA_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.gentoo.catmetadata+xml",
+    essence: "application/vnd.gentoo.catmetadata+xml",
+    slash: 11,
 };
 
 /// `application/vnd.gentoo.ebuild`
 ///
 /// Reference: \[Michał\_Górny\]
 pub const VND_GENTOO_EBUILD: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.gentoo.ebuild",
+    essence: "application/vnd.gentoo.ebuild",
+    slash: 11,
 };
 
 /// `application/vnd.gentoo.eclass`
 ///
 /// Reference: \[Michał\_Górny\]
 pub const VND_GENTOO_ECLASS: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.gentoo.eclass",
+    essence: "application/vnd.gentoo.eclass",
+    slash: 11,
 };
 
 /// `application/vnd.gentoo.gpkg`
 ///
 /// Reference: \[Michał\_Górny\]
 pub const VND_GENTOO_GPKG: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.gentoo.gpkg",
+    essence: "application/vnd.gentoo.gpkg",
+    slash: 11,
 };
 
 /// `application/vnd.gentoo.manifest`
 ///
 /// Reference: \[Michał\_Górny\]
 pub const VND_GENTOO_MANIFEST: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.gentoo.manifest",
+    essence: "application/vnd.gentoo.manifest",
+    slash: 11,
 };
 
 /// `application/vnd.gentoo.xpak`
 ///
 /// Reference: \[Gentoo\_Portage\_Project\]
 pub const VND_GENTOO_XPAK: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.gentoo.xpak",
+    essence: "application/vnd.gentoo.xpak",
+    slash: 11,
 };
 
 /// `application/vnd.gentoo.pkgmetadata+xml`
 ///
 /// Reference: \[Michał\_Górny\]
 pub const VND_GENTOO_PKGMETADATA_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.gentoo.pkgmetadata+xml",
+    essence: "application/vnd.gentoo.pkgmetadata+xml",
+    slash: 11,
 };
 
 /// `application/vnd.geo+json`
@@ -8116,8 +8116,8 @@ pub const VND_GENTOO_PKGMETADATA_XML: Mime = Mime {
 ///
 /// Reference: \[Sean\_Gillies\]
 pub const VND_GEO_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.geo+json",
+    essence: "application/vnd.geo+json",
+    slash: 11,
 };
 
 /// `application/vnd.geocube+xml`
@@ -8126,104 +8126,104 @@ pub const VND_GEO_JSON: Mime = Mime {
 ///
 /// Reference: \[Francois\_Pirsch\]
 pub const VND_GEOCUBE_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.geocube+xml",
+    essence: "application/vnd.geocube+xml",
+    slash: 11,
 };
 
 /// `application/vnd.geogebra.file`
 ///
 /// Reference: \[GeoGebra\]; \[Yves\_Kreis\]
 pub const VND_GEOGEBRA_FILE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.geogebra.file",
+    essence: "application/vnd.geogebra.file",
+    slash: 11,
 };
 
 /// `application/vnd.geogebra.pinboard`
 ///
 /// Reference: \[GeoGebra\]; \[Michael\_Borcherds\]
 pub const VND_GEOGEBRA_PINBOARD: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.geogebra.pinboard",
+    essence: "application/vnd.geogebra.pinboard",
+    slash: 11,
 };
 
 /// `application/vnd.geogebra.slides`
 ///
 /// Reference: \[GeoGebra\]; \[Michael\_Borcherds\]; \[Markus\_Hohenwarter\]
 pub const VND_GEOGEBRA_SLIDES: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.geogebra.slides",
+    essence: "application/vnd.geogebra.slides",
+    slash: 11,
 };
 
 /// `application/vnd.geogebra.tool`
 ///
 /// Reference: \[GeoGebra\]; \[Yves\_Kreis\]
 pub const VND_GEOGEBRA_TOOL: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.geogebra.tool",
+    essence: "application/vnd.geogebra.tool",
+    slash: 11,
 };
 
 /// `application/vnd.geometry-explorer`
 ///
 /// Reference: \[Michael\_Hvidsten\]
 pub const VND_GEOMETRY_EXPLORER: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.geometry-explorer",
+    essence: "application/vnd.geometry-explorer",
+    slash: 11,
 };
 
 /// `application/vnd.geonext`
 ///
 /// Reference: \[Matthias\_Ehmann\]
 pub const VND_GEONEXT: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.geonext",
+    essence: "application/vnd.geonext",
+    slash: 11,
 };
 
 /// `application/vnd.geoplan`
 ///
 /// Reference: \[Christian\_Mercat\]
 pub const VND_GEOPLAN: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.geoplan",
+    essence: "application/vnd.geoplan",
+    slash: 11,
 };
 
 /// `application/vnd.geospace`
 ///
 /// Reference: \[Christian\_Mercat\]
 pub const VND_GEOSPACE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.geospace",
+    essence: "application/vnd.geospace",
+    slash: 11,
 };
 
 /// `application/vnd.geovirtuallis.geov+zip`
 ///
 /// Reference: \[Lyes\_Mokraoui\]
 pub const VND_GEOVIRTUALLIS_GEOV_ZIP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.geovirtuallis.geov+zip",
+    essence: "application/vnd.geovirtuallis.geov+zip",
+    slash: 11,
 };
 
 /// `application/vnd.gerber`
 ///
 /// Reference: \[Thomas\_Weyn\]
 pub const VND_GERBER: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.gerber",
+    essence: "application/vnd.gerber",
+    slash: 11,
 };
 
 /// `application/vnd.globalplatform.card-content-mgt`
 ///
 /// Reference: \[Gil\_Bernabeu\]
 pub const VND_GLOBALPLATFORM_CARD_CONTENT_MGT: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.globalplatform.card-content-mgt",
+    essence: "application/vnd.globalplatform.card-content-mgt",
+    slash: 11,
 };
 
 /// `application/vnd.globalplatform.card-content-mgt-response`
 ///
 /// Reference: \[Gil\_Bernabeu\]
 pub const VND_GLOBALPLATFORM_CARD_CONTENT_MGT_RESPONSE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.globalplatform.card-content-mgt-response",
+    essence: "application/vnd.globalplatform.card-content-mgt-response",
+    slash: 11,
 };
 
 /// `application/vnd.gmx`
@@ -8232,72 +8232,72 @@ pub const VND_GLOBALPLATFORM_CARD_CONTENT_MGT_RESPONSE: Mime = Mime {
 ///
 /// Reference: \[Christian\_V.\_Sciberras\]
 pub const VND_GMX: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.gmx",
+    essence: "application/vnd.gmx",
+    slash: 11,
 };
 
 /// `application/vnd.gnu.taler.exchange+json`
 ///
 /// Reference: \[Christian\_Grothoff\]
 pub const VND_GNU_TALER_EXCHANGE_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.gnu.taler.exchange+json",
+    essence: "application/vnd.gnu.taler.exchange+json",
+    slash: 11,
 };
 
 /// `application/vnd.gnu.taler.merchant+json`
 ///
 /// Reference: \[Christian\_Grothoff\]
 pub const VND_GNU_TALER_MERCHANT_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.gnu.taler.merchant+json",
+    essence: "application/vnd.gnu.taler.merchant+json",
+    slash: 11,
 };
 
 /// `application/vnd.godot.project.binary`
 ///
 /// Reference: \[Godot\_Foundation\]
 pub const VND_GODOT_PROJECT_BINARY: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.godot.project.binary",
+    essence: "application/vnd.godot.project.binary",
+    slash: 11,
 };
 
 /// `application/vnd.godot.project.text`
 ///
 /// Reference: \[Godot\_Foundation\]
 pub const VND_GODOT_PROJECT_TEXT: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.godot.project.text",
+    essence: "application/vnd.godot.project.text",
+    slash: 11,
 };
 
 /// `application/vnd.godot.resource.binary`
 ///
 /// Reference: \[Godot\_Foundation\]
 pub const VND_GODOT_RESOURCE_BINARY: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.godot.resource.binary",
+    essence: "application/vnd.godot.resource.binary",
+    slash: 11,
 };
 
 /// `application/vnd.godot.resource.text`
 ///
 /// Reference: \[Godot\_Foundation\]
 pub const VND_GODOT_RESOURCE_TEXT: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.godot.resource.text",
+    essence: "application/vnd.godot.resource.text",
+    slash: 11,
 };
 
 /// `application/vnd.google-earth.kml+xml`
 ///
 /// Reference: \[Michael\_Ashbridge\]
 pub const VND_GOOGLE_EARTH_KML_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.google-earth.kml+xml",
+    essence: "application/vnd.google-earth.kml+xml",
+    slash: 11,
 };
 
 /// `application/vnd.google-earth.kmz`
 ///
 /// Reference: \[Michael\_Ashbridge\]
 pub const VND_GOOGLE_EARTH_KMZ: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.google-earth.kmz",
+    essence: "application/vnd.google-earth.kmz",
+    slash: 11,
 };
 
 /// `application/vnd.gov.sk.e-form+xml`
@@ -8306,304 +8306,304 @@ pub const VND_GOOGLE_EARTH_KMZ: Mime = Mime {
 ///
 /// Reference: \[Stefan\_Szilva\]
 pub const VND_GOV_SK_E_FORM_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.gov.sk.e-form+xml",
+    essence: "application/vnd.gov.sk.e-form+xml",
+    slash: 11,
 };
 
 /// `application/vnd.gov.sk.e-form+zip`
 ///
 /// Reference: \[Stefan\_Szilva\]
 pub const VND_GOV_SK_E_FORM_ZIP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.gov.sk.e-form+zip",
+    essence: "application/vnd.gov.sk.e-form+zip",
+    slash: 11,
 };
 
 /// `application/vnd.gov.sk.xmldatacontainer+xml`
 ///
 /// Reference: \[Stefan\_Szilva\]
 pub const VND_GOV_SK_XMLDATACONTAINER_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.gov.sk.xmldatacontainer+xml",
+    essence: "application/vnd.gov.sk.xmldatacontainer+xml",
+    slash: 11,
 };
 
 /// `application/vnd.gp3`
 ///
 /// Reference: \[Robert\_Clausing\]
 pub const VND_GP3: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.gp3",
+    essence: "application/vnd.gp3",
+    slash: 11,
 };
 
 /// `application/vnd.gpxsee.map+xml`
 ///
 /// Reference: \[Martin\_Tůma\]
 pub const VND_GPXSEE_MAP_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.gpxsee.map+xml",
+    essence: "application/vnd.gpxsee.map+xml",
+    slash: 11,
 };
 
 /// `application/vnd.grafeq`
 ///
 /// Reference: \[Jeff\_Tupper\]
 pub const VND_GRAFEQ: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.grafeq",
+    essence: "application/vnd.grafeq",
+    slash: 11,
 };
 
 /// `application/vnd.gridmp`
 ///
 /// Reference: \[Jeff\_Lawson\]
 pub const VND_GRIDMP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.gridmp",
+    essence: "application/vnd.gridmp",
+    slash: 11,
 };
 
 /// `application/vnd.groove-account`
 ///
 /// Reference: \[Todd\_Joseph\]
 pub const VND_GROOVE_ACCOUNT: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.groove-account",
+    essence: "application/vnd.groove-account",
+    slash: 11,
 };
 
 /// `application/vnd.groove-help`
 ///
 /// Reference: \[Todd\_Joseph\]
 pub const VND_GROOVE_HELP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.groove-help",
+    essence: "application/vnd.groove-help",
+    slash: 11,
 };
 
 /// `application/vnd.groove-identity-message`
 ///
 /// Reference: \[Todd\_Joseph\]
 pub const VND_GROOVE_IDENTITY_MESSAGE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.groove-identity-message",
+    essence: "application/vnd.groove-identity-message",
+    slash: 11,
 };
 
 /// `application/vnd.groove-injector`
 ///
 /// Reference: \[Todd\_Joseph\]
 pub const VND_GROOVE_INJECTOR: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.groove-injector",
+    essence: "application/vnd.groove-injector",
+    slash: 11,
 };
 
 /// `application/vnd.groove-tool-message`
 ///
 /// Reference: \[Todd\_Joseph\]
 pub const VND_GROOVE_TOOL_MESSAGE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.groove-tool-message",
+    essence: "application/vnd.groove-tool-message",
+    slash: 11,
 };
 
 /// `application/vnd.groove-tool-template`
 ///
 /// Reference: \[Todd\_Joseph\]
 pub const VND_GROOVE_TOOL_TEMPLATE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.groove-tool-template",
+    essence: "application/vnd.groove-tool-template",
+    slash: 11,
 };
 
 /// `application/vnd.groove-vcard`
 ///
 /// Reference: \[Todd\_Joseph\]
 pub const VND_GROOVE_VCARD: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.groove-vcard",
+    essence: "application/vnd.groove-vcard",
+    slash: 11,
 };
 
 /// `application/vnd.hal+json`
 ///
 /// Reference: \[Mike\_Kelly\]
 pub const VND_HAL_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.hal+json",
+    essence: "application/vnd.hal+json",
+    slash: 11,
 };
 
 /// `application/vnd.hal+xml`
 ///
 /// Reference: \[Mike\_Kelly\]
 pub const VND_HAL_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.hal+xml",
+    essence: "application/vnd.hal+xml",
+    slash: 11,
 };
 
 /// `application/vnd.HandHeld-Entertainment+xml`
 ///
 /// Reference: \[Eric\_Hamilton\]
 pub const VND_HANDHELD_ENTERTAINMENT_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.HandHeld-Entertainment+xml",
+    essence: "application/vnd.HandHeld-Entertainment+xml",
+    slash: 11,
 };
 
 /// `application/vnd.hbci`
 ///
 /// Reference: \[Ingo\_Hammann\]
 pub const VND_HBCI: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.hbci",
+    essence: "application/vnd.hbci",
+    slash: 11,
 };
 
 /// `application/vnd.hc+json`
 ///
 /// Reference: \[Jan\_Schütze\]
 pub const VND_HC_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.hc+json",
+    essence: "application/vnd.hc+json",
+    slash: 11,
 };
 
 /// `application/vnd.hcl-bireports`
 ///
 /// Reference: \[Doug\_R.\_Serres\]
 pub const VND_HCL_BIREPORTS: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.hcl-bireports",
+    essence: "application/vnd.hcl-bireports",
+    slash: 11,
 };
 
 /// `application/vnd.hdfgroup.hdf4`
 ///
 /// Reference: \[HDF\_Group\]
 pub const VND_HDFGROUP_HDF4: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.hdfgroup.hdf4",
+    essence: "application/vnd.hdfgroup.hdf4",
+    slash: 11,
 };
 
 /// `application/vnd.hdfgroup.hdf5`
 ///
 /// Reference: \[HDF\_Group\]
 pub const VND_HDFGROUP_HDF5: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.hdfgroup.hdf5",
+    essence: "application/vnd.hdfgroup.hdf5",
+    slash: 11,
 };
 
 /// `application/vnd.hdt`
 ///
 /// Reference: \[Javier\_D.\_Fernández\]
 pub const VND_HDT: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.hdt",
+    essence: "application/vnd.hdt",
+    slash: 11,
 };
 
 /// `application/vnd.heroku+json`
 ///
 /// Reference: \[Wesley\_Beary\]
 pub const VND_HEROKU_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.heroku+json",
+    essence: "application/vnd.heroku+json",
+    slash: 11,
 };
 
 /// `application/vnd.hhe.lesson-player`
 ///
 /// Reference: \[Randy\_Jones\]
 pub const VND_HHE_LESSON_PLAYER: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.hhe.lesson-player",
+    essence: "application/vnd.hhe.lesson-player",
+    slash: 11,
 };
 
 /// `application/vnd.hp-HPGL`
 ///
 /// Reference: \[Bob\_Pentecost\]
 pub const VND_HP_HPGL: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.hp-HPGL",
+    essence: "application/vnd.hp-HPGL",
+    slash: 11,
 };
 
 /// `application/vnd.hp-hpid`
 ///
 /// Reference: \[Aloke\_Gupta\]
 pub const VND_HP_HPID: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.hp-hpid",
+    essence: "application/vnd.hp-hpid",
+    slash: 11,
 };
 
 /// `application/vnd.hp-hps`
 ///
 /// Reference: \[Steve\_Aubrey\]
 pub const VND_HP_HPS: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.hp-hps",
+    essence: "application/vnd.hp-hps",
+    slash: 11,
 };
 
 /// `application/vnd.hp-jlyt`
 ///
 /// Reference: \[Amir\_Gaash\]
 pub const VND_HP_JLYT: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.hp-jlyt",
+    essence: "application/vnd.hp-jlyt",
+    slash: 11,
 };
 
 /// `application/vnd.hp-PCL`
 ///
 /// Reference: \[Bob\_Pentecost\]
 pub const VND_HP_PCL: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.hp-PCL",
+    essence: "application/vnd.hp-PCL",
+    slash: 11,
 };
 
 /// `application/vnd.hp-PCLXL`
 ///
 /// Reference: \[Bob\_Pentecost\]
 pub const VND_HP_PCLXL: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.hp-PCLXL",
+    essence: "application/vnd.hp-PCLXL",
+    slash: 11,
 };
 
 /// `application/vnd.hsl`
 ///
 /// Reference: \[Heungsub\_Lee\]
 pub const VND_HSL: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.hsl",
+    essence: "application/vnd.hsl",
+    slash: 11,
 };
 
 /// `application/vnd.httphone`
 ///
 /// Reference: \[Franck\_Lefevre\]
 pub const VND_HTTPHONE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.httphone",
+    essence: "application/vnd.httphone",
+    slash: 11,
 };
 
 /// `application/vnd.hydrostatix.sof-data`
 ///
 /// Reference: \[Allen\_Gillam\]
 pub const VND_HYDROSTATIX_SOF_DATA: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.hydrostatix.sof-data",
+    essence: "application/vnd.hydrostatix.sof-data",
+    slash: 11,
 };
 
 /// `application/vnd.hyper-item+json`
 ///
 /// Reference: \[Mario\_Demuth\]
 pub const VND_HYPER_ITEM_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.hyper-item+json",
+    essence: "application/vnd.hyper-item+json",
+    slash: 11,
 };
 
 /// `application/vnd.hyper+json`
 ///
 /// Reference: \[Irakli\_Nadareishvili\]
 pub const VND_HYPER_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.hyper+json",
+    essence: "application/vnd.hyper+json",
+    slash: 11,
 };
 
 /// `application/vnd.hyperdrive+json`
 ///
 /// Reference: \[Daniel\_Sims\]
 pub const VND_HYPERDRIVE_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.hyperdrive+json",
+    essence: "application/vnd.hyperdrive+json",
+    slash: 11,
 };
 
 /// `application/vnd.hzn-3d-crossword`
 ///
 /// Reference: \[James\_Minnis\]
 pub const VND_HZN_3D_CROSSWORD: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.hzn-3d-crossword",
+    essence: "application/vnd.hzn-3d-crossword",
+    slash: 11,
 };
 
 /// `application/vnd.ibm.afplinedata`
@@ -8612,24 +8612,24 @@ pub const VND_HZN_3D_CROSSWORD: Mime = Mime {
 ///
 /// Reference: \[Roger\_Buis\]
 pub const VND_IBM_AFPLINEDATA: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ibm.afplinedata",
+    essence: "application/vnd.ibm.afplinedata",
+    slash: 11,
 };
 
 /// `application/vnd.ibm.electronic-media`
 ///
 /// Reference: \[Bruce\_Tantlinger\]
 pub const VND_IBM_ELECTRONIC_MEDIA: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ibm.electronic-media",
+    essence: "application/vnd.ibm.electronic-media",
+    slash: 11,
 };
 
 /// `application/vnd.ibm.MiniPay`
 ///
 /// Reference: \[Amir\_Herzberg\]
 pub const VND_IBM_MINIPAY: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ibm.MiniPay",
+    essence: "application/vnd.ibm.MiniPay",
+    slash: 11,
 };
 
 /// `application/vnd.ibm.modcap`
@@ -8638,192 +8638,192 @@ pub const VND_IBM_MINIPAY: Mime = Mime {
 ///
 /// Reference: \[Reinhard\_Hohensee\]
 pub const VND_IBM_MODCAP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ibm.modcap",
+    essence: "application/vnd.ibm.modcap",
+    slash: 11,
 };
 
 /// `application/vnd.ibm.rights-management`
 ///
 /// Reference: \[Bruce\_Tantlinger\]
 pub const VND_IBM_RIGHTS_MANAGEMENT: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ibm.rights-management",
+    essence: "application/vnd.ibm.rights-management",
+    slash: 11,
 };
 
 /// `application/vnd.ibm.secure-container`
 ///
 /// Reference: \[Bruce\_Tantlinger\]
 pub const VND_IBM_SECURE_CONTAINER: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ibm.secure-container",
+    essence: "application/vnd.ibm.secure-container",
+    slash: 11,
 };
 
 /// `application/vnd.ibus+json`
 ///
 /// Reference: \[Boris\_Opalic\]
 pub const VND_IBUS_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ibus+json",
+    essence: "application/vnd.ibus+json",
+    slash: 11,
 };
 
 /// `application/vnd.iccprofile`
 ///
 /// Reference: \[Phil\_Green\]
 pub const VND_ICCPROFILE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.iccprofile",
+    essence: "application/vnd.iccprofile",
+    slash: 11,
 };
 
 /// `application/vnd.idop+zip`
 ///
 /// Reference: \[Kacper\_Gościniak\]
 pub const VND_IDOP_ZIP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.idop+zip",
+    essence: "application/vnd.idop+zip",
+    slash: 11,
 };
 
 /// `application/vnd.ieee.1905`
 ///
 /// Reference: \[Purva\_R\_Rajkotia\]
 pub const VND_IEEE_1905: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ieee.1905",
+    essence: "application/vnd.ieee.1905",
+    slash: 11,
 };
 
 /// `application/vnd.igloader`
 ///
 /// Reference: \[Tim\_Fisher\]
 pub const VND_IGLOADER: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.igloader",
+    essence: "application/vnd.igloader",
+    slash: 11,
 };
 
 /// `application/vnd.imagemeter.folder+zip`
 ///
 /// Reference: \[Dirk\_Farin\]
 pub const VND_IMAGEMETER_FOLDER_ZIP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.imagemeter.folder+zip",
+    essence: "application/vnd.imagemeter.folder+zip",
+    slash: 11,
 };
 
 /// `application/vnd.imagemeter.image+zip`
 ///
 /// Reference: \[Dirk\_Farin\]
 pub const VND_IMAGEMETER_IMAGE_ZIP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.imagemeter.image+zip",
+    essence: "application/vnd.imagemeter.image+zip",
+    slash: 11,
 };
 
 /// `application/vnd.immervision-ivp`
 ///
 /// Reference: \[Mathieu\_Villegas\]
 pub const VND_IMMERVISION_IVP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.immervision-ivp",
+    essence: "application/vnd.immervision-ivp",
+    slash: 11,
 };
 
 /// `application/vnd.immervision-ivu`
 ///
 /// Reference: \[Mathieu\_Villegas\]
 pub const VND_IMMERVISION_IVU: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.immervision-ivu",
+    essence: "application/vnd.immervision-ivu",
+    slash: 11,
 };
 
 /// `application/vnd.ims.imsccv1p1`
 ///
 /// Reference: \[Lisa\_Mattson\]
 pub const VND_IMS_IMSCCV1P1: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ims.imsccv1p1",
+    essence: "application/vnd.ims.imsccv1p1",
+    slash: 11,
 };
 
 /// `application/vnd.ims.imsccv1p2`
 ///
 /// Reference: \[Lisa\_Mattson\]
 pub const VND_IMS_IMSCCV1P2: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ims.imsccv1p2",
+    essence: "application/vnd.ims.imsccv1p2",
+    slash: 11,
 };
 
 /// `application/vnd.ims.imsccv1p3`
 ///
 /// Reference: \[Lisa\_Mattson\]
 pub const VND_IMS_IMSCCV1P3: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ims.imsccv1p3",
+    essence: "application/vnd.ims.imsccv1p3",
+    slash: 11,
 };
 
 /// `application/vnd.ims.lis.v2.result+json`
 ///
 /// Reference: \[Lisa\_Mattson\]
 pub const VND_IMS_LIS_V2_RESULT_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ims.lis.v2.result+json",
+    essence: "application/vnd.ims.lis.v2.result+json",
+    slash: 11,
 };
 
 /// `application/vnd.ims.lti.v2.toolconsumerprofile+json`
 ///
 /// Reference: \[Lisa\_Mattson\]
 pub const VND_IMS_LTI_V2_TOOLCONSUMERPROFILE_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ims.lti.v2.toolconsumerprofile+json",
+    essence: "application/vnd.ims.lti.v2.toolconsumerprofile+json",
+    slash: 11,
 };
 
 /// `application/vnd.ims.lti.v2.toolproxy.id+json`
 ///
 /// Reference: \[Lisa\_Mattson\]
 pub const VND_IMS_LTI_V2_TOOLPROXY_ID_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ims.lti.v2.toolproxy.id+json",
+    essence: "application/vnd.ims.lti.v2.toolproxy.id+json",
+    slash: 11,
 };
 
 /// `application/vnd.ims.lti.v2.toolproxy+json`
 ///
 /// Reference: \[Lisa\_Mattson\]
 pub const VND_IMS_LTI_V2_TOOLPROXY_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ims.lti.v2.toolproxy+json",
+    essence: "application/vnd.ims.lti.v2.toolproxy+json",
+    slash: 11,
 };
 
 /// `application/vnd.ims.lti.v2.toolsettings+json`
 ///
 /// Reference: \[Lisa\_Mattson\]
 pub const VND_IMS_LTI_V2_TOOLSETTINGS_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ims.lti.v2.toolsettings+json",
+    essence: "application/vnd.ims.lti.v2.toolsettings+json",
+    slash: 11,
 };
 
 /// `application/vnd.ims.lti.v2.toolsettings.simple+json`
 ///
 /// Reference: \[Lisa\_Mattson\]
 pub const VND_IMS_LTI_V2_TOOLSETTINGS_SIMPLE_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ims.lti.v2.toolsettings.simple+json",
+    essence: "application/vnd.ims.lti.v2.toolsettings.simple+json",
+    slash: 11,
 };
 
 /// `application/vnd.informedcontrol.rms+xml`
 ///
 /// Reference: \[Mark\_Wahl\]
 pub const VND_INFORMEDCONTROL_RMS_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.informedcontrol.rms+xml",
+    essence: "application/vnd.informedcontrol.rms+xml",
+    slash: 11,
 };
 
 /// `application/vnd.infotech.project`
 ///
 /// Reference: \[Charles\_Engelke\]
 pub const VND_INFOTECH_PROJECT: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.infotech.project",
+    essence: "application/vnd.infotech.project",
+    slash: 11,
 };
 
 /// `application/vnd.infotech.project+xml`
 ///
 /// Reference: \[Charles\_Engelke\]
 pub const VND_INFOTECH_PROJECT_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.infotech.project+xml",
+    essence: "application/vnd.infotech.project+xml",
+    slash: 11,
 };
 
 /// `application/vnd.informix-visionary`
@@ -8832,1728 +8832,1728 @@ pub const VND_INFOTECH_PROJECT_XML: Mime = Mime {
 ///
 /// Reference: \[Christopher\_Gales\]
 pub const VND_INFORMIX_VISIONARY: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.informix-visionary",
+    essence: "application/vnd.informix-visionary",
+    slash: 11,
 };
 
 /// `application/vnd.innopath.wamp.notification`
 ///
 /// Reference: \[Takanori\_Sudo\]
 pub const VND_INNOPATH_WAMP_NOTIFICATION: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.innopath.wamp.notification",
+    essence: "application/vnd.innopath.wamp.notification",
+    slash: 11,
 };
 
 /// `application/vnd.insors.igm`
 ///
 /// Reference: \[Jon\_Swanson\]
 pub const VND_INSORS_IGM: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.insors.igm",
+    essence: "application/vnd.insors.igm",
+    slash: 11,
 };
 
 /// `application/vnd.intercon.formnet`
 ///
 /// Reference: \[Tom\_Gurak\]
 pub const VND_INTERCON_FORMNET: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.intercon.formnet",
+    essence: "application/vnd.intercon.formnet",
+    slash: 11,
 };
 
 /// `application/vnd.intergeo`
 ///
 /// Reference: \[Yves\_Kreis\_2\]
 pub const VND_INTERGEO: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.intergeo",
+    essence: "application/vnd.intergeo",
+    slash: 11,
 };
 
 /// `application/vnd.intertrust.digibox`
 ///
 /// Reference: \[Luke\_Tomasello\]
 pub const VND_INTERTRUST_DIGIBOX: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.intertrust.digibox",
+    essence: "application/vnd.intertrust.digibox",
+    slash: 11,
 };
 
 /// `application/vnd.intertrust.nncp`
 ///
 /// Reference: \[Luke\_Tomasello\]
 pub const VND_INTERTRUST_NNCP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.intertrust.nncp",
+    essence: "application/vnd.intertrust.nncp",
+    slash: 11,
 };
 
 /// `application/vnd.intu.qbo`
 ///
 /// Reference: \[Greg\_Scratchley\]
 pub const VND_INTU_QBO: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.intu.qbo",
+    essence: "application/vnd.intu.qbo",
+    slash: 11,
 };
 
 /// `application/vnd.intu.qfx`
 ///
 /// Reference: \[Greg\_Scratchley\]
 pub const VND_INTU_QFX: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.intu.qfx",
+    essence: "application/vnd.intu.qfx",
+    slash: 11,
 };
 
 /// `application/vnd.ipfs.ipns-record`
 ///
 /// Reference: \[Marcin\_Rataj\]
 pub const VND_IPFS_IPNS_RECORD: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ipfs.ipns-record",
+    essence: "application/vnd.ipfs.ipns-record",
+    slash: 11,
 };
 
 /// `application/vnd.ipld.car`
 ///
 /// Reference: \[Marcin\_Rataj\]
 pub const VND_IPLD_CAR: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ipld.car",
+    essence: "application/vnd.ipld.car",
+    slash: 11,
 };
 
 /// `application/vnd.ipld.dag-cbor`
 ///
 /// Reference: \[Marcin\_Rataj\]
 pub const VND_IPLD_DAG_CBOR: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ipld.dag-cbor",
+    essence: "application/vnd.ipld.dag-cbor",
+    slash: 11,
 };
 
 /// `application/vnd.ipld.dag-json`
 ///
 /// Reference: \[Marcin\_Rataj\]
 pub const VND_IPLD_DAG_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ipld.dag-json",
+    essence: "application/vnd.ipld.dag-json",
+    slash: 11,
 };
 
 /// `application/vnd.ipld.raw`
 ///
 /// Reference: \[Marcin\_Rataj\]
 pub const VND_IPLD_RAW: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ipld.raw",
+    essence: "application/vnd.ipld.raw",
+    slash: 11,
 };
 
 /// `application/vnd.iptc.g2.catalogitem+xml`
 ///
 /// Reference: \[Michael\_Steidl\]
 pub const VND_IPTC_G2_CATALOGITEM_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.iptc.g2.catalogitem+xml",
+    essence: "application/vnd.iptc.g2.catalogitem+xml",
+    slash: 11,
 };
 
 /// `application/vnd.iptc.g2.conceptitem+xml`
 ///
 /// Reference: \[Michael\_Steidl\]
 pub const VND_IPTC_G2_CONCEPTITEM_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.iptc.g2.conceptitem+xml",
+    essence: "application/vnd.iptc.g2.conceptitem+xml",
+    slash: 11,
 };
 
 /// `application/vnd.iptc.g2.knowledgeitem+xml`
 ///
 /// Reference: \[Michael\_Steidl\]
 pub const VND_IPTC_G2_KNOWLEDGEITEM_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.iptc.g2.knowledgeitem+xml",
+    essence: "application/vnd.iptc.g2.knowledgeitem+xml",
+    slash: 11,
 };
 
 /// `application/vnd.iptc.g2.newsitem+xml`
 ///
 /// Reference: \[Michael\_Steidl\]
 pub const VND_IPTC_G2_NEWSITEM_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.iptc.g2.newsitem+xml",
+    essence: "application/vnd.iptc.g2.newsitem+xml",
+    slash: 11,
 };
 
 /// `application/vnd.iptc.g2.newsmessage+xml`
 ///
 /// Reference: \[Michael\_Steidl\]
 pub const VND_IPTC_G2_NEWSMESSAGE_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.iptc.g2.newsmessage+xml",
+    essence: "application/vnd.iptc.g2.newsmessage+xml",
+    slash: 11,
 };
 
 /// `application/vnd.iptc.g2.packageitem+xml`
 ///
 /// Reference: \[Michael\_Steidl\]
 pub const VND_IPTC_G2_PACKAGEITEM_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.iptc.g2.packageitem+xml",
+    essence: "application/vnd.iptc.g2.packageitem+xml",
+    slash: 11,
 };
 
 /// `application/vnd.iptc.g2.planningitem+xml`
 ///
 /// Reference: \[Michael\_Steidl\]
 pub const VND_IPTC_G2_PLANNINGITEM_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.iptc.g2.planningitem+xml",
+    essence: "application/vnd.iptc.g2.planningitem+xml",
+    slash: 11,
 };
 
 /// `application/vnd.ipunplugged.rcprofile`
 ///
 /// Reference: \[Per\_Ersson\]
 pub const VND_IPUNPLUGGED_RCPROFILE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ipunplugged.rcprofile",
+    essence: "application/vnd.ipunplugged.rcprofile",
+    slash: 11,
 };
 
 /// `application/vnd.irepository.package+xml`
 ///
 /// Reference: \[Martin\_Knowles\]
 pub const VND_IREPOSITORY_PACKAGE_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.irepository.package+xml",
+    essence: "application/vnd.irepository.package+xml",
+    slash: 11,
 };
 
 /// `application/vnd.is-xpr`
 ///
 /// Reference: \[Satish\_Navarajan\]
 pub const VND_IS_XPR: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.is-xpr",
+    essence: "application/vnd.is-xpr",
+    slash: 11,
 };
 
 /// `application/vnd.isac.fcs`
 ///
 /// Reference: \[Ryan\_Brinkman\]
 pub const VND_ISAC_FCS: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.isac.fcs",
+    essence: "application/vnd.isac.fcs",
+    slash: 11,
 };
 
 /// `application/vnd.jam`
 ///
 /// Reference: \[Brijesh\_Kumar\]
 pub const VND_JAM: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.jam",
+    essence: "application/vnd.jam",
+    slash: 11,
 };
 
 /// `application/vnd.iso11783-10+zip`
 ///
 /// Reference: \[Frank\_Wiebeler\]
 pub const VND_ISO11783_10_ZIP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.iso11783-10+zip",
+    essence: "application/vnd.iso11783-10+zip",
+    slash: 11,
 };
 
 /// `application/vnd.japannet-directory-service`
 ///
 /// Reference: \[Kiyofusa\_Fujii\]
 pub const VND_JAPANNET_DIRECTORY_SERVICE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.japannet-directory-service",
+    essence: "application/vnd.japannet-directory-service",
+    slash: 11,
 };
 
 /// `application/vnd.japannet-jpnstore-wakeup`
 ///
 /// Reference: \[Jun\_Yoshitake\]
 pub const VND_JAPANNET_JPNSTORE_WAKEUP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.japannet-jpnstore-wakeup",
+    essence: "application/vnd.japannet-jpnstore-wakeup",
+    slash: 11,
 };
 
 /// `application/vnd.japannet-payment-wakeup`
 ///
 /// Reference: \[Kiyofusa\_Fujii\]
 pub const VND_JAPANNET_PAYMENT_WAKEUP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.japannet-payment-wakeup",
+    essence: "application/vnd.japannet-payment-wakeup",
+    slash: 11,
 };
 
 /// `application/vnd.japannet-registration`
 ///
 /// Reference: \[Jun\_Yoshitake\]
 pub const VND_JAPANNET_REGISTRATION: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.japannet-registration",
+    essence: "application/vnd.japannet-registration",
+    slash: 11,
 };
 
 /// `application/vnd.japannet-registration-wakeup`
 ///
 /// Reference: \[Kiyofusa\_Fujii\]
 pub const VND_JAPANNET_REGISTRATION_WAKEUP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.japannet-registration-wakeup",
+    essence: "application/vnd.japannet-registration-wakeup",
+    slash: 11,
 };
 
 /// `application/vnd.japannet-setstore-wakeup`
 ///
 /// Reference: \[Jun\_Yoshitake\]
 pub const VND_JAPANNET_SETSTORE_WAKEUP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.japannet-setstore-wakeup",
+    essence: "application/vnd.japannet-setstore-wakeup",
+    slash: 11,
 };
 
 /// `application/vnd.japannet-verification`
 ///
 /// Reference: \[Jun\_Yoshitake\]
 pub const VND_JAPANNET_VERIFICATION: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.japannet-verification",
+    essence: "application/vnd.japannet-verification",
+    slash: 11,
 };
 
 /// `application/vnd.japannet-verification-wakeup`
 ///
 /// Reference: \[Kiyofusa\_Fujii\]
 pub const VND_JAPANNET_VERIFICATION_WAKEUP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.japannet-verification-wakeup",
+    essence: "application/vnd.japannet-verification-wakeup",
+    slash: 11,
 };
 
 /// `application/vnd.jcp.javame.midlet-rms`
 ///
 /// Reference: \[Mikhail\_Gorshenev\]
 pub const VND_JCP_JAVAME_MIDLET_RMS: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.jcp.javame.midlet-rms",
+    essence: "application/vnd.jcp.javame.midlet-rms",
+    slash: 11,
 };
 
 /// `application/vnd.jisp`
 ///
 /// Reference: \[Sebastiaan\_Deckers\]
 pub const VND_JISP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.jisp",
+    essence: "application/vnd.jisp",
+    slash: 11,
 };
 
 /// `application/vnd.joost.joda-archive`
 ///
 /// Reference: \[Joost\]
 pub const VND_JOOST_JODA_ARCHIVE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.joost.joda-archive",
+    essence: "application/vnd.joost.joda-archive",
+    slash: 11,
 };
 
 /// `application/vnd.jsk.isdn-ngn`
 ///
 /// Reference: \[Yokoyama\_Kiyonobu\]
 pub const VND_JSK_ISDN_NGN: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.jsk.isdn-ngn",
+    essence: "application/vnd.jsk.isdn-ngn",
+    slash: 11,
 };
 
 /// `application/vnd.jupiter.jdx+json`
 ///
 /// Reference: \[Fernando\_Daniel\_Garcia\]
 pub const VND_JUPITER_JDX_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.jupiter.jdx+json",
+    essence: "application/vnd.jupiter.jdx+json",
+    slash: 11,
 };
 
 /// `application/vnd.jupyter`
 ///
 /// Reference: \[Jupyter\_Team\]
 pub const VND_JUPYTER: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.jupyter",
+    essence: "application/vnd.jupyter",
+    slash: 11,
 };
 
 /// `application/vnd.kahootz`
 ///
 /// Reference: \[Tim\_Macdonald\]
 pub const VND_KAHOOTZ: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.kahootz",
+    essence: "application/vnd.kahootz",
+    slash: 11,
 };
 
 /// `application/vnd.kde.karbon`
 ///
 /// Reference: \[David\_Faure\]
 pub const VND_KDE_KARBON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.kde.karbon",
+    essence: "application/vnd.kde.karbon",
+    slash: 11,
 };
 
 /// `application/vnd.kde.kchart`
 ///
 /// Reference: \[David\_Faure\]
 pub const VND_KDE_KCHART: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.kde.kchart",
+    essence: "application/vnd.kde.kchart",
+    slash: 11,
 };
 
 /// `application/vnd.kde.kformula`
 ///
 /// Reference: \[David\_Faure\]
 pub const VND_KDE_KFORMULA: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.kde.kformula",
+    essence: "application/vnd.kde.kformula",
+    slash: 11,
 };
 
 /// `application/vnd.kde.kivio`
 ///
 /// Reference: \[David\_Faure\]
 pub const VND_KDE_KIVIO: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.kde.kivio",
+    essence: "application/vnd.kde.kivio",
+    slash: 11,
 };
 
 /// `application/vnd.kde.kontour`
 ///
 /// Reference: \[David\_Faure\]
 pub const VND_KDE_KONTOUR: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.kde.kontour",
+    essence: "application/vnd.kde.kontour",
+    slash: 11,
 };
 
 /// `application/vnd.kde.kpresenter`
 ///
 /// Reference: \[David\_Faure\]
 pub const VND_KDE_KPRESENTER: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.kde.kpresenter",
+    essence: "application/vnd.kde.kpresenter",
+    slash: 11,
 };
 
 /// `application/vnd.kde.kspread`
 ///
 /// Reference: \[David\_Faure\]
 pub const VND_KDE_KSPREAD: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.kde.kspread",
+    essence: "application/vnd.kde.kspread",
+    slash: 11,
 };
 
 /// `application/vnd.kde.kword`
 ///
 /// Reference: \[David\_Faure\]
 pub const VND_KDE_KWORD: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.kde.kword",
+    essence: "application/vnd.kde.kword",
+    slash: 11,
 };
 
 /// `application/vnd.kdl`
 ///
 /// Reference: \[Katerina\_Zoé\_Marchán\_Salvá\]
 pub const VND_KDL: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.kdl",
+    essence: "application/vnd.kdl",
+    slash: 11,
 };
 
 /// `application/vnd.kenameaapp`
 ///
 /// Reference: \[Dirk\_DiGiorgio-Haag\]
 pub const VND_KENAMEAAPP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.kenameaapp",
+    essence: "application/vnd.kenameaapp",
+    slash: 11,
 };
 
 /// `application/vnd.keyman.kmp+zip`
 ///
 /// Reference: \[Marc\_Durdin\]
 pub const VND_KEYMAN_KMP_ZIP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.keyman.kmp+zip",
+    essence: "application/vnd.keyman.kmp+zip",
+    slash: 11,
 };
 
 /// `application/vnd.keyman.kmx`
 ///
 /// Reference: \[Marc\_Durdin\]
 pub const VND_KEYMAN_KMX: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.keyman.kmx",
+    essence: "application/vnd.keyman.kmx",
+    slash: 11,
 };
 
 /// `application/vnd.kidspiration`
 ///
 /// Reference: \[Jack\_Bennett\]
 pub const VND_KIDSPIRATION: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.kidspiration",
+    essence: "application/vnd.kidspiration",
+    slash: 11,
 };
 
 /// `application/vnd.Kinar`
 ///
 /// Reference: \[Hemant\_Thakkar\]
 pub const VND_KINAR: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.Kinar",
+    essence: "application/vnd.Kinar",
+    slash: 11,
 };
 
 /// `application/vnd.klypix+zip`
 ///
 /// Reference: \[Abdullah\_Jamal\_Aldahshan\]
 pub const VND_KLYPIX_ZIP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.klypix+zip",
+    essence: "application/vnd.klypix+zip",
+    slash: 11,
 };
 
 /// `application/vnd.koan`
 ///
 /// Reference: \[Pete\_Cole\]
 pub const VND_KOAN: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.koan",
+    essence: "application/vnd.koan",
+    slash: 11,
 };
 
 /// `application/vnd.kodak-descriptor`
 ///
 /// Reference: \[Michael\_J.\_Donahue\]
 pub const VND_KODAK_DESCRIPTOR: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.kodak-descriptor",
+    essence: "application/vnd.kodak-descriptor",
+    slash: 11,
 };
 
 /// `application/vnd.krypteon.krpt`
 ///
 /// Reference: \[Paul\_N.\_Richer\]
 pub const VND_KRYPTEON_KRPT: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.krypteon.krpt",
+    essence: "application/vnd.krypteon.krpt",
+    slash: 11,
 };
 
 /// `application/vnd.las`
 ///
 /// Reference: \[NCGIS\]; \[Bryan\_Blank\]
 pub const VND_LAS: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.las",
+    essence: "application/vnd.las",
+    slash: 11,
 };
 
 /// `application/vnd.las.las+json`
 ///
 /// Reference: \[Rob\_Bailey\]
 pub const VND_LAS_LAS_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.las.las+json",
+    essence: "application/vnd.las.las+json",
+    slash: 11,
 };
 
 /// `application/vnd.las.las+xml`
 ///
 /// Reference: \[Rob\_Bailey\]
 pub const VND_LAS_LAS_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.las.las+xml",
+    essence: "application/vnd.las.las+xml",
+    slash: 11,
 };
 
 /// `application/vnd.laszip`
 ///
 /// Reference: \[NCGIS\]; \[Bryan\_Blank\]
 pub const VND_LASZIP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.laszip",
+    essence: "application/vnd.laszip",
+    slash: 11,
 };
 
 /// `application/vnd.ldev.productlicensing`
 ///
 /// Reference: \[L.development\_Polska\]
 pub const VND_LDEV_PRODUCTLICENSING: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ldev.productlicensing",
+    essence: "application/vnd.ldev.productlicensing",
+    slash: 11,
 };
 
 /// `application/vnd.leap+json`
 ///
 /// Reference: \[Mark\_C\_Fralick\]
 pub const VND_LEAP_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.leap+json",
+    essence: "application/vnd.leap+json",
+    slash: 11,
 };
 
 /// `application/vnd.liberty-request+xml`
 ///
 /// Reference: \[Brett\_McDowell\]
 pub const VND_LIBERTY_REQUEST_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.liberty-request+xml",
+    essence: "application/vnd.liberty-request+xml",
+    slash: 11,
 };
 
 /// `application/vnd.llamagraphics.life-balance.desktop`
 ///
 /// Reference: \[Catherine\_E.\_White\]
 pub const VND_LLAMAGRAPHICS_LIFE_BALANCE_DESKTOP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.llamagraphics.life-balance.desktop",
+    essence: "application/vnd.llamagraphics.life-balance.desktop",
+    slash: 11,
 };
 
 /// `application/vnd.llamagraphics.life-balance.exchange+xml`
 ///
 /// Reference: \[Catherine\_E.\_White\]
 pub const VND_LLAMAGRAPHICS_LIFE_BALANCE_EXCHANGE_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.llamagraphics.life-balance.exchange+xml",
+    essence: "application/vnd.llamagraphics.life-balance.exchange+xml",
+    slash: 11,
 };
 
 /// `application/vnd.logipipe.circuit+zip`
 ///
 /// Reference: \[Victor\_Kuchynsky\]
 pub const VND_LOGIPIPE_CIRCUIT_ZIP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.logipipe.circuit+zip",
+    essence: "application/vnd.logipipe.circuit+zip",
+    slash: 11,
 };
 
 /// `application/vnd.loom`
 ///
 /// Reference: \[Sten\_Linnarsson\]
 pub const VND_LOOM: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.loom",
+    essence: "application/vnd.loom",
+    slash: 11,
 };
 
 /// `application/vnd.lotus-1-2-3`
 ///
 /// Reference: \[Paul\_Wattenberger\]
 pub const VND_LOTUS_1_2_3: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.lotus-1-2-3",
+    essence: "application/vnd.lotus-1-2-3",
+    slash: 11,
 };
 
 /// `application/vnd.lotus-approach`
 ///
 /// Reference: \[Paul\_Wattenberger\]
 pub const VND_LOTUS_APPROACH: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.lotus-approach",
+    essence: "application/vnd.lotus-approach",
+    slash: 11,
 };
 
 /// `application/vnd.lotus-freelance`
 ///
 /// Reference: \[Paul\_Wattenberger\]
 pub const VND_LOTUS_FREELANCE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.lotus-freelance",
+    essence: "application/vnd.lotus-freelance",
+    slash: 11,
 };
 
 /// `application/vnd.lotus-notes`
 ///
 /// Reference: \[Michael\_Laramie\]
 pub const VND_LOTUS_NOTES: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.lotus-notes",
+    essence: "application/vnd.lotus-notes",
+    slash: 11,
 };
 
 /// `application/vnd.lotus-organizer`
 ///
 /// Reference: \[Paul\_Wattenberger\]
 pub const VND_LOTUS_ORGANIZER: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.lotus-organizer",
+    essence: "application/vnd.lotus-organizer",
+    slash: 11,
 };
 
 /// `application/vnd.lotus-screencam`
 ///
 /// Reference: \[Paul\_Wattenberger\]
 pub const VND_LOTUS_SCREENCAM: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.lotus-screencam",
+    essence: "application/vnd.lotus-screencam",
+    slash: 11,
 };
 
 /// `application/vnd.lotus-wordpro`
 ///
 /// Reference: \[Paul\_Wattenberger\]
 pub const VND_LOTUS_WORDPRO: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.lotus-wordpro",
+    essence: "application/vnd.lotus-wordpro",
+    slash: 11,
 };
 
 /// `application/vnd.lukuid.package+zip`
 ///
 /// Reference: \[Johann\_du\_Toit\]
 pub const VND_LUKUID_PACKAGE_ZIP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.lukuid.package+zip",
+    essence: "application/vnd.lukuid.package+zip",
+    slash: 11,
 };
 
 /// `application/vnd.macports.portpkg`
 ///
 /// Reference: \[James\_Berry\]
 pub const VND_MACPORTS_PORTPKG: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.macports.portpkg",
+    essence: "application/vnd.macports.portpkg",
+    slash: 11,
 };
 
 /// `application/vnd.majikah.bundle`
 ///
 /// Reference: \[Josef\_Elijah\_Fabian\]
 pub const VND_MAJIKAH_BUNDLE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.majikah.bundle",
+    essence: "application/vnd.majikah.bundle",
+    slash: 11,
 };
 
 /// `application/vnd.majikah.mjksig`
 ///
 /// Reference: \[Josef\_Elijah\_Fabian\]
 pub const VND_MAJIKAH_MJKSIG: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.majikah.mjksig",
+    essence: "application/vnd.majikah.mjksig",
+    slash: 11,
 };
 
 /// `application/vnd.majikah.mjksmap`
 ///
 /// Reference: \[Josef\_Elijah\_Fabian\]
 pub const VND_MAJIKAH_MJKSMAP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.majikah.mjksmap",
+    essence: "application/vnd.majikah.mjksmap",
+    slash: 11,
 };
 
 /// `application/vnd.maml`
 ///
 /// Reference: \[Anton\_Medvedev\]
 pub const VND_MAML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.maml",
+    essence: "application/vnd.maml",
+    slash: 11,
 };
 
 /// `application/vnd.mapbox-vector-tile`
 ///
 /// Reference: \[Blake\_Thompson\]
 pub const VND_MAPBOX_VECTOR_TILE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.mapbox-vector-tile",
+    essence: "application/vnd.mapbox-vector-tile",
+    slash: 11,
 };
 
 /// `application/vnd.marlin.drm.actiontoken+xml`
 ///
 /// Reference: \[Gary\_Ellison\]
 pub const VND_MARLIN_DRM_ACTIONTOKEN_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.marlin.drm.actiontoken+xml",
+    essence: "application/vnd.marlin.drm.actiontoken+xml",
+    slash: 11,
 };
 
 /// `application/vnd.marlin.drm.conftoken+xml`
 ///
 /// Reference: \[Gary\_Ellison\]
 pub const VND_MARLIN_DRM_CONFTOKEN_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.marlin.drm.conftoken+xml",
+    essence: "application/vnd.marlin.drm.conftoken+xml",
+    slash: 11,
 };
 
 /// `application/vnd.marlin.drm.license+xml`
 ///
 /// Reference: \[Gary\_Ellison\]
 pub const VND_MARLIN_DRM_LICENSE_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.marlin.drm.license+xml",
+    essence: "application/vnd.marlin.drm.license+xml",
+    slash: 11,
 };
 
 /// `application/vnd.marlin.drm.mdcf`
 ///
 /// Reference: \[Gary\_Ellison\]
 pub const VND_MARLIN_DRM_MDCF: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.marlin.drm.mdcf",
+    essence: "application/vnd.marlin.drm.mdcf",
+    slash: 11,
 };
 
 /// `application/vnd.mason+json`
 ///
 /// Reference: \[Jorn\_Wildt\]
 pub const VND_MASON_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.mason+json",
+    essence: "application/vnd.mason+json",
+    slash: 11,
 };
 
 /// `application/vnd.maxar.archive.3tz+zip`
 ///
 /// Reference: \[Björn\_Blissing\]
 pub const VND_MAXAR_ARCHIVE_3TZ_ZIP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.maxar.archive.3tz+zip",
+    essence: "application/vnd.maxar.archive.3tz+zip",
+    slash: 11,
 };
 
 /// `application/vnd.maxmind.maxmind-db`
 ///
 /// Reference: \[William\_Stevenson\]
 pub const VND_MAXMIND_MAXMIND_DB: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.maxmind.maxmind-db",
+    essence: "application/vnd.maxmind.maxmind-db",
+    slash: 11,
 };
 
 /// `application/vnd.mcap`
 ///
 /// Reference: \[Mat\_Sadowski\]
 pub const VND_MCAP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.mcap",
+    essence: "application/vnd.mcap",
+    slash: 11,
 };
 
 /// `application/vnd.mcd`
 ///
 /// Reference: \[Tadashi\_Gotoh\]
 pub const VND_MCD: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.mcd",
+    essence: "application/vnd.mcd",
+    slash: 11,
 };
 
 /// `application/vnd.mdl`
 ///
 /// Reference: \[Lutz\_Kettner\]
 pub const VND_MDL: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.mdl",
+    essence: "application/vnd.mdl",
+    slash: 11,
 };
 
 /// `application/vnd.mdl-mbsdf`
 ///
 /// Reference: \[Lutz\_Kettner\]
 pub const VND_MDL_MBSDF: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.mdl-mbsdf",
+    essence: "application/vnd.mdl-mbsdf",
+    slash: 11,
 };
 
 /// `application/vnd.medcalcdata`
 ///
 /// Reference: \[Frank\_Schoonjans\]
 pub const VND_MEDCALCDATA: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.medcalcdata",
+    essence: "application/vnd.medcalcdata",
+    slash: 11,
 };
 
 /// `application/vnd.mediastation.cdkey`
 ///
 /// Reference: \[Henry\_Flurry\]
 pub const VND_MEDIASTATION_CDKEY: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.mediastation.cdkey",
+    essence: "application/vnd.mediastation.cdkey",
+    slash: 11,
 };
 
 /// `application/vnd.medicalholodeck.recordxr`
 ///
 /// Reference: \[Dominique\_Sandoz\]
 pub const VND_MEDICALHOLODECK_RECORDXR: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.medicalholodeck.recordxr",
+    essence: "application/vnd.medicalholodeck.recordxr",
+    slash: 11,
 };
 
 /// `application/vnd.meridian-slingshot`
 ///
 /// Reference: \[Eric\_Wedel\]
 pub const VND_MERIDIAN_SLINGSHOT: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.meridian-slingshot",
+    essence: "application/vnd.meridian-slingshot",
+    slash: 11,
 };
 
 /// `application/vnd.mermaid`
 ///
 /// Reference: \[Sidharth\_Vinod\]
 pub const VND_MERMAID: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.mermaid",
+    essence: "application/vnd.mermaid",
+    slash: 11,
 };
 
 /// `application/vnd.MFER`
 ///
 /// Reference: \[Masaaki\_Hirai\]
 pub const VND_MFER: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.MFER",
+    essence: "application/vnd.MFER",
+    slash: 11,
 };
 
 /// `application/vnd.mfmp`
 ///
 /// Reference: \[Yukari\_Ikeda\]
 pub const VND_MFMP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.mfmp",
+    essence: "application/vnd.mfmp",
+    slash: 11,
 };
 
 /// `application/vnd.micro+json`
 ///
 /// Reference: \[Dali\_Zheng\]
 pub const VND_MICRO_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.micro+json",
+    essence: "application/vnd.micro+json",
+    slash: 11,
 };
 
 /// `application/vnd.micrografx.flo`
 ///
 /// Reference: \[Joe\_Prevo\]
 pub const VND_MICROGRAFX_FLO: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.micrografx.flo",
+    essence: "application/vnd.micrografx.flo",
+    slash: 11,
 };
 
 /// `application/vnd.micrografx.igx`
 ///
 /// Reference: \[Joe\_Prevo\]
 pub const VND_MICROGRAFX_IGX: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.micrografx.igx",
+    essence: "application/vnd.micrografx.igx",
+    slash: 11,
 };
 
 /// `application/vnd.microsoft.portable-executable`
 ///
 /// Reference: \[Henrik\_Andersson\]
 pub const VND_MICROSOFT_PORTABLE_EXECUTABLE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.microsoft.portable-executable",
+    essence: "application/vnd.microsoft.portable-executable",
+    slash: 11,
 };
 
 /// `application/vnd.microsoft.windows.thumbnail-cache`
 ///
 /// Reference: \[Henrik\_Andersson\]
 pub const VND_MICROSOFT_WINDOWS_THUMBNAIL_CACHE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.microsoft.windows.thumbnail-cache",
+    essence: "application/vnd.microsoft.windows.thumbnail-cache",
+    slash: 11,
 };
 
 /// `application/vnd.miele+json`
 ///
 /// Reference: \[Nils\_Langhammer\]
 pub const VND_MIELE_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.miele+json",
+    essence: "application/vnd.miele+json",
+    slash: 11,
 };
 
 /// `application/vnd.mif`
 ///
 /// Reference: \[Mike\_Wexler\]
 pub const VND_MIF: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.mif",
+    essence: "application/vnd.mif",
+    slash: 11,
 };
 
 /// `application/vnd.minisoft-hp3000-save`
 ///
 /// Reference: \[Chris\_Bartram\]
 pub const VND_MINISOFT_HP3000_SAVE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.minisoft-hp3000-save",
+    essence: "application/vnd.minisoft-hp3000-save",
+    slash: 11,
 };
 
 /// `application/vnd.mitsubishi.misty-guard.trustweb`
 ///
 /// Reference: \[Tanaka\]
 pub const VND_MITSUBISHI_MISTY_GUARD_TRUSTWEB: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.mitsubishi.misty-guard.trustweb",
+    essence: "application/vnd.mitsubishi.misty-guard.trustweb",
+    slash: 11,
 };
 
 /// `application/vnd.Mobius.DAF`
 ///
 /// Reference: \[Allen\_K.\_Kabayama\]
 pub const VND_MOBIUS_DAF: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.Mobius.DAF",
+    essence: "application/vnd.Mobius.DAF",
+    slash: 11,
 };
 
 /// `application/vnd.Mobius.DIS`
 ///
 /// Reference: \[Allen\_K.\_Kabayama\]
 pub const VND_MOBIUS_DIS: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.Mobius.DIS",
+    essence: "application/vnd.Mobius.DIS",
+    slash: 11,
 };
 
 /// `application/vnd.Mobius.MBK`
 ///
 /// Reference: \[Alex\_Devasia\]
 pub const VND_MOBIUS_MBK: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.Mobius.MBK",
+    essence: "application/vnd.Mobius.MBK",
+    slash: 11,
 };
 
 /// `application/vnd.Mobius.MQY`
 ///
 /// Reference: \[Alex\_Devasia\]
 pub const VND_MOBIUS_MQY: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.Mobius.MQY",
+    essence: "application/vnd.Mobius.MQY",
+    slash: 11,
 };
 
 /// `application/vnd.Mobius.MSL`
 ///
 /// Reference: \[Allen\_K.\_Kabayama\]
 pub const VND_MOBIUS_MSL: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.Mobius.MSL",
+    essence: "application/vnd.Mobius.MSL",
+    slash: 11,
 };
 
 /// `application/vnd.Mobius.PLC`
 ///
 /// Reference: \[Allen\_K.\_Kabayama\]
 pub const VND_MOBIUS_PLC: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.Mobius.PLC",
+    essence: "application/vnd.Mobius.PLC",
+    slash: 11,
 };
 
 /// `application/vnd.Mobius.TXF`
 ///
 /// Reference: \[Allen\_K.\_Kabayama\]
 pub const VND_MOBIUS_TXF: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.Mobius.TXF",
+    essence: "application/vnd.Mobius.TXF",
+    slash: 11,
 };
 
 /// `application/vnd.modl`
 ///
 /// Reference: \[Elliott\_Brown\]
 pub const VND_MODL: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.modl",
+    essence: "application/vnd.modl",
+    slash: 11,
 };
 
 /// `application/vnd.mohnetic`
 ///
 /// Reference: \[Kostiantyn\_Cherednychenko\]
 pub const VND_MOHNETIC: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.mohnetic",
+    essence: "application/vnd.mohnetic",
+    slash: 11,
 };
 
 /// `application/vnd.mophun.application`
 ///
 /// Reference: \[Bjorn\_Wennerstrom\]
 pub const VND_MOPHUN_APPLICATION: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.mophun.application",
+    essence: "application/vnd.mophun.application",
+    slash: 11,
 };
 
 /// `application/vnd.mophun.certificate`
 ///
 /// Reference: \[Bjorn\_Wennerstrom\]
 pub const VND_MOPHUN_CERTIFICATE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.mophun.certificate",
+    essence: "application/vnd.mophun.certificate",
+    slash: 11,
 };
 
 /// `application/vnd.motorola.flexsuite`
 ///
 /// Reference: \[Mark\_Patton\]
 pub const VND_MOTOROLA_FLEXSUITE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.motorola.flexsuite",
+    essence: "application/vnd.motorola.flexsuite",
+    slash: 11,
 };
 
 /// `application/vnd.motorola.flexsuite.adsi`
 ///
 /// Reference: \[Mark\_Patton\]
 pub const VND_MOTOROLA_FLEXSUITE_ADSI: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.motorola.flexsuite.adsi",
+    essence: "application/vnd.motorola.flexsuite.adsi",
+    slash: 11,
 };
 
 /// `application/vnd.motorola.flexsuite.fis`
 ///
 /// Reference: \[Mark\_Patton\]
 pub const VND_MOTOROLA_FLEXSUITE_FIS: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.motorola.flexsuite.fis",
+    essence: "application/vnd.motorola.flexsuite.fis",
+    slash: 11,
 };
 
 /// `application/vnd.motorola.flexsuite.gotap`
 ///
 /// Reference: \[Mark\_Patton\]
 pub const VND_MOTOROLA_FLEXSUITE_GOTAP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.motorola.flexsuite.gotap",
+    essence: "application/vnd.motorola.flexsuite.gotap",
+    slash: 11,
 };
 
 /// `application/vnd.motorola.flexsuite.kmr`
 ///
 /// Reference: \[Mark\_Patton\]
 pub const VND_MOTOROLA_FLEXSUITE_KMR: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.motorola.flexsuite.kmr",
+    essence: "application/vnd.motorola.flexsuite.kmr",
+    slash: 11,
 };
 
 /// `application/vnd.motorola.flexsuite.ttc`
 ///
 /// Reference: \[Mark\_Patton\]
 pub const VND_MOTOROLA_FLEXSUITE_TTC: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.motorola.flexsuite.ttc",
+    essence: "application/vnd.motorola.flexsuite.ttc",
+    slash: 11,
 };
 
 /// `application/vnd.motorola.flexsuite.wem`
 ///
 /// Reference: \[Mark\_Patton\]
 pub const VND_MOTOROLA_FLEXSUITE_WEM: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.motorola.flexsuite.wem",
+    essence: "application/vnd.motorola.flexsuite.wem",
+    slash: 11,
 };
 
 /// `application/vnd.motorola.iprm`
 ///
 /// Reference: \[Rafie\_Shamsaasef\]
 pub const VND_MOTOROLA_IPRM: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.motorola.iprm",
+    essence: "application/vnd.motorola.iprm",
+    slash: 11,
 };
 
 /// `application/vnd.mozilla.xul+xml`
 ///
 /// Reference: \[Braden\_N\_McDaniel\]
 pub const VND_MOZILLA_XUL_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.mozilla.xul+xml",
+    essence: "application/vnd.mozilla.xul+xml",
+    slash: 11,
 };
 
 /// `application/vnd.ms-artgalry`
 ///
 /// Reference: \[Dean\_Slawson\]
 pub const VND_MS_ARTGALRY: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ms-artgalry",
+    essence: "application/vnd.ms-artgalry",
+    slash: 11,
 };
 
 /// `application/vnd.ms-asf`
 ///
 /// Reference: \[Eric\_Fleischman\]
 pub const VND_MS_ASF: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ms-asf",
+    essence: "application/vnd.ms-asf",
+    slash: 11,
 };
 
 /// `application/vnd.ms-cab-compressed`
 ///
 /// Reference: \[Kim\_Scarborough\]
 pub const VND_MS_CAB_COMPRESSED: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ms-cab-compressed",
+    essence: "application/vnd.ms-cab-compressed",
+    slash: 11,
 };
 
 /// `application/vnd.ms-3mfdocument`
 ///
 /// Reference: \[Shawn\_Maloney\]
 pub const VND_MS_3MFDOCUMENT: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ms-3mfdocument",
+    essence: "application/vnd.ms-3mfdocument",
+    slash: 11,
 };
 
 /// `application/vnd.ms-excel`
 ///
 /// Reference: \[Sukvinder\_S.\_Gill\]
 pub const VND_MS_EXCEL: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ms-excel",
+    essence: "application/vnd.ms-excel",
+    slash: 11,
 };
 
 /// `application/vnd.ms-excel.addin.macroEnabled.12`
 ///
 /// Reference: \[Chris\_Rae\]
 pub const VND_MS_EXCEL_ADDIN_MACROENABLED_12: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ms-excel.addin.macroEnabled.12",
+    essence: "application/vnd.ms-excel.addin.macroEnabled.12",
+    slash: 11,
 };
 
 /// `application/vnd.ms-excel.sheet.binary.macroEnabled.12`
 ///
 /// Reference: \[Chris\_Rae\]
 pub const VND_MS_EXCEL_SHEET_BINARY_MACROENABLED_12: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ms-excel.sheet.binary.macroEnabled.12",
+    essence: "application/vnd.ms-excel.sheet.binary.macroEnabled.12",
+    slash: 11,
 };
 
 /// `application/vnd.ms-excel.sheet.macroEnabled.12`
 ///
 /// Reference: \[Chris\_Rae\]
 pub const VND_MS_EXCEL_SHEET_MACROENABLED_12: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ms-excel.sheet.macroEnabled.12",
+    essence: "application/vnd.ms-excel.sheet.macroEnabled.12",
+    slash: 11,
 };
 
 /// `application/vnd.ms-excel.template.macroEnabled.12`
 ///
 /// Reference: \[Chris\_Rae\]
 pub const VND_MS_EXCEL_TEMPLATE_MACROENABLED_12: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ms-excel.template.macroEnabled.12",
+    essence: "application/vnd.ms-excel.template.macroEnabled.12",
+    slash: 11,
 };
 
 /// `application/vnd.ms-fontobject`
 ///
 /// Reference: \[Kim\_Scarborough\]
 pub const VND_MS_FONTOBJECT: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ms-fontobject",
+    essence: "application/vnd.ms-fontobject",
+    slash: 11,
 };
 
 /// `application/vnd.ms-htmlhelp`
 ///
 /// Reference: \[Anatoly\_Techtonik\]
 pub const VND_MS_HTMLHELP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ms-htmlhelp",
+    essence: "application/vnd.ms-htmlhelp",
+    slash: 11,
 };
 
 /// `application/vnd.ms-ims`
 ///
 /// Reference: \[Eric\_Ledoux\]
 pub const VND_MS_IMS: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ms-ims",
+    essence: "application/vnd.ms-ims",
+    slash: 11,
 };
 
 /// `application/vnd.ms-lrm`
 ///
 /// Reference: \[Eric\_Ledoux\]
 pub const VND_MS_LRM: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ms-lrm",
+    essence: "application/vnd.ms-lrm",
+    slash: 11,
 };
 
 /// `application/vnd.ms-office.activeX+xml`
 ///
 /// Reference: \[Chris\_Rae\]
 pub const VND_MS_OFFICE_ACTIVEX_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ms-office.activeX+xml",
+    essence: "application/vnd.ms-office.activeX+xml",
+    slash: 11,
 };
 
 /// `application/vnd.ms-officetheme`
 ///
 /// Reference: \[Chris\_Rae\]
 pub const VND_MS_OFFICETHEME: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ms-officetheme",
+    essence: "application/vnd.ms-officetheme",
+    slash: 11,
 };
 
 /// `application/vnd.ms-playready.initiator+xml`
 ///
 /// Reference: \[Daniel\_Schneider\]
 pub const VND_MS_PLAYREADY_INITIATOR_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ms-playready.initiator+xml",
+    essence: "application/vnd.ms-playready.initiator+xml",
+    slash: 11,
 };
 
 /// `application/vnd.ms-powerpoint`
 ///
 /// Reference: \[Sukvinder\_S.\_Gill\]
 pub const VND_MS_POWERPOINT: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ms-powerpoint",
+    essence: "application/vnd.ms-powerpoint",
+    slash: 11,
 };
 
 /// `application/vnd.ms-powerpoint.addin.macroEnabled.12`
 ///
 /// Reference: \[Chris\_Rae\]
 pub const VND_MS_POWERPOINT_ADDIN_MACROENABLED_12: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ms-powerpoint.addin.macroEnabled.12",
+    essence: "application/vnd.ms-powerpoint.addin.macroEnabled.12",
+    slash: 11,
 };
 
 /// `application/vnd.ms-powerpoint.presentation.macroEnabled.12`
 ///
 /// Reference: \[Chris\_Rae\]
 pub const VND_MS_POWERPOINT_PRESENTATION_MACROENABLED_12: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ms-powerpoint.presentation.macroEnabled.12",
+    essence: "application/vnd.ms-powerpoint.presentation.macroEnabled.12",
+    slash: 11,
 };
 
 /// `application/vnd.ms-powerpoint.slide.macroEnabled.12`
 ///
 /// Reference: \[Chris\_Rae\]
 pub const VND_MS_POWERPOINT_SLIDE_MACROENABLED_12: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ms-powerpoint.slide.macroEnabled.12",
+    essence: "application/vnd.ms-powerpoint.slide.macroEnabled.12",
+    slash: 11,
 };
 
 /// `application/vnd.ms-powerpoint.slideshow.macroEnabled.12`
 ///
 /// Reference: \[Chris\_Rae\]
 pub const VND_MS_POWERPOINT_SLIDESHOW_MACROENABLED_12: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ms-powerpoint.slideshow.macroEnabled.12",
+    essence: "application/vnd.ms-powerpoint.slideshow.macroEnabled.12",
+    slash: 11,
 };
 
 /// `application/vnd.ms-powerpoint.template.macroEnabled.12`
 ///
 /// Reference: \[Chris\_Rae\]
 pub const VND_MS_POWERPOINT_TEMPLATE_MACROENABLED_12: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ms-powerpoint.template.macroEnabled.12",
+    essence: "application/vnd.ms-powerpoint.template.macroEnabled.12",
+    slash: 11,
 };
 
 /// `application/vnd.ms-PrintDeviceCapabilities+xml`
 ///
 /// Reference: \[Justin\_Hutchings\]
 pub const VND_MS_PRINTDEVICECAPABILITIES_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ms-PrintDeviceCapabilities+xml",
+    essence: "application/vnd.ms-PrintDeviceCapabilities+xml",
+    slash: 11,
 };
 
 /// `application/vnd.ms-PrintSchemaTicket+xml`
 ///
 /// Reference: \[Justin\_Hutchings\]
 pub const VND_MS_PRINTSCHEMATICKET_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ms-PrintSchemaTicket+xml",
+    essence: "application/vnd.ms-PrintSchemaTicket+xml",
+    slash: 11,
 };
 
 /// `application/vnd.ms-project`
 ///
 /// Reference: \[Sukvinder\_S.\_Gill\]
 pub const VND_MS_PROJECT: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ms-project",
+    essence: "application/vnd.ms-project",
+    slash: 11,
 };
 
 /// `application/vnd.ms-tnef`
 ///
 /// Reference: \[Sukvinder\_S.\_Gill\]
 pub const VND_MS_TNEF: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ms-tnef",
+    essence: "application/vnd.ms-tnef",
+    slash: 11,
 };
 
 /// `application/vnd.ms-windows.devicepairing`
 ///
 /// Reference: \[Justin\_Hutchings\]
 pub const VND_MS_WINDOWS_DEVICEPAIRING: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ms-windows.devicepairing",
+    essence: "application/vnd.ms-windows.devicepairing",
+    slash: 11,
 };
 
 /// `application/vnd.ms-windows.nwprinting.oob`
 ///
 /// Reference: \[Justin\_Hutchings\]
 pub const VND_MS_WINDOWS_NWPRINTING_OOB: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ms-windows.nwprinting.oob",
+    essence: "application/vnd.ms-windows.nwprinting.oob",
+    slash: 11,
 };
 
 /// `application/vnd.ms-windows.printerpairing`
 ///
 /// Reference: \[Justin\_Hutchings\]
 pub const VND_MS_WINDOWS_PRINTERPAIRING: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ms-windows.printerpairing",
+    essence: "application/vnd.ms-windows.printerpairing",
+    slash: 11,
 };
 
 /// `application/vnd.ms-windows.wsd.oob`
 ///
 /// Reference: \[Justin\_Hutchings\]
 pub const VND_MS_WINDOWS_WSD_OOB: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ms-windows.wsd.oob",
+    essence: "application/vnd.ms-windows.wsd.oob",
+    slash: 11,
 };
 
 /// `application/vnd.ms-wmdrm.lic-chlg-req`
 ///
 /// Reference: \[Kevin\_Lau\]
 pub const VND_MS_WMDRM_LIC_CHLG_REQ: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ms-wmdrm.lic-chlg-req",
+    essence: "application/vnd.ms-wmdrm.lic-chlg-req",
+    slash: 11,
 };
 
 /// `application/vnd.ms-wmdrm.lic-resp`
 ///
 /// Reference: \[Kevin\_Lau\]
 pub const VND_MS_WMDRM_LIC_RESP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ms-wmdrm.lic-resp",
+    essence: "application/vnd.ms-wmdrm.lic-resp",
+    slash: 11,
 };
 
 /// `application/vnd.ms-wmdrm.meter-chlg-req`
 ///
 /// Reference: \[Kevin\_Lau\]
 pub const VND_MS_WMDRM_METER_CHLG_REQ: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ms-wmdrm.meter-chlg-req",
+    essence: "application/vnd.ms-wmdrm.meter-chlg-req",
+    slash: 11,
 };
 
 /// `application/vnd.ms-wmdrm.meter-resp`
 ///
 /// Reference: \[Kevin\_Lau\]
 pub const VND_MS_WMDRM_METER_RESP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ms-wmdrm.meter-resp",
+    essence: "application/vnd.ms-wmdrm.meter-resp",
+    slash: 11,
 };
 
 /// `application/vnd.ms-word.document.macroEnabled.12`
 ///
 /// Reference: \[Chris\_Rae\]
 pub const VND_MS_WORD_DOCUMENT_MACROENABLED_12: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ms-word.document.macroEnabled.12",
+    essence: "application/vnd.ms-word.document.macroEnabled.12",
+    slash: 11,
 };
 
 /// `application/vnd.ms-word.template.macroEnabled.12`
 ///
 /// Reference: \[Chris\_Rae\]
 pub const VND_MS_WORD_TEMPLATE_MACROENABLED_12: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ms-word.template.macroEnabled.12",
+    essence: "application/vnd.ms-word.template.macroEnabled.12",
+    slash: 11,
 };
 
 /// `application/vnd.ms-works`
 ///
 /// Reference: \[Sukvinder\_S.\_Gill\]
 pub const VND_MS_WORKS: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ms-works",
+    essence: "application/vnd.ms-works",
+    slash: 11,
 };
 
 /// `application/vnd.ms-wpl`
 ///
 /// Reference: \[Dan\_Plastina\]
 pub const VND_MS_WPL: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ms-wpl",
+    essence: "application/vnd.ms-wpl",
+    slash: 11,
 };
 
 /// `application/vnd.ms-xpsdocument`
 ///
 /// Reference: \[Jesse\_McGatha\]
 pub const VND_MS_XPSDOCUMENT: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ms-xpsdocument",
+    essence: "application/vnd.ms-xpsdocument",
+    slash: 11,
 };
 
 /// `application/vnd.msa-disk-image`
 ///
 /// Reference: \[Thomas\_Huth\]
 pub const VND_MSA_DISK_IMAGE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.msa-disk-image",
+    essence: "application/vnd.msa-disk-image",
+    slash: 11,
 };
 
 /// `application/vnd.mseq`
 ///
 /// Reference: \[Gwenael\_Le\_Bodic\]
 pub const VND_MSEQ: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.mseq",
+    essence: "application/vnd.mseq",
+    slash: 11,
 };
 
 /// `application/vnd.msgpack`
 ///
 /// Reference: \[Alexander\_Ivanov\]
 pub const VND_MSGPACK: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.msgpack",
+    essence: "application/vnd.msgpack",
+    slash: 11,
 };
 
 /// `application/vnd.msign`
 ///
 /// Reference: \[Malte\_Borcherding\]
 pub const VND_MSIGN: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.msign",
+    essence: "application/vnd.msign",
+    slash: 11,
 };
 
 /// `application/vnd.multiad.creator`
 ///
 /// Reference: \[Steve\_Mills\]
 pub const VND_MULTIAD_CREATOR: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.multiad.creator",
+    essence: "application/vnd.multiad.creator",
+    slash: 11,
 };
 
 /// `application/vnd.multiad.creator.cif`
 ///
 /// Reference: \[Steve\_Mills\]
 pub const VND_MULTIAD_CREATOR_CIF: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.multiad.creator.cif",
+    essence: "application/vnd.multiad.creator.cif",
+    slash: 11,
 };
 
 /// `application/vnd.musician`
 ///
 /// Reference: \[Greg\_Adams\]
 pub const VND_MUSICIAN: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.musician",
+    essence: "application/vnd.musician",
+    slash: 11,
 };
 
 /// `application/vnd.music-niff`
 ///
 /// Reference: \[Tim\_Butler\]
 pub const VND_MUSIC_NIFF: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.music-niff",
+    essence: "application/vnd.music-niff",
+    slash: 11,
 };
 
 /// `application/vnd.muvee.style`
 ///
 /// Reference: \[Chandrashekhara\_Anantharamu\]
 pub const VND_MUVEE_STYLE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.muvee.style",
+    essence: "application/vnd.muvee.style",
+    slash: 11,
 };
 
 /// `application/vnd.mynfc`
 ///
 /// Reference: \[Franck\_Lefevre\]
 pub const VND_MYNFC: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.mynfc",
+    essence: "application/vnd.mynfc",
+    slash: 11,
 };
 
 /// `application/vnd.nacamar.ybrid+json`
 ///
 /// Reference: \[Sebastian\_A.\_Weiss\]
 pub const VND_NACAMAR_YBRID_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.nacamar.ybrid+json",
+    essence: "application/vnd.nacamar.ybrid+json",
+    slash: 11,
 };
 
 /// `application/vnd.nanorix.auditproof+json`
 ///
 /// Reference: \[Chaitanya\_Kumar\_Arra\]
 pub const VND_NANORIX_AUDITPROOF_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.nanorix.auditproof+json",
+    essence: "application/vnd.nanorix.auditproof+json",
+    slash: 11,
 };
 
 /// `application/vnd.nato.bindingdataobject+cbor`
 ///
 /// Reference: \[Aidan\_Murdock\]
 pub const VND_NATO_BINDINGDATAOBJECT_CBOR: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.nato.bindingdataobject+cbor",
+    essence: "application/vnd.nato.bindingdataobject+cbor",
+    slash: 11,
 };
 
 /// `application/vnd.nato.bindingdataobject+json`
 ///
 /// Reference: \[Aidan\_Murdock\]
 pub const VND_NATO_BINDINGDATAOBJECT_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.nato.bindingdataobject+json",
+    essence: "application/vnd.nato.bindingdataobject+json",
+    slash: 11,
 };
 
 /// `application/vnd.nato.bindingdataobject+xml`
 ///
 /// Reference: \[Aidan\_Murdock\]
 pub const VND_NATO_BINDINGDATAOBJECT_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.nato.bindingdataobject+xml",
+    essence: "application/vnd.nato.bindingdataobject+xml",
+    slash: 11,
 };
 
 /// `application/vnd.nato.openxmlformats-package.iepd+zip`
 ///
 /// Reference: \[Aidan\_Murdock\]
 pub const VND_NATO_OPENXMLFORMATS_PACKAGE_IEPD_ZIP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.nato.openxmlformats-package.iepd+zip",
+    essence: "application/vnd.nato.openxmlformats-package.iepd+zip",
+    slash: 11,
 };
 
 /// `application/vnd.ncd.control`
 ///
 /// Reference: \[Lauri\_Tarkkala\]
 pub const VND_NCD_CONTROL: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ncd.control",
+    essence: "application/vnd.ncd.control",
+    slash: 11,
 };
 
 /// `application/vnd.ncd.reference`
 ///
 /// Reference: \[Lauri\_Tarkkala\]
 pub const VND_NCD_REFERENCE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ncd.reference",
+    essence: "application/vnd.ncd.reference",
+    slash: 11,
 };
 
 /// `application/vnd.nearst.inv+json`
 ///
 /// Reference: \[Thomas\_Schoffelen\]
 pub const VND_NEARST_INV_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.nearst.inv+json",
+    essence: "application/vnd.nearst.inv+json",
+    slash: 11,
 };
 
 /// `application/vnd.nebumind.line`
 ///
 /// Reference: \[Andreas\_Molzer\]
 pub const VND_NEBUMIND_LINE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.nebumind.line",
+    essence: "application/vnd.nebumind.line",
+    slash: 11,
 };
 
 /// `application/vnd.nervana`
 ///
 /// Reference: \[Steve\_Judkins\]
 pub const VND_NERVANA: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.nervana",
+    essence: "application/vnd.nervana",
+    slash: 11,
 };
 
 /// `application/vnd.netfpx`
 ///
 /// Reference: \[Andy\_Mutz\]
 pub const VND_NETFPX: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.netfpx",
+    essence: "application/vnd.netfpx",
+    slash: 11,
 };
 
 /// `application/vnd.neurolanguage.nlu`
 ///
 /// Reference: \[Dan\_DuFeu\]
 pub const VND_NEUROLANGUAGE_NLU: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.neurolanguage.nlu",
+    essence: "application/vnd.neurolanguage.nlu",
+    slash: 11,
 };
 
 /// `application/vnd.ngdtuanh.abook+zip`
 ///
 /// Reference: \[Nguyễn\_Duy\_Tuấn\_Anh\]
 pub const VND_NGDTUANH_ABOOK_ZIP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ngdtuanh.abook+zip",
+    essence: "application/vnd.ngdtuanh.abook+zip",
+    slash: 11,
 };
 
 /// `application/vnd.ngdtuanh.abookproj+zip`
 ///
 /// Reference: \[Nguyễn\_Duy\_Tuấn\_Anh\]
 pub const VND_NGDTUANH_ABOOKPROJ_ZIP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ngdtuanh.abookproj+zip",
+    essence: "application/vnd.ngdtuanh.abookproj+zip",
+    slash: 11,
 };
 
 /// `application/vnd.nila.protobuf-bundle+zip`
 ///
 /// Reference: \[Manivannan\_Subburaj\]
 pub const VND_NILA_PROTOBUF_BUNDLE_ZIP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.nila.protobuf-bundle+zip",
+    essence: "application/vnd.nila.protobuf-bundle+zip",
+    slash: 11,
 };
 
 /// `application/vnd.nimn`
 ///
 /// Reference: \[Amit\_Kumar\_Gupta\]
 pub const VND_NIMN: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.nimn",
+    essence: "application/vnd.nimn",
+    slash: 11,
 };
 
 /// `application/vnd.nintendo.snes.rom`
 ///
 /// Reference: \[Henrik\_Andersson\]
 pub const VND_NINTENDO_SNES_ROM: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.nintendo.snes.rom",
+    essence: "application/vnd.nintendo.snes.rom",
+    slash: 11,
 };
 
 /// `application/vnd.nintendo.nitro.rom`
 ///
 /// Reference: \[Henrik\_Andersson\]
 pub const VND_NINTENDO_NITRO_ROM: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.nintendo.nitro.rom",
+    essence: "application/vnd.nintendo.nitro.rom",
+    slash: 11,
 };
 
 /// `application/vnd.nitf`
 ///
 /// Reference: \[Steve\_Rogan\]
 pub const VND_NITF: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.nitf",
+    essence: "application/vnd.nitf",
+    slash: 11,
 };
 
 /// `application/vnd.nnu.profile+json`
 ///
 /// Reference: \[Grid\_Heap\]
 pub const VND_NNU_PROFILE_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.nnu.profile+json",
+    essence: "application/vnd.nnu.profile+json",
+    slash: 11,
 };
 
 /// `application/vnd.noblenet-directory`
 ///
 /// Reference: \[Monty\_Solomon\]
 pub const VND_NOBLENET_DIRECTORY: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.noblenet-directory",
+    essence: "application/vnd.noblenet-directory",
+    slash: 11,
 };
 
 /// `application/vnd.noblenet-sealer`
 ///
 /// Reference: \[Monty\_Solomon\]
 pub const VND_NOBLENET_SEALER: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.noblenet-sealer",
+    essence: "application/vnd.noblenet-sealer",
+    slash: 11,
 };
 
 /// `application/vnd.noblenet-web`
 ///
 /// Reference: \[Monty\_Solomon\]
 pub const VND_NOBLENET_WEB: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.noblenet-web",
+    essence: "application/vnd.noblenet-web",
+    slash: 11,
 };
 
 /// `application/vnd.nokia.catalogs`
 ///
 /// Reference: \[Nokia\]
 pub const VND_NOKIA_CATALOGS: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.nokia.catalogs",
+    essence: "application/vnd.nokia.catalogs",
+    slash: 11,
 };
 
 /// `application/vnd.nokia.conml+wbxml`
 ///
 /// Reference: \[Nokia\]
 pub const VND_NOKIA_CONML_WBXML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.nokia.conml+wbxml",
+    essence: "application/vnd.nokia.conml+wbxml",
+    slash: 11,
 };
 
 /// `application/vnd.nokia.conml+xml`
 ///
 /// Reference: \[Nokia\]
 pub const VND_NOKIA_CONML_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.nokia.conml+xml",
+    essence: "application/vnd.nokia.conml+xml",
+    slash: 11,
 };
 
 /// `application/vnd.nokia.iptv.config+xml`
 ///
 /// Reference: \[Nokia\]
 pub const VND_NOKIA_IPTV_CONFIG_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.nokia.iptv.config+xml",
+    essence: "application/vnd.nokia.iptv.config+xml",
+    slash: 11,
 };
 
 /// `application/vnd.nokia.iSDS-radio-presets`
 ///
 /// Reference: \[Nokia\]
 pub const VND_NOKIA_ISDS_RADIO_PRESETS: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.nokia.iSDS-radio-presets",
+    essence: "application/vnd.nokia.iSDS-radio-presets",
+    slash: 11,
 };
 
 /// `application/vnd.nokia.landmark+wbxml`
 ///
 /// Reference: \[Nokia\]
 pub const VND_NOKIA_LANDMARK_WBXML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.nokia.landmark+wbxml",
+    essence: "application/vnd.nokia.landmark+wbxml",
+    slash: 11,
 };
 
 /// `application/vnd.nokia.landmark+xml`
 ///
 /// Reference: \[Nokia\]
 pub const VND_NOKIA_LANDMARK_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.nokia.landmark+xml",
+    essence: "application/vnd.nokia.landmark+xml",
+    slash: 11,
 };
 
 /// `application/vnd.nokia.landmarkcollection+xml`
 ///
 /// Reference: \[Nokia\]
 pub const VND_NOKIA_LANDMARKCOLLECTION_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.nokia.landmarkcollection+xml",
+    essence: "application/vnd.nokia.landmarkcollection+xml",
+    slash: 11,
 };
 
 /// `application/vnd.nokia.ncd`
 ///
 /// Reference: \[Nokia\]
 pub const VND_NOKIA_NCD: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.nokia.ncd",
+    essence: "application/vnd.nokia.ncd",
+    slash: 11,
 };
 
 /// `application/vnd.nokia.n-gage.ac+xml`
 ///
 /// Reference: \[Nokia\]
 pub const VND_NOKIA_N_GAGE_AC_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.nokia.n-gage.ac+xml",
+    essence: "application/vnd.nokia.n-gage.ac+xml",
+    slash: 11,
 };
 
 /// `application/vnd.nokia.n-gage.data`
 ///
 /// Reference: \[Nokia\]
 pub const VND_NOKIA_N_GAGE_DATA: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.nokia.n-gage.data",
+    essence: "application/vnd.nokia.n-gage.data",
+    slash: 11,
 };
 
 /// `application/vnd.nokia.n-gage.symbian.install`
@@ -10562,168 +10562,168 @@ pub const VND_NOKIA_N_GAGE_DATA: Mime = Mime {
 ///
 /// Reference: \[Nokia\]
 pub const VND_NOKIA_N_GAGE_SYMBIAN_INSTALL: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.nokia.n-gage.symbian.install",
+    essence: "application/vnd.nokia.n-gage.symbian.install",
+    slash: 11,
 };
 
 /// `application/vnd.nokia.pcd+wbxml`
 ///
 /// Reference: \[Nokia\]
 pub const VND_NOKIA_PCD_WBXML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.nokia.pcd+wbxml",
+    essence: "application/vnd.nokia.pcd+wbxml",
+    slash: 11,
 };
 
 /// `application/vnd.nokia.pcd+xml`
 ///
 /// Reference: \[Nokia\]
 pub const VND_NOKIA_PCD_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.nokia.pcd+xml",
+    essence: "application/vnd.nokia.pcd+xml",
+    slash: 11,
 };
 
 /// `application/vnd.nokia.radio-preset`
 ///
 /// Reference: \[Nokia\]
 pub const VND_NOKIA_RADIO_PRESET: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.nokia.radio-preset",
+    essence: "application/vnd.nokia.radio-preset",
+    slash: 11,
 };
 
 /// `application/vnd.nokia.radio-presets`
 ///
 /// Reference: \[Nokia\]
 pub const VND_NOKIA_RADIO_PRESETS: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.nokia.radio-presets",
+    essence: "application/vnd.nokia.radio-presets",
+    slash: 11,
 };
 
 /// `application/vnd.nomos+json`
 ///
 /// Reference: \[Allan\_Sendagi\]
 pub const VND_NOMOS_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.nomos+json",
+    essence: "application/vnd.nomos+json",
+    slash: 11,
 };
 
 /// `application/vnd.novadigm.EDM`
 ///
 /// Reference: \[Janine\_Swenson\]
 pub const VND_NOVADIGM_EDM: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.novadigm.EDM",
+    essence: "application/vnd.novadigm.EDM",
+    slash: 11,
 };
 
 /// `application/vnd.novadigm.EDX`
 ///
 /// Reference: \[Janine\_Swenson\]
 pub const VND_NOVADIGM_EDX: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.novadigm.EDX",
+    essence: "application/vnd.novadigm.EDX",
+    slash: 11,
 };
 
 /// `application/vnd.novadigm.EXT`
 ///
 /// Reference: \[Janine\_Swenson\]
 pub const VND_NOVADIGM_EXT: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.novadigm.EXT",
+    essence: "application/vnd.novadigm.EXT",
+    slash: 11,
 };
 
 /// `application/vnd.ntt-local.content-share`
 ///
 /// Reference: \[Akinori\_Taya\]
 pub const VND_NTT_LOCAL_CONTENT_SHARE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ntt-local.content-share",
+    essence: "application/vnd.ntt-local.content-share",
+    slash: 11,
 };
 
 /// `application/vnd.ntt-local.file-transfer`
 ///
 /// Reference: \[NTT-local\]
 pub const VND_NTT_LOCAL_FILE_TRANSFER: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ntt-local.file-transfer",
+    essence: "application/vnd.ntt-local.file-transfer",
+    slash: 11,
 };
 
 /// `application/vnd.ntt-local.ogw_remote-access`
 ///
 /// Reference: \[NTT-local\]
 pub const VND_NTT_LOCAL_OGW_REMOTE_ACCESS: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ntt-local.ogw_remote-access",
+    essence: "application/vnd.ntt-local.ogw_remote-access",
+    slash: 11,
 };
 
 /// `application/vnd.ntt-local.sip-ta_remote`
 ///
 /// Reference: \[NTT-local\]
 pub const VND_NTT_LOCAL_SIP_TA_REMOTE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ntt-local.sip-ta_remote",
+    essence: "application/vnd.ntt-local.sip-ta_remote",
+    slash: 11,
 };
 
 /// `application/vnd.ntt-local.sip-ta_tcp_stream`
 ///
 /// Reference: \[NTT-local\]
 pub const VND_NTT_LOCAL_SIP_TA_TCP_STREAM: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ntt-local.sip-ta_tcp_stream",
+    essence: "application/vnd.ntt-local.sip-ta_tcp_stream",
+    slash: 11,
 };
 
 /// `application/vnd.nubaltec.nudoku-game`
 ///
 /// Reference: \[Peter\_Koellner\]
 pub const VND_NUBALTEC_NUDOKU_GAME: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.nubaltec.nudoku-game",
+    essence: "application/vnd.nubaltec.nudoku-game",
+    slash: 11,
 };
 
 /// `application/vnd.oai.workflows`
 ///
 /// Reference: \[Frank\_Kilcommins\]
 pub const VND_OAI_WORKFLOWS: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oai.workflows",
+    essence: "application/vnd.oai.workflows",
+    slash: 11,
 };
 
 /// `application/vnd.oai.workflows+json`
 ///
 /// Reference: \[Frank\_Kilcommins\]
 pub const VND_OAI_WORKFLOWS_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oai.workflows+json",
+    essence: "application/vnd.oai.workflows+json",
+    slash: 11,
 };
 
 /// `application/vnd.oai.workflows+yaml`
 ///
 /// Reference: \[Frank\_Kilcommins\]
 pub const VND_OAI_WORKFLOWS_YAML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oai.workflows+yaml",
+    essence: "application/vnd.oai.workflows+yaml",
+    slash: 11,
 };
 
 /// `application/vnd.oasis.opendocument.base`
 ///
 /// Reference: \[OASIS\_TC\_Admin\]; \[OASIS\]
 pub const VND_OASIS_OPENDOCUMENT_BASE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oasis.opendocument.base",
+    essence: "application/vnd.oasis.opendocument.base",
+    slash: 11,
 };
 
 /// `application/vnd.oasis.opendocument.chart`
 ///
 /// Reference: \[OASIS\_TC\_Admin\]; \[OASIS\]
 pub const VND_OASIS_OPENDOCUMENT_CHART: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oasis.opendocument.chart",
+    essence: "application/vnd.oasis.opendocument.chart",
+    slash: 11,
 };
 
 /// `application/vnd.oasis.opendocument.chart-template`
 ///
 /// Reference: \[OASIS\_TC\_Admin\]; \[OASIS\]
 pub const VND_OASIS_OPENDOCUMENT_CHART_TEMPLATE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oasis.opendocument.chart-template",
+    essence: "application/vnd.oasis.opendocument.chart-template",
+    slash: 11,
 };
 
 /// `application/vnd.oasis.opendocument.database`
@@ -10732,3488 +10732,3488 @@ pub const VND_OASIS_OPENDOCUMENT_CHART_TEMPLATE: Mime = Mime {
 ///
 /// Reference: \[OASIS\_TC\_Admin\]; \[OASIS\]
 pub const VND_OASIS_OPENDOCUMENT_DATABASE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oasis.opendocument.database",
+    essence: "application/vnd.oasis.opendocument.database",
+    slash: 11,
 };
 
 /// `application/vnd.oasis.opendocument.formula`
 ///
 /// Reference: \[OASIS\_TC\_Admin\]; \[OASIS\]
 pub const VND_OASIS_OPENDOCUMENT_FORMULA: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oasis.opendocument.formula",
+    essence: "application/vnd.oasis.opendocument.formula",
+    slash: 11,
 };
 
 /// `application/vnd.oasis.opendocument.formula-template`
 ///
 /// Reference: \[OASIS\_TC\_Admin\]; \[OASIS\]
 pub const VND_OASIS_OPENDOCUMENT_FORMULA_TEMPLATE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oasis.opendocument.formula-template",
+    essence: "application/vnd.oasis.opendocument.formula-template",
+    slash: 11,
 };
 
 /// `application/vnd.oasis.opendocument.graphics`
 ///
 /// Reference: \[OASIS\_TC\_Admin\]; \[OASIS\]
 pub const VND_OASIS_OPENDOCUMENT_GRAPHICS: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oasis.opendocument.graphics",
+    essence: "application/vnd.oasis.opendocument.graphics",
+    slash: 11,
 };
 
 /// `application/vnd.oasis.opendocument.graphics-template`
 ///
 /// Reference: \[OASIS\_TC\_Admin\]; \[OASIS\]
 pub const VND_OASIS_OPENDOCUMENT_GRAPHICS_TEMPLATE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oasis.opendocument.graphics-template",
+    essence: "application/vnd.oasis.opendocument.graphics-template",
+    slash: 11,
 };
 
 /// `application/vnd.oasis.opendocument.image`
 ///
 /// Reference: \[OASIS\_TC\_Admin\]; \[OASIS\]
 pub const VND_OASIS_OPENDOCUMENT_IMAGE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oasis.opendocument.image",
+    essence: "application/vnd.oasis.opendocument.image",
+    slash: 11,
 };
 
 /// `application/vnd.oasis.opendocument.image-template`
 ///
 /// Reference: \[OASIS\_TC\_Admin\]; \[OASIS\]
 pub const VND_OASIS_OPENDOCUMENT_IMAGE_TEMPLATE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oasis.opendocument.image-template",
+    essence: "application/vnd.oasis.opendocument.image-template",
+    slash: 11,
 };
 
 /// `application/vnd.oasis.opendocument.presentation`
 ///
 /// Reference: \[OASIS\_TC\_Admin\]; \[OASIS\]
 pub const VND_OASIS_OPENDOCUMENT_PRESENTATION: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oasis.opendocument.presentation",
+    essence: "application/vnd.oasis.opendocument.presentation",
+    slash: 11,
 };
 
 /// `application/vnd.oasis.opendocument.presentation-template`
 ///
 /// Reference: \[OASIS\_TC\_Admin\]; \[OASIS\]
 pub const VND_OASIS_OPENDOCUMENT_PRESENTATION_TEMPLATE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oasis.opendocument.presentation-template",
+    essence: "application/vnd.oasis.opendocument.presentation-template",
+    slash: 11,
 };
 
 /// `application/vnd.oasis.opendocument.spreadsheet`
 ///
 /// Reference: \[OASIS\_TC\_Admin\]; \[OASIS\]
 pub const VND_OASIS_OPENDOCUMENT_SPREADSHEET: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oasis.opendocument.spreadsheet",
+    essence: "application/vnd.oasis.opendocument.spreadsheet",
+    slash: 11,
 };
 
 /// `application/vnd.oasis.opendocument.spreadsheet-template`
 ///
 /// Reference: \[OASIS\_TC\_Admin\]; \[OASIS\]
 pub const VND_OASIS_OPENDOCUMENT_SPREADSHEET_TEMPLATE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oasis.opendocument.spreadsheet-template",
+    essence: "application/vnd.oasis.opendocument.spreadsheet-template",
+    slash: 11,
 };
 
 /// `application/vnd.oasis.opendocument.text`
 ///
 /// Reference: \[OASIS\_TC\_Admin\]; \[OASIS\]
 pub const VND_OASIS_OPENDOCUMENT_TEXT: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oasis.opendocument.text",
+    essence: "application/vnd.oasis.opendocument.text",
+    slash: 11,
 };
 
 /// `application/vnd.oasis.opendocument.text-master`
 ///
 /// Reference: \[OASIS\_TC\_Admin\]; \[OASIS\]
 pub const VND_OASIS_OPENDOCUMENT_TEXT_MASTER: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oasis.opendocument.text-master",
+    essence: "application/vnd.oasis.opendocument.text-master",
+    slash: 11,
 };
 
 /// `application/vnd.oasis.opendocument.text-master-template`
 ///
 /// Reference: \[OASIS\_TC\_Admin\]; \[OASIS\]
 pub const VND_OASIS_OPENDOCUMENT_TEXT_MASTER_TEMPLATE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oasis.opendocument.text-master-template",
+    essence: "application/vnd.oasis.opendocument.text-master-template",
+    slash: 11,
 };
 
 /// `application/vnd.oasis.opendocument.text-template`
 ///
 /// Reference: \[OASIS\_TC\_Admin\]; \[OASIS\]
 pub const VND_OASIS_OPENDOCUMENT_TEXT_TEMPLATE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oasis.opendocument.text-template",
+    essence: "application/vnd.oasis.opendocument.text-template",
+    slash: 11,
 };
 
 /// `application/vnd.oasis.opendocument.text-web`
 ///
 /// Reference: \[OASIS\_TC\_Admin\]; \[OASIS\]
 pub const VND_OASIS_OPENDOCUMENT_TEXT_WEB: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oasis.opendocument.text-web",
+    essence: "application/vnd.oasis.opendocument.text-web",
+    slash: 11,
 };
 
 /// `application/vnd.obn`
 ///
 /// Reference: \[Matthias\_Hessling\]
 pub const VND_OBN: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.obn",
+    essence: "application/vnd.obn",
+    slash: 11,
 };
 
 /// `application/vnd.ocf+cbor`
 ///
 /// Reference: \[Michael\_Koster\]
 pub const VND_OCF_CBOR: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ocf+cbor",
+    essence: "application/vnd.ocf+cbor",
+    slash: 11,
 };
 
 /// `application/vnd.oci.image.manifest.v1+json`
 ///
 /// Reference: \[Steven\_Lasker\]
 pub const VND_OCI_IMAGE_MANIFEST_V1_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oci.image.manifest.v1+json",
+    essence: "application/vnd.oci.image.manifest.v1+json",
+    slash: 11,
 };
 
 /// `application/vnd.oftn.l10n+json`
 ///
 /// Reference: \[Eli\_Grey\]
 pub const VND_OFTN_L10N_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oftn.l10n+json",
+    essence: "application/vnd.oftn.l10n+json",
+    slash: 11,
 };
 
 /// `application/vnd.oipf.contentaccessdownload+xml`
 ///
 /// Reference: \[Claire\_DEsclercs\]
 pub const VND_OIPF_CONTENTACCESSDOWNLOAD_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oipf.contentaccessdownload+xml",
+    essence: "application/vnd.oipf.contentaccessdownload+xml",
+    slash: 11,
 };
 
 /// `application/vnd.oipf.contentaccessstreaming+xml`
 ///
 /// Reference: \[Claire\_DEsclercs\]
 pub const VND_OIPF_CONTENTACCESSSTREAMING_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oipf.contentaccessstreaming+xml",
+    essence: "application/vnd.oipf.contentaccessstreaming+xml",
+    slash: 11,
 };
 
 /// `application/vnd.oipf.cspg-hexbinary`
 ///
 /// Reference: \[Claire\_DEsclercs\]
 pub const VND_OIPF_CSPG_HEXBINARY: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oipf.cspg-hexbinary",
+    essence: "application/vnd.oipf.cspg-hexbinary",
+    slash: 11,
 };
 
 /// `application/vnd.oipf.dae.svg+xml`
 ///
 /// Reference: \[Claire\_DEsclercs\]
 pub const VND_OIPF_DAE_SVG_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oipf.dae.svg+xml",
+    essence: "application/vnd.oipf.dae.svg+xml",
+    slash: 11,
 };
 
 /// `application/vnd.oipf.dae.xhtml+xml`
 ///
 /// Reference: \[Claire\_DEsclercs\]
 pub const VND_OIPF_DAE_XHTML_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oipf.dae.xhtml+xml",
+    essence: "application/vnd.oipf.dae.xhtml+xml",
+    slash: 11,
 };
 
 /// `application/vnd.oipf.mippvcontrolmessage+xml`
 ///
 /// Reference: \[Claire\_DEsclercs\]
 pub const VND_OIPF_MIPPVCONTROLMESSAGE_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oipf.mippvcontrolmessage+xml",
+    essence: "application/vnd.oipf.mippvcontrolmessage+xml",
+    slash: 11,
 };
 
 /// `application/vnd.oipf.pae.gem`
 ///
 /// Reference: \[Claire\_DEsclercs\]
 pub const VND_OIPF_PAE_GEM: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oipf.pae.gem",
+    essence: "application/vnd.oipf.pae.gem",
+    slash: 11,
 };
 
 /// `application/vnd.oipf.spdiscovery+xml`
 ///
 /// Reference: \[Claire\_DEsclercs\]
 pub const VND_OIPF_SPDISCOVERY_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oipf.spdiscovery+xml",
+    essence: "application/vnd.oipf.spdiscovery+xml",
+    slash: 11,
 };
 
 /// `application/vnd.oipf.spdlist+xml`
 ///
 /// Reference: \[Claire\_DEsclercs\]
 pub const VND_OIPF_SPDLIST_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oipf.spdlist+xml",
+    essence: "application/vnd.oipf.spdlist+xml",
+    slash: 11,
 };
 
 /// `application/vnd.oipf.ueprofile+xml`
 ///
 /// Reference: \[Claire\_DEsclercs\]
 pub const VND_OIPF_UEPROFILE_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oipf.ueprofile+xml",
+    essence: "application/vnd.oipf.ueprofile+xml",
+    slash: 11,
 };
 
 /// `application/vnd.oipf.userprofile+xml`
 ///
 /// Reference: \[Claire\_DEsclercs\]
 pub const VND_OIPF_USERPROFILE_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oipf.userprofile+xml",
+    essence: "application/vnd.oipf.userprofile+xml",
+    slash: 11,
 };
 
 /// `application/vnd.olpc-sugar`
 ///
 /// Reference: \[John\_Palmieri\]
 pub const VND_OLPC_SUGAR: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.olpc-sugar",
+    essence: "application/vnd.olpc-sugar",
+    slash: 11,
 };
 
 /// `application/vnd.oma.bcast.associated-procedure-parameter+xml`
 ///
 /// Reference: \[Uwe\_Rauschenbach\]; \[Open\_Mobile\_Naming\_Authority\]
 pub const VND_OMA_BCAST_ASSOCIATED_PROCEDURE_PARAMETER_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oma.bcast.associated-procedure-parameter+xml",
+    essence: "application/vnd.oma.bcast.associated-procedure-parameter+xml",
+    slash: 11,
 };
 
 /// `application/vnd.oma.bcast.drm-trigger+xml`
 ///
 /// Reference: \[Uwe\_Rauschenbach\]; \[Open\_Mobile\_Naming\_Authority\]
 pub const VND_OMA_BCAST_DRM_TRIGGER_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oma.bcast.drm-trigger+xml",
+    essence: "application/vnd.oma.bcast.drm-trigger+xml",
+    slash: 11,
 };
 
 /// `application/vnd.oma.bcast.imd+xml`
 ///
 /// Reference: \[Uwe\_Rauschenbach\]; \[Open\_Mobile\_Naming\_Authority\]
 pub const VND_OMA_BCAST_IMD_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oma.bcast.imd+xml",
+    essence: "application/vnd.oma.bcast.imd+xml",
+    slash: 11,
 };
 
 /// `application/vnd.oma.bcast.ltkm`
 ///
 /// Reference: \[Uwe\_Rauschenbach\]; \[Open\_Mobile\_Naming\_Authority\]
 pub const VND_OMA_BCAST_LTKM: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oma.bcast.ltkm",
+    essence: "application/vnd.oma.bcast.ltkm",
+    slash: 11,
 };
 
 /// `application/vnd.oma.bcast.notification+xml`
 ///
 /// Reference: \[Uwe\_Rauschenbach\]; \[Open\_Mobile\_Naming\_Authority\]
 pub const VND_OMA_BCAST_NOTIFICATION_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oma.bcast.notification+xml",
+    essence: "application/vnd.oma.bcast.notification+xml",
+    slash: 11,
 };
 
 /// `application/vnd.oma.bcast.provisioningtrigger`
 ///
 /// Reference: \[Uwe\_Rauschenbach\]; \[Open\_Mobile\_Naming\_Authority\]
 pub const VND_OMA_BCAST_PROVISIONINGTRIGGER: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oma.bcast.provisioningtrigger",
+    essence: "application/vnd.oma.bcast.provisioningtrigger",
+    slash: 11,
 };
 
 /// `application/vnd.oma.bcast.sgboot`
 ///
 /// Reference: \[Uwe\_Rauschenbach\]; \[Open\_Mobile\_Naming\_Authority\]
 pub const VND_OMA_BCAST_SGBOOT: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oma.bcast.sgboot",
+    essence: "application/vnd.oma.bcast.sgboot",
+    slash: 11,
 };
 
 /// `application/vnd.oma.bcast.sgdd+xml`
 ///
 /// Reference: \[Uwe\_Rauschenbach\]; \[Open\_Mobile\_Naming\_Authority\]
 pub const VND_OMA_BCAST_SGDD_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oma.bcast.sgdd+xml",
+    essence: "application/vnd.oma.bcast.sgdd+xml",
+    slash: 11,
 };
 
 /// `application/vnd.oma.bcast.sgdu`
 ///
 /// Reference: \[Uwe\_Rauschenbach\]; \[Open\_Mobile\_Naming\_Authority\]
 pub const VND_OMA_BCAST_SGDU: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oma.bcast.sgdu",
+    essence: "application/vnd.oma.bcast.sgdu",
+    slash: 11,
 };
 
 /// `application/vnd.oma.bcast.simple-symbol-container`
 ///
 /// Reference: \[Uwe\_Rauschenbach\]; \[Open\_Mobile\_Naming\_Authority\]
 pub const VND_OMA_BCAST_SIMPLE_SYMBOL_CONTAINER: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oma.bcast.simple-symbol-container",
+    essence: "application/vnd.oma.bcast.simple-symbol-container",
+    slash: 11,
 };
 
 /// `application/vnd.oma.bcast.smartcard-trigger+xml`
 ///
 /// Reference: \[Uwe\_Rauschenbach\]; \[Open\_Mobile\_Naming\_Authority\]
 pub const VND_OMA_BCAST_SMARTCARD_TRIGGER_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oma.bcast.smartcard-trigger+xml",
+    essence: "application/vnd.oma.bcast.smartcard-trigger+xml",
+    slash: 11,
 };
 
 /// `application/vnd.oma.bcast.sprov+xml`
 ///
 /// Reference: \[Uwe\_Rauschenbach\]; \[Open\_Mobile\_Naming\_Authority\]
 pub const VND_OMA_BCAST_SPROV_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oma.bcast.sprov+xml",
+    essence: "application/vnd.oma.bcast.sprov+xml",
+    slash: 11,
 };
 
 /// `application/vnd.oma.bcast.stkm`
 ///
 /// Reference: \[Uwe\_Rauschenbach\]; \[Open\_Mobile\_Naming\_Authority\]
 pub const VND_OMA_BCAST_STKM: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oma.bcast.stkm",
+    essence: "application/vnd.oma.bcast.stkm",
+    slash: 11,
 };
 
 /// `application/vnd.oma.cab-address-book+xml`
 ///
 /// Reference: \[Hao\_Wang\]; \[OMA\]
 pub const VND_OMA_CAB_ADDRESS_BOOK_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oma.cab-address-book+xml",
+    essence: "application/vnd.oma.cab-address-book+xml",
+    slash: 11,
 };
 
 /// `application/vnd.oma.cab-feature-handler+xml`
 ///
 /// Reference: \[Hao\_Wang\]; \[OMA\]
 pub const VND_OMA_CAB_FEATURE_HANDLER_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oma.cab-feature-handler+xml",
+    essence: "application/vnd.oma.cab-feature-handler+xml",
+    slash: 11,
 };
 
 /// `application/vnd.oma.cab-pcc+xml`
 ///
 /// Reference: \[Hao\_Wang\]; \[OMA\]
 pub const VND_OMA_CAB_PCC_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oma.cab-pcc+xml",
+    essence: "application/vnd.oma.cab-pcc+xml",
+    slash: 11,
 };
 
 /// `application/vnd.oma.cab-subs-invite+xml`
 ///
 /// Reference: \[Hao\_Wang\]; \[OMA\]
 pub const VND_OMA_CAB_SUBS_INVITE_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oma.cab-subs-invite+xml",
+    essence: "application/vnd.oma.cab-subs-invite+xml",
+    slash: 11,
 };
 
 /// `application/vnd.oma.cab-user-prefs+xml`
 ///
 /// Reference: \[Hao\_Wang\]; \[OMA\]
 pub const VND_OMA_CAB_USER_PREFS_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oma.cab-user-prefs+xml",
+    essence: "application/vnd.oma.cab-user-prefs+xml",
+    slash: 11,
 };
 
 /// `application/vnd.oma.dcd`
 ///
 /// Reference: \[Avi\_Primo\]; \[Open\_Mobile\_Naming\_Authority\]
 pub const VND_OMA_DCD: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oma.dcd",
+    essence: "application/vnd.oma.dcd",
+    slash: 11,
 };
 
 /// `application/vnd.oma.dcdc`
 ///
 /// Reference: \[Avi\_Primo\]; \[Open\_Mobile\_Naming\_Authority\]
 pub const VND_OMA_DCDC: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oma.dcdc",
+    essence: "application/vnd.oma.dcdc",
+    slash: 11,
 };
 
 /// `application/vnd.oma.dd2+xml`
 ///
 /// Reference: \[Jun\_Sato\]; \[Open\_Mobile\_Alliance\_BAC\_DLDRM\_WG\]
 pub const VND_OMA_DD2_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oma.dd2+xml",
+    essence: "application/vnd.oma.dd2+xml",
+    slash: 11,
 };
 
 /// `application/vnd.oma.drm.risd+xml`
 ///
 /// Reference: \[Uwe\_Rauschenbach\]; \[Open\_Mobile\_Naming\_Authority\]
 pub const VND_OMA_DRM_RISD_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oma.drm.risd+xml",
+    essence: "application/vnd.oma.drm.risd+xml",
+    slash: 11,
 };
 
 /// `application/vnd.oma.group-usage-list+xml`
 ///
 /// Reference: \[Sean\_Kelley\]; \[OMA\_Presence\_and\_Availability\_PAG\_WG\]
 pub const VND_OMA_GROUP_USAGE_LIST_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oma.group-usage-list+xml",
+    essence: "application/vnd.oma.group-usage-list+xml",
+    slash: 11,
 };
 
 /// `application/vnd.oma.lwm2m+cbor`
 ///
 /// Reference: \[Open\_Mobile\_Naming\_Authority\]; \[John\_Mudge\]
 pub const VND_OMA_LWM2M_CBOR: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oma.lwm2m+cbor",
+    essence: "application/vnd.oma.lwm2m+cbor",
+    slash: 11,
 };
 
 /// `application/vnd.oma.lwm2m+json`
 ///
 /// Reference: \[Open\_Mobile\_Naming\_Authority\]; \[John\_Mudge\]
 pub const VND_OMA_LWM2M_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oma.lwm2m+json",
+    essence: "application/vnd.oma.lwm2m+json",
+    slash: 11,
 };
 
 /// `application/vnd.oma.lwm2m+tlv`
 ///
 /// Reference: \[Open\_Mobile\_Naming\_Authority\]; \[John\_Mudge\]
 pub const VND_OMA_LWM2M_TLV: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oma.lwm2m+tlv",
+    essence: "application/vnd.oma.lwm2m+tlv",
+    slash: 11,
 };
 
 /// `application/vnd.oma.pal+xml`
 ///
 /// Reference: \[Brian\_McColgan\]; \[Open\_Mobile\_Naming\_Authority\]
 pub const VND_OMA_PAL_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oma.pal+xml",
+    essence: "application/vnd.oma.pal+xml",
+    slash: 11,
 };
 
 /// `application/vnd.oma.poc.detailed-progress-report+xml`
 ///
 /// Reference: \[OMA\_Push\_to\_Talk\_over\_Cellular\_POC\_WG\]
 pub const VND_OMA_POC_DETAILED_PROGRESS_REPORT_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oma.poc.detailed-progress-report+xml",
+    essence: "application/vnd.oma.poc.detailed-progress-report+xml",
+    slash: 11,
 };
 
 /// `application/vnd.oma.poc.final-report+xml`
 ///
 /// Reference: \[OMA\_Push\_to\_Talk\_over\_Cellular\_POC\_WG\]
 pub const VND_OMA_POC_FINAL_REPORT_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oma.poc.final-report+xml",
+    essence: "application/vnd.oma.poc.final-report+xml",
+    slash: 11,
 };
 
 /// `application/vnd.oma.poc.groups+xml`
 ///
 /// Reference: \[Sean\_Kelley\]; \[OMA\_Push\_to\_Talk\_over\_Cellular\_POC\_WG\]
 pub const VND_OMA_POC_GROUPS_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oma.poc.groups+xml",
+    essence: "application/vnd.oma.poc.groups+xml",
+    slash: 11,
 };
 
 /// `application/vnd.oma.poc.invocation-descriptor+xml`
 ///
 /// Reference: \[OMA\_Push\_to\_Talk\_over\_Cellular\_POC\_WG\]
 pub const VND_OMA_POC_INVOCATION_DESCRIPTOR_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oma.poc.invocation-descriptor+xml",
+    essence: "application/vnd.oma.poc.invocation-descriptor+xml",
+    slash: 11,
 };
 
 /// `application/vnd.oma.poc.optimized-progress-report+xml`
 ///
 /// Reference: \[OMA\_Push\_to\_Talk\_over\_Cellular\_POC\_WG\]
 pub const VND_OMA_POC_OPTIMIZED_PROGRESS_REPORT_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oma.poc.optimized-progress-report+xml",
+    essence: "application/vnd.oma.poc.optimized-progress-report+xml",
+    slash: 11,
 };
 
 /// `application/vnd.oma.push`
 ///
 /// Reference: \[Bryan\_Sullivan\]; \[OMA\]
 pub const VND_OMA_PUSH: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oma.push",
+    essence: "application/vnd.oma.push",
+    slash: 11,
 };
 
 /// `application/vnd.oma.scidm.messages+xml`
 ///
 /// Reference: \[Wenjun\_Zeng\]; \[Open\_Mobile\_Naming\_Authority\]
 pub const VND_OMA_SCIDM_MESSAGES_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oma.scidm.messages+xml",
+    essence: "application/vnd.oma.scidm.messages+xml",
+    slash: 11,
 };
 
 /// `application/vnd.oma.xcap-directory+xml`
 ///
 /// Reference: \[Sean\_Kelley\]; \[OMA\_Presence\_and\_Availability\_PAG\_WG\]
 pub const VND_OMA_XCAP_DIRECTORY_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oma.xcap-directory+xml",
+    essence: "application/vnd.oma.xcap-directory+xml",
+    slash: 11,
 };
 
 /// `application/vnd.omads-email+xml`
 ///
 /// Reference: \[OMA\_Data\_Synchronization\_WG\]
 pub const VND_OMADS_EMAIL_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.omads-email+xml",
+    essence: "application/vnd.omads-email+xml",
+    slash: 11,
 };
 
 /// `application/vnd.omads-file+xml`
 ///
 /// Reference: \[OMA\_Data\_Synchronization\_WG\]
 pub const VND_OMADS_FILE_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.omads-file+xml",
+    essence: "application/vnd.omads-file+xml",
+    slash: 11,
 };
 
 /// `application/vnd.omads-folder+xml`
 ///
 /// Reference: \[OMA\_Data\_Synchronization\_WG\]
 pub const VND_OMADS_FOLDER_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.omads-folder+xml",
+    essence: "application/vnd.omads-folder+xml",
+    slash: 11,
 };
 
 /// `application/vnd.omaloc-supl-init`
 ///
 /// Reference: \[Julien\_Grange\]
 pub const VND_OMALOC_SUPL_INIT: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.omaloc-supl-init",
+    essence: "application/vnd.omaloc-supl-init",
+    slash: 11,
 };
 
 /// `application/vnd.oma-scws-config`
 ///
 /// Reference: \[Ilan\_Mahalal\]
 pub const VND_OMA_SCWS_CONFIG: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oma-scws-config",
+    essence: "application/vnd.oma-scws-config",
+    slash: 11,
 };
 
 /// `application/vnd.oma-scws-http-request`
 ///
 /// Reference: \[Ilan\_Mahalal\]
 pub const VND_OMA_SCWS_HTTP_REQUEST: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oma-scws-http-request",
+    essence: "application/vnd.oma-scws-http-request",
+    slash: 11,
 };
 
 /// `application/vnd.oma-scws-http-response`
 ///
 /// Reference: \[Ilan\_Mahalal\]
 pub const VND_OMA_SCWS_HTTP_RESPONSE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oma-scws-http-response",
+    essence: "application/vnd.oma-scws-http-response",
+    slash: 11,
 };
 
 /// `application/vnd.oms.cellular-cose-content+cbor`
 ///
 /// Reference: \[Torben\_Markussen\]; \[OMS-Group\_e.\_V.\]
 pub const VND_OMS_CELLULAR_COSE_CONTENT_CBOR: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oms.cellular-cose-content+cbor",
+    essence: "application/vnd.oms.cellular-cose-content+cbor",
+    slash: 11,
 };
 
 /// `application/vnd.onepager`
 ///
 /// Reference: \[Nathan\_Black\]
 pub const VND_ONEPAGER: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.onepager",
+    essence: "application/vnd.onepager",
+    slash: 11,
 };
 
 /// `application/vnd.onepagertamp`
 ///
 /// Reference: \[Nathan\_Black\]
 pub const VND_ONEPAGERTAMP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.onepagertamp",
+    essence: "application/vnd.onepagertamp",
+    slash: 11,
 };
 
 /// `application/vnd.onepagertamx`
 ///
 /// Reference: \[Nathan\_Black\]
 pub const VND_ONEPAGERTAMX: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.onepagertamx",
+    essence: "application/vnd.onepagertamx",
+    slash: 11,
 };
 
 /// `application/vnd.onepagertat`
 ///
 /// Reference: \[Nathan\_Black\]
 pub const VND_ONEPAGERTAT: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.onepagertat",
+    essence: "application/vnd.onepagertat",
+    slash: 11,
 };
 
 /// `application/vnd.onepagertatp`
 ///
 /// Reference: \[Nathan\_Black\]
 pub const VND_ONEPAGERTATP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.onepagertatp",
+    essence: "application/vnd.onepagertatp",
+    slash: 11,
 };
 
 /// `application/vnd.onepagertatx`
 ///
 /// Reference: \[Nathan\_Black\]
 pub const VND_ONEPAGERTATX: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.onepagertatx",
+    essence: "application/vnd.onepagertatx",
+    slash: 11,
 };
 
 /// `application/vnd.onvif.metadata`
 ///
 /// Reference: \[Hans\_Busch\]
 pub const VND_ONVIF_METADATA: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.onvif.metadata",
+    essence: "application/vnd.onvif.metadata",
+    slash: 11,
 };
 
 /// `application/vnd.ootmm.patch+zip`
 ///
 /// Reference: \[Maxime\_Bacoux\]
 pub const VND_OOTMM_PATCH_ZIP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ootmm.patch+zip",
+    essence: "application/vnd.ootmm.patch+zip",
+    slash: 11,
 };
 
 /// `application/vnd.openblox.game-binary`
 ///
 /// Reference: \[Mark\_Otaris\]
 pub const VND_OPENBLOX_GAME_BINARY: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openblox.game-binary",
+    essence: "application/vnd.openblox.game-binary",
+    slash: 11,
 };
 
 /// `application/vnd.openblox.game+xml`
 ///
 /// Reference: \[Mark\_Otaris\]
 pub const VND_OPENBLOX_GAME_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openblox.game+xml",
+    essence: "application/vnd.openblox.game+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openeye.oeb`
 ///
 /// Reference: \[Craig\_Bruce\]
 pub const VND_OPENEYE_OEB: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openeye.oeb",
+    essence: "application/vnd.openeye.oeb",
+    slash: 11,
 };
 
 /// `application/vnd.openprinttag`
 ///
 /// Reference: \[Daniel\_Čejchan\]
 pub const VND_OPENPRINTTAG: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openprinttag",
+    essence: "application/vnd.openprinttag",
+    slash: 11,
 };
 
 /// `application/vnd.openstreetmap.data+xml`
 ///
 /// Reference: \[Paul\_Norman\]
 pub const VND_OPENSTREETMAP_DATA_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openstreetmap.data+xml",
+    essence: "application/vnd.openstreetmap.data+xml",
+    slash: 11,
 };
 
 /// `application/vnd.opentimestamps.ots`
 ///
 /// Reference: \[Peter\_Todd\]
 pub const VND_OPENTIMESTAMPS_OTS: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.opentimestamps.ots",
+    essence: "application/vnd.opentimestamps.ots",
+    slash: 11,
 };
 
 /// `application/vnd.openvpi.dspx+json`
 ///
 /// Reference: \[Crindzebra\_Sjimo\]
 pub const VND_OPENVPI_DSPX_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openvpi.dspx+json",
+    essence: "application/vnd.openvpi.dspx+json",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.custom-properties+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_CUSTOM_PROPERTIES_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.custom-properties+xml",
+    essence: "application/vnd.openxmlformats-officedocument.custom-properties+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.customXmlProperties+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_CUSTOMXMLPROPERTIES_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.customXmlProperties+xml",
+    essence: "application/vnd.openxmlformats-officedocument.customXmlProperties+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.drawing+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_DRAWING_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.drawing+xml",
+    essence: "application/vnd.openxmlformats-officedocument.drawing+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.drawingml.chart+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_DRAWINGML_CHART_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.drawingml.chart+xml",
+    essence: "application/vnd.openxmlformats-officedocument.drawingml.chart+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.drawingml.chartshapes+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_DRAWINGML_CHARTSHAPES_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.drawingml.chartshapes+xml",
+    essence: "application/vnd.openxmlformats-officedocument.drawingml.chartshapes+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.drawingml.diagramColors+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_DRAWINGML_DIAGRAMCOLORS_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.drawingml.diagramColors+xml",
+    essence: "application/vnd.openxmlformats-officedocument.drawingml.diagramColors+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.drawingml.diagramData+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_DRAWINGML_DIAGRAMDATA_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.drawingml.diagramData+xml",
+    essence: "application/vnd.openxmlformats-officedocument.drawingml.diagramData+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.drawingml.diagramLayout+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_DRAWINGML_DIAGRAMLAYOUT_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.drawingml.diagramLayout+xml",
+    essence: "application/vnd.openxmlformats-officedocument.drawingml.diagramLayout+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.drawingml.diagramStyle+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_DRAWINGML_DIAGRAMSTYLE_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.drawingml.diagramStyle+xml",
+    essence: "application/vnd.openxmlformats-officedocument.drawingml.diagramStyle+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.extended-properties+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_EXTENDED_PROPERTIES_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.extended-properties+xml",
+    essence: "application/vnd.openxmlformats-officedocument.extended-properties+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.presentationml.commentAuthors+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_PRESENTATIONML_COMMENTAUTHORS_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.presentationml.commentAuthors+xml",
+    essence: "application/vnd.openxmlformats-officedocument.presentationml.commentAuthors+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.presentationml.comments+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_PRESENTATIONML_COMMENTS_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.presentationml.comments+xml",
+    essence: "application/vnd.openxmlformats-officedocument.presentationml.comments+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.presentationml.handoutMaster+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_PRESENTATIONML_HANDOUTMASTER_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.presentationml.handoutMaster+xml",
+    essence: "application/vnd.openxmlformats-officedocument.presentationml.handoutMaster+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.presentationml.notesMaster+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_PRESENTATIONML_NOTESMASTER_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.presentationml.notesMaster+xml",
+    essence: "application/vnd.openxmlformats-officedocument.presentationml.notesMaster+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.presentationml.notesSlide+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_PRESENTATIONML_NOTESSLIDE_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.presentationml.notesSlide+xml",
+    essence: "application/vnd.openxmlformats-officedocument.presentationml.notesSlide+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.presentationml.presentation`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_PRESENTATIONML_PRESENTATION: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.presentationml.presentation",
+    essence: "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.presentationml.presentation.main+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_PRESENTATIONML_PRESENTATION_MAIN_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.presentationml.presentation.main+xml",
+    essence: "application/vnd.openxmlformats-officedocument.presentationml.presentation.main+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.presentationml.presProps+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_PRESENTATIONML_PRESPROPS_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.presentationml.presProps+xml",
+    essence: "application/vnd.openxmlformats-officedocument.presentationml.presProps+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.presentationml.slide`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_PRESENTATIONML_SLIDE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.presentationml.slide",
+    essence: "application/vnd.openxmlformats-officedocument.presentationml.slide",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.presentationml.slide+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_PRESENTATIONML_SLIDE_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.presentationml.slide+xml",
+    essence: "application/vnd.openxmlformats-officedocument.presentationml.slide+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.presentationml.slideLayout+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_PRESENTATIONML_SLIDELAYOUT_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.presentationml.slideLayout+xml",
+    essence: "application/vnd.openxmlformats-officedocument.presentationml.slideLayout+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.presentationml.slideMaster+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_PRESENTATIONML_SLIDEMASTER_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.presentationml.slideMaster+xml",
+    essence: "application/vnd.openxmlformats-officedocument.presentationml.slideMaster+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.presentationml.slideshow`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_PRESENTATIONML_SLIDESHOW: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.presentationml.slideshow",
+    essence: "application/vnd.openxmlformats-officedocument.presentationml.slideshow",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.presentationml.slideshow.main+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_PRESENTATIONML_SLIDESHOW_MAIN_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.presentationml.slideshow.main+xml",
+    essence: "application/vnd.openxmlformats-officedocument.presentationml.slideshow.main+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.presentationml.slideUpdateInfo+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_PRESENTATIONML_SLIDEUPDATEINFO_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.presentationml.slideUpdateInfo+xml",
+    essence: "application/vnd.openxmlformats-officedocument.presentationml.slideUpdateInfo+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.presentationml.tableStyles+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_PRESENTATIONML_TABLESTYLES_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.presentationml.tableStyles+xml",
+    essence: "application/vnd.openxmlformats-officedocument.presentationml.tableStyles+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.presentationml.tags+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_PRESENTATIONML_TAGS_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.presentationml.tags+xml",
+    essence: "application/vnd.openxmlformats-officedocument.presentationml.tags+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.presentationml.template`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_PRESENTATIONML_TEMPLATE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.presentationml.template",
+    essence: "application/vnd.openxmlformats-officedocument.presentationml.template",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.presentationml.template.main+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_PRESENTATIONML_TEMPLATE_MAIN_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.presentationml.template.main+xml",
+    essence: "application/vnd.openxmlformats-officedocument.presentationml.template.main+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.presentationml.viewProps+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_PRESENTATIONML_VIEWPROPS_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.presentationml.viewProps+xml",
+    essence: "application/vnd.openxmlformats-officedocument.presentationml.viewProps+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.spreadsheetml.calcChain+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_SPREADSHEETML_CALCCHAIN_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.spreadsheetml.calcChain+xml",
+    essence: "application/vnd.openxmlformats-officedocument.spreadsheetml.calcChain+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.spreadsheetml.chartsheet+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_SPREADSHEETML_CHARTSHEET_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.spreadsheetml.chartsheet+xml",
+    essence: "application/vnd.openxmlformats-officedocument.spreadsheetml.chartsheet+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.spreadsheetml.comments+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_SPREADSHEETML_COMMENTS_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.spreadsheetml.comments+xml",
+    essence: "application/vnd.openxmlformats-officedocument.spreadsheetml.comments+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.spreadsheetml.connections+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_SPREADSHEETML_CONNECTIONS_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.spreadsheetml.connections+xml",
+    essence: "application/vnd.openxmlformats-officedocument.spreadsheetml.connections+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.spreadsheetml.dialogsheet+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_SPREADSHEETML_DIALOGSHEET_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.spreadsheetml.dialogsheet+xml",
+    essence: "application/vnd.openxmlformats-officedocument.spreadsheetml.dialogsheet+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.spreadsheetml.externalLink+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_SPREADSHEETML_EXTERNALLINK_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.spreadsheetml.externalLink+xml",
+    essence: "application/vnd.openxmlformats-officedocument.spreadsheetml.externalLink+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.spreadsheetml.pivotCacheDefinition+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_SPREADSHEETML_PIVOTCACHEDEFINITION_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.spreadsheetml.pivotCacheDefinition+xml",
+    essence: "application/vnd.openxmlformats-officedocument.spreadsheetml.pivotCacheDefinition+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.spreadsheetml.pivotCacheRecords+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_SPREADSHEETML_PIVOTCACHERECORDS_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.spreadsheetml.pivotCacheRecords+xml",
+    essence: "application/vnd.openxmlformats-officedocument.spreadsheetml.pivotCacheRecords+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.spreadsheetml.pivotTable+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_SPREADSHEETML_PIVOTTABLE_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.spreadsheetml.pivotTable+xml",
+    essence: "application/vnd.openxmlformats-officedocument.spreadsheetml.pivotTable+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.spreadsheetml.queryTable+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_SPREADSHEETML_QUERYTABLE_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.spreadsheetml.queryTable+xml",
+    essence: "application/vnd.openxmlformats-officedocument.spreadsheetml.queryTable+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.spreadsheetml.revisionHeaders+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_SPREADSHEETML_REVISIONHEADERS_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.spreadsheetml.revisionHeaders+xml",
+    essence: "application/vnd.openxmlformats-officedocument.spreadsheetml.revisionHeaders+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.spreadsheetml.revisionLog+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_SPREADSHEETML_REVISIONLOG_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.spreadsheetml.revisionLog+xml",
+    essence: "application/vnd.openxmlformats-officedocument.spreadsheetml.revisionLog+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.spreadsheetml.sharedStrings+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_SPREADSHEETML_SHAREDSTRINGS_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.spreadsheetml.sharedStrings+xml",
+    essence: "application/vnd.openxmlformats-officedocument.spreadsheetml.sharedStrings+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.spreadsheetml.sheet`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_SPREADSHEETML_SHEET: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    essence: "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_SPREADSHEETML_SHEET_MAIN_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml",
+    essence: "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.spreadsheetml.sheetMetadata+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_SPREADSHEETML_SHEETMETADATA_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.spreadsheetml.sheetMetadata+xml",
+    essence: "application/vnd.openxmlformats-officedocument.spreadsheetml.sheetMetadata+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_SPREADSHEETML_STYLES_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.spreadsheetml.styles+xml",
+    essence: "application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.spreadsheetml.table+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_SPREADSHEETML_TABLE_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.spreadsheetml.table+xml",
+    essence: "application/vnd.openxmlformats-officedocument.spreadsheetml.table+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.spreadsheetml.tableSingleCells+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_SPREADSHEETML_TABLESINGLECELLS_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.spreadsheetml.tableSingleCells+xml",
+    essence: "application/vnd.openxmlformats-officedocument.spreadsheetml.tableSingleCells+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.spreadsheetml.template`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_SPREADSHEETML_TEMPLATE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.spreadsheetml.template",
+    essence: "application/vnd.openxmlformats-officedocument.spreadsheetml.template",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.spreadsheetml.template.main+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_SPREADSHEETML_TEMPLATE_MAIN_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.spreadsheetml.template.main+xml",
+    essence: "application/vnd.openxmlformats-officedocument.spreadsheetml.template.main+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.spreadsheetml.userNames+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_SPREADSHEETML_USERNAMES_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.spreadsheetml.userNames+xml",
+    essence: "application/vnd.openxmlformats-officedocument.spreadsheetml.userNames+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.spreadsheetml.volatileDependencies+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_SPREADSHEETML_VOLATILEDEPENDENCIES_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.spreadsheetml.volatileDependencies+xml",
+    essence: "application/vnd.openxmlformats-officedocument.spreadsheetml.volatileDependencies+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_SPREADSHEETML_WORKSHEET_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml",
+    essence: "application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.theme+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_THEME_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.theme+xml",
+    essence: "application/vnd.openxmlformats-officedocument.theme+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.themeOverride+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_THEMEOVERRIDE_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.themeOverride+xml",
+    essence: "application/vnd.openxmlformats-officedocument.themeOverride+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.vmlDrawing`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_VMLDRAWING: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.vmlDrawing",
+    essence: "application/vnd.openxmlformats-officedocument.vmlDrawing",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.wordprocessingml.comments+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_WORDPROCESSINGML_COMMENTS_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.wordprocessingml.comments+xml",
+    essence: "application/vnd.openxmlformats-officedocument.wordprocessingml.comments+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.wordprocessingml.document`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_WORDPROCESSINGML_DOCUMENT: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.wordprocessingml.document",
+    essence: "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.wordprocessingml.document.glossary+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_WORDPROCESSINGML_DOCUMENT_GLOSSARY_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.wordprocessingml.document.glossary+xml",
+    essence: "application/vnd.openxmlformats-officedocument.wordprocessingml.document.glossary+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_WORDPROCESSINGML_DOCUMENT_MAIN_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml",
+    essence: "application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.wordprocessingml.endnotes+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_WORDPROCESSINGML_ENDNOTES_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.wordprocessingml.endnotes+xml",
+    essence: "application/vnd.openxmlformats-officedocument.wordprocessingml.endnotes+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.wordprocessingml.fontTable+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_WORDPROCESSINGML_FONTTABLE_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.wordprocessingml.fontTable+xml",
+    essence: "application/vnd.openxmlformats-officedocument.wordprocessingml.fontTable+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.wordprocessingml.footer+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_WORDPROCESSINGML_FOOTER_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.wordprocessingml.footer+xml",
+    essence: "application/vnd.openxmlformats-officedocument.wordprocessingml.footer+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.wordprocessingml.footnotes+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_WORDPROCESSINGML_FOOTNOTES_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.wordprocessingml.footnotes+xml",
+    essence: "application/vnd.openxmlformats-officedocument.wordprocessingml.footnotes+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.wordprocessingml.numbering+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_WORDPROCESSINGML_NUMBERING_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.wordprocessingml.numbering+xml",
+    essence: "application/vnd.openxmlformats-officedocument.wordprocessingml.numbering+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.wordprocessingml.settings+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_WORDPROCESSINGML_SETTINGS_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.wordprocessingml.settings+xml",
+    essence: "application/vnd.openxmlformats-officedocument.wordprocessingml.settings+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.wordprocessingml.styles+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_WORDPROCESSINGML_STYLES_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.wordprocessingml.styles+xml",
+    essence: "application/vnd.openxmlformats-officedocument.wordprocessingml.styles+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.wordprocessingml.template`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_WORDPROCESSINGML_TEMPLATE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.wordprocessingml.template",
+    essence: "application/vnd.openxmlformats-officedocument.wordprocessingml.template",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.wordprocessingml.template.main+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_WORDPROCESSINGML_TEMPLATE_MAIN_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.wordprocessingml.template.main+xml",
+    essence: "application/vnd.openxmlformats-officedocument.wordprocessingml.template.main+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-officedocument.wordprocessingml.webSettings+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_OFFICEDOCUMENT_WORDPROCESSINGML_WEBSETTINGS_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-officedocument.wordprocessingml.webSettings+xml",
+    essence: "application/vnd.openxmlformats-officedocument.wordprocessingml.webSettings+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-package.core-properties+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_PACKAGE_CORE_PROPERTIES_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-package.core-properties+xml",
+    essence: "application/vnd.openxmlformats-package.core-properties+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-package.digital-signature-xmlsignature+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_PACKAGE_DIGITAL_SIGNATURE_XMLSIGNATURE_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-package.digital-signature-xmlsignature+xml",
+    essence: "application/vnd.openxmlformats-package.digital-signature-xmlsignature+xml",
+    slash: 11,
 };
 
 /// `application/vnd.openxmlformats-package.relationships+xml`
 ///
 /// Reference: \[Makoto\_Murata\]
 pub const VND_OPENXMLFORMATS_PACKAGE_RELATIONSHIPS_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.openxmlformats-package.relationships+xml",
+    essence: "application/vnd.openxmlformats-package.relationships+xml",
+    slash: 11,
 };
 
 /// `application/vnd.oracle.resource+json`
 ///
 /// Reference: \[Ning\_Dong\]
 pub const VND_ORACLE_RESOURCE_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oracle.resource+json",
+    essence: "application/vnd.oracle.resource+json",
+    slash: 11,
 };
 
 /// `application/vnd.orange.indata`
 ///
 /// Reference: \[CHATRAS\_Bruno\]
 pub const VND_ORANGE_INDATA: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.orange.indata",
+    essence: "application/vnd.orange.indata",
+    slash: 11,
 };
 
 /// `application/vnd.osa.netdeploy`
 ///
 /// Reference: \[Steven\_Klos\]
 pub const VND_OSA_NETDEPLOY: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.osa.netdeploy",
+    essence: "application/vnd.osa.netdeploy",
+    slash: 11,
 };
 
 /// `application/vnd.osgeo.mapguide.package`
 ///
 /// Reference: \[Jason\_Birch\]
 pub const VND_OSGEO_MAPGUIDE_PACKAGE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.osgeo.mapguide.package",
+    essence: "application/vnd.osgeo.mapguide.package",
+    slash: 11,
 };
 
 /// `application/vnd.osgi.bundle`
 ///
 /// Reference: \[Peter\_Kriens\]
 pub const VND_OSGI_BUNDLE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.osgi.bundle",
+    essence: "application/vnd.osgi.bundle",
+    slash: 11,
 };
 
 /// `application/vnd.osgi.dp`
 ///
 /// Reference: \[Peter\_Kriens\]
 pub const VND_OSGI_DP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.osgi.dp",
+    essence: "application/vnd.osgi.dp",
+    slash: 11,
 };
 
 /// `application/vnd.osgi.subsystem`
 ///
 /// Reference: \[Peter\_Kriens\]
 pub const VND_OSGI_SUBSYSTEM: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.osgi.subsystem",
+    essence: "application/vnd.osgi.subsystem",
+    slash: 11,
 };
 
 /// `application/vnd.otps.ct-kip+xml`
 ///
 /// Reference: \[Magnus\_Nystrom\]
 pub const VND_OTPS_CT_KIP_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.otps.ct-kip+xml",
+    essence: "application/vnd.otps.ct-kip+xml",
+    slash: 11,
 };
 
 /// `application/vnd.oxli.countgraph`
 ///
 /// Reference: \[C.\_Titus\_Brown\]
 pub const VND_OXLI_COUNTGRAPH: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.oxli.countgraph",
+    essence: "application/vnd.oxli.countgraph",
+    slash: 11,
 };
 
 /// `application/vnd.pagerduty+json`
 ///
 /// Reference: \[Steve\_Rice\]
 pub const VND_PAGERDUTY_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.pagerduty+json",
+    essence: "application/vnd.pagerduty+json",
+    slash: 11,
 };
 
 /// `application/vnd.palm`
 ///
 /// Reference: \[Gavin\_Peacock\]
 pub const VND_PALM: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.palm",
+    essence: "application/vnd.palm",
+    slash: 11,
 };
 
 /// `application/vnd.panoply`
 ///
 /// Reference: \[Natarajan\_Balasundara\]
 pub const VND_PANOPLY: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.panoply",
+    essence: "application/vnd.panoply",
+    slash: 11,
 };
 
 /// `application/vnd.paos.xml`
 ///
 /// Reference: \[John\_Kemp\]
 pub const VND_PAOS_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.paos.xml",
+    essence: "application/vnd.paos.xml",
+    slash: 11,
 };
 
 /// `application/vnd.pasti-stx-disk-image`
 ///
 /// Reference: \[Thomas\_Huth\]
 pub const VND_PASTI_STX_DISK_IMAGE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.pasti-stx-disk-image",
+    essence: "application/vnd.pasti-stx-disk-image",
+    slash: 11,
 };
 
 /// `application/vnd.patentdive`
 ///
 /// Reference: \[Christian\_Trosclair\]
 pub const VND_PATENTDIVE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.patentdive",
+    essence: "application/vnd.patentdive",
+    slash: 11,
 };
 
 /// `application/vnd.patientecommsdoc`
 ///
 /// Reference: \[Andrew\_David\_Kendall\]
 pub const VND_PATIENTECOMMSDOC: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.patientecommsdoc",
+    essence: "application/vnd.patientecommsdoc",
+    slash: 11,
 };
 
 /// `application/vnd.pawaafile`
 ///
 /// Reference: \[Prakash\_Baskaran\]
 pub const VND_PAWAAFILE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.pawaafile",
+    essence: "application/vnd.pawaafile",
+    slash: 11,
 };
 
 /// `application/vnd.pcos`
 ///
 /// Reference: \[Slawomir\_Lisznianski\]
 pub const VND_PCOS: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.pcos",
+    essence: "application/vnd.pcos",
+    slash: 11,
 };
 
 /// `application/vnd.pebblestream.psosf+zip`
 ///
 /// Reference: \[Bediako\_George\]
 pub const VND_PEBBLESTREAM_PSOSF_ZIP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.pebblestream.psosf+zip",
+    essence: "application/vnd.pebblestream.psosf+zip",
+    slash: 11,
 };
 
 /// `application/vnd.penguin-pn.theuip`
 ///
 /// Reference: \[Penguin\_Web\_Messaging\_Maintainer\]
 pub const VND_PENGUIN_PN_THEUIP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.penguin-pn.theuip",
+    essence: "application/vnd.penguin-pn.theuip",
+    slash: 11,
 };
 
 /// `application/vnd.pg.format`
 ///
 /// Reference: \[April\_Gandert\]
 pub const VND_PG_FORMAT: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.pg.format",
+    essence: "application/vnd.pg.format",
+    slash: 11,
 };
 
 /// `application/vnd.pg.osasli`
 ///
 /// Reference: \[April\_Gandert\]
 pub const VND_PG_OSASLI: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.pg.osasli",
+    essence: "application/vnd.pg.osasli",
+    slash: 11,
 };
 
 /// `application/vnd.phbk+xml`
 ///
 /// Reference: \[Lost\_Idea\_Experiments\]
 pub const VND_PHBK_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.phbk+xml",
+    essence: "application/vnd.phbk+xml",
+    slash: 11,
 };
 
 /// `application/vnd.piaccess.application-licence`
 ///
 /// Reference: \[Lucas\_Maneos\]
 pub const VND_PIACCESS_APPLICATION_LICENCE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.piaccess.application-licence",
+    essence: "application/vnd.piaccess.application-licence",
+    slash: 11,
 };
 
 /// `application/vnd.picsel`
 ///
 /// Reference: \[Giuseppe\_Naccarato\]
 pub const VND_PICSEL: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.picsel",
+    essence: "application/vnd.picsel",
+    slash: 11,
 };
 
 /// `application/vnd.pmi.widget`
 ///
 /// Reference: \[Rhys\_Lewis\]
 pub const VND_PMI_WIDGET: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.pmi.widget",
+    essence: "application/vnd.pmi.widget",
+    slash: 11,
 };
 
 /// `application/vnd.pmtiles`
 ///
 /// Reference: \[Sascha\_Brawer\]
 pub const VND_PMTILES: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.pmtiles",
+    essence: "application/vnd.pmtiles",
+    slash: 11,
 };
 
 /// `application/vnd.poc.group-advertisement+xml`
 ///
 /// Reference: \[Sean\_Kelley\]; \[OMA\_Push\_to\_Talk\_over\_Cellular\_POC\_WG\]
 pub const VND_POC_GROUP_ADVERTISEMENT_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.poc.group-advertisement+xml",
+    essence: "application/vnd.poc.group-advertisement+xml",
+    slash: 11,
 };
 
 /// `application/vnd.pocketlearn`
 ///
 /// Reference: \[Jorge\_Pando\]
 pub const VND_POCKETLEARN: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.pocketlearn",
+    essence: "application/vnd.pocketlearn",
+    slash: 11,
 };
 
 /// `application/vnd.portableweb+zip`
 ///
 /// Reference: \[Omprakash\_Selvaraj\]
 pub const VND_PORTABLEWEB_ZIP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.portableweb+zip",
+    essence: "application/vnd.portableweb+zip",
+    slash: 11,
 };
 
 /// `application/vnd.powerbuilder6`
 ///
 /// Reference: \[David\_Guy\]
 pub const VND_POWERBUILDER6: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.powerbuilder6",
+    essence: "application/vnd.powerbuilder6",
+    slash: 11,
 };
 
 /// `application/vnd.powerbuilder6-s`
 ///
 /// Reference: \[David\_Guy\]
 pub const VND_POWERBUILDER6_S: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.powerbuilder6-s",
+    essence: "application/vnd.powerbuilder6-s",
+    slash: 11,
 };
 
 /// `application/vnd.powerbuilder7`
 ///
 /// Reference: \[Reed\_Shilts\]
 pub const VND_POWERBUILDER7: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.powerbuilder7",
+    essence: "application/vnd.powerbuilder7",
+    slash: 11,
 };
 
 /// `application/vnd.powerbuilder75`
 ///
 /// Reference: \[Reed\_Shilts\]
 pub const VND_POWERBUILDER75: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.powerbuilder75",
+    essence: "application/vnd.powerbuilder75",
+    slash: 11,
 };
 
 /// `application/vnd.powerbuilder75-s`
 ///
 /// Reference: \[Reed\_Shilts\]
 pub const VND_POWERBUILDER75_S: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.powerbuilder75-s",
+    essence: "application/vnd.powerbuilder75-s",
+    slash: 11,
 };
 
 /// `application/vnd.powerbuilder7-s`
 ///
 /// Reference: \[Reed\_Shilts\]
 pub const VND_POWERBUILDER7_S: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.powerbuilder7-s",
+    essence: "application/vnd.powerbuilder7-s",
+    slash: 11,
 };
 
 /// `application/vnd.pp.systemverify+xml`
 ///
 /// Reference: \[Graham\_Leggett\]
 pub const VND_PP_SYSTEMVERIFY_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.pp.systemverify+xml",
+    essence: "application/vnd.pp.systemverify+xml",
+    slash: 11,
 };
 
 /// `application/vnd.preminet`
 ///
 /// Reference: \[Juoko\_Tenhunen\]
 pub const VND_PREMINET: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.preminet",
+    essence: "application/vnd.preminet",
+    slash: 11,
 };
 
 /// `application/vnd.previewsystems.box`
 ///
 /// Reference: \[Roman\_Smolgovsky\]
 pub const VND_PREVIEWSYSTEMS_BOX: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.previewsystems.box",
+    essence: "application/vnd.previewsystems.box",
+    slash: 11,
 };
 
 /// `application/vnd.prismatic`
 ///
 /// Reference: \[Thomas\_Hern\]
 pub const VND_PRISMATIC: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.prismatic",
+    essence: "application/vnd.prismatic",
+    slash: 11,
 };
 
 /// `application/vnd.prml+yaml`
 ///
 /// Reference: \[Cüneyt\_Öztürk\]
 pub const VND_PRML_YAML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.prml+yaml",
+    essence: "application/vnd.prml+yaml",
+    slash: 11,
 };
 
 /// `application/vnd.project-graph`
 ///
 /// Reference: \[Tianyu\_Zhang\]
 pub const VND_PROJECT_GRAPH: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.project-graph",
+    essence: "application/vnd.project-graph",
+    slash: 11,
 };
 
 /// `application/vnd.proteus.magazine`
 ///
 /// Reference: \[Pete\_Hoch\]
 pub const VND_PROTEUS_MAGAZINE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.proteus.magazine",
+    essence: "application/vnd.proteus.magazine",
+    slash: 11,
 };
 
 /// `application/vnd.psfs`
 ///
 /// Reference: \[Kristopher\_Durski\]
 pub const VND_PSFS: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.psfs",
+    essence: "application/vnd.psfs",
+    slash: 11,
 };
 
 /// `application/vnd.pt.mundusmundi`
 ///
 /// Reference: \[Igor\_Lima\_Bolacha\_Severino\]
 pub const VND_PT_MUNDUSMUNDI: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.pt.mundusmundi",
+    essence: "application/vnd.pt.mundusmundi",
+    slash: 11,
 };
 
 /// `application/vnd.publishare-delta-tree`
 ///
 /// Reference: \[Oren\_Ben-Kiki\]
 pub const VND_PUBLISHARE_DELTA_TREE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.publishare-delta-tree",
+    essence: "application/vnd.publishare-delta-tree",
+    slash: 11,
 };
 
 /// `application/vnd.pvi.ptid1`
 ///
 /// Reference: \[Charles\_P.\_Lamb\]
 pub const VND_PVI_PTID1: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.pvi.ptid1",
+    essence: "application/vnd.pvi.ptid1",
+    slash: 11,
 };
 
 /// `application/vnd.pwg-multiplexed`
 ///
 /// Reference: \[RFC 3391\]
 pub const VND_PWG_MULTIPLEXED: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.pwg-multiplexed",
+    essence: "application/vnd.pwg-multiplexed",
+    slash: 11,
 };
 
 /// `application/vnd.pwg-xhtml-print+xml`
 ///
 /// Reference: \[Don\_Wright\]
 pub const VND_PWG_XHTML_PRINT_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.pwg-xhtml-print+xml",
+    essence: "application/vnd.pwg-xhtml-print+xml",
+    slash: 11,
 };
 
 /// `application/vnd.pyon+json`
 ///
 /// Reference: \[Eduardo\_Rodrigues\]
 pub const VND_PYON_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.pyon+json",
+    essence: "application/vnd.pyon+json",
+    slash: 11,
 };
 
 /// `application/vnd.qualcomm.brew-app-res`
 ///
 /// Reference: \[Glenn\_Forrester\]
 pub const VND_QUALCOMM_BREW_APP_RES: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.qualcomm.brew-app-res",
+    essence: "application/vnd.qualcomm.brew-app-res",
+    slash: 11,
 };
 
 /// `application/vnd.quantumsequrity.qnsqy`
 ///
 /// Reference: \[Quantum\_Sequrity\]
 pub const VND_QUANTUMSEQURITY_QNSQY: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.quantumsequrity.qnsqy",
+    essence: "application/vnd.quantumsequrity.qnsqy",
+    slash: 11,
 };
 
 /// `application/vnd.quarantainenet`
 ///
 /// Reference: \[Casper\_Joost\_Eyckelhof\]
 pub const VND_QUARANTAINENET: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.quarantainenet",
+    essence: "application/vnd.quarantainenet",
+    slash: 11,
 };
 
 /// `application/vnd.Quark.QuarkXPress`
 ///
 /// Reference: \[Hannes\_Scheidler\]
 pub const VND_QUARK_QUARKXPRESS: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.Quark.QuarkXPress",
+    essence: "application/vnd.Quark.QuarkXPress",
+    slash: 11,
 };
 
 /// `application/vnd.quobject-quoxdocument`
 ///
 /// Reference: \[Matthias\_Ludwig\]
 pub const VND_QUOBJECT_QUOXDOCUMENT: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.quobject-quoxdocument",
+    essence: "application/vnd.quobject-quoxdocument",
+    slash: 11,
 };
 
 /// `application/vnd.R74n.sandboxels+json`
 ///
 /// Reference: \[R74n\]
 pub const VND_R74N_SANDBOXELS_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.R74n.sandboxels+json",
+    essence: "application/vnd.R74n.sandboxels+json",
+    slash: 11,
 };
 
 /// `application/vnd.radisys.moml+xml`
 ///
 /// Reference: \[RFC 5707\]
 pub const VND_RADISYS_MOML_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.radisys.moml+xml",
+    essence: "application/vnd.radisys.moml+xml",
+    slash: 11,
 };
 
 /// `application/vnd.radisys.msml-audit-conf+xml`
 ///
 /// Reference: \[RFC 5707\]
 pub const VND_RADISYS_MSML_AUDIT_CONF_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.radisys.msml-audit-conf+xml",
+    essence: "application/vnd.radisys.msml-audit-conf+xml",
+    slash: 11,
 };
 
 /// `application/vnd.radisys.msml-audit-conn+xml`
 ///
 /// Reference: \[RFC 5707\]
 pub const VND_RADISYS_MSML_AUDIT_CONN_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.radisys.msml-audit-conn+xml",
+    essence: "application/vnd.radisys.msml-audit-conn+xml",
+    slash: 11,
 };
 
 /// `application/vnd.radisys.msml-audit-dialog+xml`
 ///
 /// Reference: \[RFC 5707\]
 pub const VND_RADISYS_MSML_AUDIT_DIALOG_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.radisys.msml-audit-dialog+xml",
+    essence: "application/vnd.radisys.msml-audit-dialog+xml",
+    slash: 11,
 };
 
 /// `application/vnd.radisys.msml-audit-stream+xml`
 ///
 /// Reference: \[RFC 5707\]
 pub const VND_RADISYS_MSML_AUDIT_STREAM_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.radisys.msml-audit-stream+xml",
+    essence: "application/vnd.radisys.msml-audit-stream+xml",
+    slash: 11,
 };
 
 /// `application/vnd.radisys.msml-audit+xml`
 ///
 /// Reference: \[RFC 5707\]
 pub const VND_RADISYS_MSML_AUDIT_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.radisys.msml-audit+xml",
+    essence: "application/vnd.radisys.msml-audit+xml",
+    slash: 11,
 };
 
 /// `application/vnd.radisys.msml-conf+xml`
 ///
 /// Reference: \[RFC 5707\]
 pub const VND_RADISYS_MSML_CONF_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.radisys.msml-conf+xml",
+    essence: "application/vnd.radisys.msml-conf+xml",
+    slash: 11,
 };
 
 /// `application/vnd.radisys.msml-dialog-base+xml`
 ///
 /// Reference: \[RFC 5707\]
 pub const VND_RADISYS_MSML_DIALOG_BASE_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.radisys.msml-dialog-base+xml",
+    essence: "application/vnd.radisys.msml-dialog-base+xml",
+    slash: 11,
 };
 
 /// `application/vnd.radisys.msml-dialog-fax-detect+xml`
 ///
 /// Reference: \[RFC 5707\]
 pub const VND_RADISYS_MSML_DIALOG_FAX_DETECT_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.radisys.msml-dialog-fax-detect+xml",
+    essence: "application/vnd.radisys.msml-dialog-fax-detect+xml",
+    slash: 11,
 };
 
 /// `application/vnd.radisys.msml-dialog-fax-sendrecv+xml`
 ///
 /// Reference: \[RFC 5707\]
 pub const VND_RADISYS_MSML_DIALOG_FAX_SENDRECV_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.radisys.msml-dialog-fax-sendrecv+xml",
+    essence: "application/vnd.radisys.msml-dialog-fax-sendrecv+xml",
+    slash: 11,
 };
 
 /// `application/vnd.radisys.msml-dialog-group+xml`
 ///
 /// Reference: \[RFC 5707\]
 pub const VND_RADISYS_MSML_DIALOG_GROUP_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.radisys.msml-dialog-group+xml",
+    essence: "application/vnd.radisys.msml-dialog-group+xml",
+    slash: 11,
 };
 
 /// `application/vnd.radisys.msml-dialog-speech+xml`
 ///
 /// Reference: \[RFC 5707\]
 pub const VND_RADISYS_MSML_DIALOG_SPEECH_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.radisys.msml-dialog-speech+xml",
+    essence: "application/vnd.radisys.msml-dialog-speech+xml",
+    slash: 11,
 };
 
 /// `application/vnd.radisys.msml-dialog-transform+xml`
 ///
 /// Reference: \[RFC 5707\]
 pub const VND_RADISYS_MSML_DIALOG_TRANSFORM_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.radisys.msml-dialog-transform+xml",
+    essence: "application/vnd.radisys.msml-dialog-transform+xml",
+    slash: 11,
 };
 
 /// `application/vnd.radisys.msml-dialog+xml`
 ///
 /// Reference: \[RFC 5707\]
 pub const VND_RADISYS_MSML_DIALOG_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.radisys.msml-dialog+xml",
+    essence: "application/vnd.radisys.msml-dialog+xml",
+    slash: 11,
 };
 
 /// `application/vnd.radisys.msml+xml`
 ///
 /// Reference: \[RFC 5707\]
 pub const VND_RADISYS_MSML_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.radisys.msml+xml",
+    essence: "application/vnd.radisys.msml+xml",
+    slash: 11,
 };
 
 /// `application/vnd.rainstor.data`
 ///
 /// Reference: \[Kevin\_Crook\]
 pub const VND_RAINSTOR_DATA: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.rainstor.data",
+    essence: "application/vnd.rainstor.data",
+    slash: 11,
 };
 
 /// `application/vnd.rapid`
 ///
 /// Reference: \[Etay\_Szekely\]
 pub const VND_RAPID: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.rapid",
+    essence: "application/vnd.rapid",
+    slash: 11,
 };
 
 /// `application/vnd.rar`
 ///
 /// Reference: \[Kim\_Scarborough\]
 pub const VND_RAR: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.rar",
+    essence: "application/vnd.rar",
+    slash: 11,
 };
 
 /// `application/vnd.realvnc.bed`
 ///
 /// Reference: \[Nick\_Reeves\]
 pub const VND_REALVNC_BED: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.realvnc.bed",
+    essence: "application/vnd.realvnc.bed",
+    slash: 11,
 };
 
 /// `application/vnd.recordare.musicxml`
 ///
 /// Reference: \[W3C\_Music\_Notation\_Community\_Group\]
 pub const VND_RECORDARE_MUSICXML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.recordare.musicxml",
+    essence: "application/vnd.recordare.musicxml",
+    slash: 11,
 };
 
 /// `application/vnd.recordare.musicxml+xml`
 ///
 /// Reference: \[W3C\_Music\_Notation\_Community\_Group\]
 pub const VND_RECORDARE_MUSICXML_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.recordare.musicxml+xml",
+    essence: "application/vnd.recordare.musicxml+xml",
+    slash: 11,
 };
 
 /// `application/vnd.rego`
 ///
 /// Reference: \[Anders\_Eknert\]
 pub const VND_REGO: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.rego",
+    essence: "application/vnd.rego",
+    slash: 11,
 };
 
 /// `application/vnd.relpipe`
 ///
 /// Reference: \[Frantisek\_Kucera\]
 pub const VND_RELPIPE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.relpipe",
+    essence: "application/vnd.relpipe",
+    slash: 11,
 };
 
 /// `application/vnd.RenLearn.rlprint`
 ///
 /// Reference: \[James\_Wick\]
 pub const VND_RENLEARN_RLPRINT: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.RenLearn.rlprint",
+    essence: "application/vnd.RenLearn.rlprint",
+    slash: 11,
 };
 
 /// `application/vnd.resilient.logic`
 ///
 /// Reference: \[Benedikt\_Muessig\]
 pub const VND_RESILIENT_LOGIC: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.resilient.logic",
+    essence: "application/vnd.resilient.logic",
+    slash: 11,
 };
 
 /// `application/vnd.restful+json`
 ///
 /// Reference: \[Stephen\_Mizell\]
 pub const VND_RESTFUL_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.restful+json",
+    essence: "application/vnd.restful+json",
+    slash: 11,
 };
 
 /// `application/vnd.rig.cryptonote`
 ///
 /// Reference: \[Ken\_Jibiki\]
 pub const VND_RIG_CRYPTONOTE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.rig.cryptonote",
+    essence: "application/vnd.rig.cryptonote",
+    slash: 11,
 };
 
 /// `application/vnd.route66.link66+xml`
 ///
 /// Reference: \[Sybren\_Kikstra\]
 pub const VND_ROUTE66_LINK66_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.route66.link66+xml",
+    essence: "application/vnd.route66.link66+xml",
+    slash: 11,
 };
 
 /// `application/vnd.rs-274x`
 ///
 /// Reference: \[Lee\_Harding\]
 pub const VND_RS_274X: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.rs-274x",
+    essence: "application/vnd.rs-274x",
+    slash: 11,
 };
 
 /// `application/vnd.ruckus.download`
 ///
 /// Reference: \[Jerry\_Harris\]
 pub const VND_RUCKUS_DOWNLOAD: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ruckus.download",
+    essence: "application/vnd.ruckus.download",
+    slash: 11,
 };
 
 /// `application/vnd.s3sms`
 ///
 /// Reference: \[Lauri\_Tarkkala\]
 pub const VND_S3SMS: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.s3sms",
+    essence: "application/vnd.s3sms",
+    slash: 11,
 };
 
 /// `application/vnd.sailingtracker.track`
 ///
 /// Reference: \[Heikki\_Vesalainen\]
 pub const VND_SAILINGTRACKER_TRACK: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.sailingtracker.track",
+    essence: "application/vnd.sailingtracker.track",
+    slash: 11,
 };
 
 /// `application/vnd.salvanote.sal`
 ///
 /// Reference: \[Geoff\_Ellison\]
 pub const VND_SALVANOTE_SAL: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.salvanote.sal",
+    essence: "application/vnd.salvanote.sal",
+    slash: 11,
 };
 
 /// `application/vnd.sar`
 ///
 /// Reference: \[Markus\_Strehle\]
 pub const VND_SAR: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.sar",
+    essence: "application/vnd.sar",
+    slash: 11,
 };
 
 /// `application/vnd.sbm.cid`
 ///
 /// Reference: \[Shinji\_Kusakari\]
 pub const VND_SBM_CID: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.sbm.cid",
+    essence: "application/vnd.sbm.cid",
+    slash: 11,
 };
 
 /// `application/vnd.sbm.mid2`
 ///
 /// Reference: \[Masanori\_Murai\]
 pub const VND_SBM_MID2: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.sbm.mid2",
+    essence: "application/vnd.sbm.mid2",
+    slash: 11,
 };
 
 /// `application/vnd.scribus`
 ///
 /// Reference: \[Craig\_Bradney\]
 pub const VND_SCRIBUS: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.scribus",
+    essence: "application/vnd.scribus",
+    slash: 11,
 };
 
 /// `application/vnd.sealed.3df`
 ///
 /// Reference: \[John\_Kwan\]
 pub const VND_SEALED_3DF: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.sealed.3df",
+    essence: "application/vnd.sealed.3df",
+    slash: 11,
 };
 
 /// `application/vnd.sealed.csf`
 ///
 /// Reference: \[John\_Kwan\]
 pub const VND_SEALED_CSF: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.sealed.csf",
+    essence: "application/vnd.sealed.csf",
+    slash: 11,
 };
 
 /// `application/vnd.sealed.doc`
 ///
 /// Reference: \[David\_Petersen\]
 pub const VND_SEALED_DOC: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.sealed.doc",
+    essence: "application/vnd.sealed.doc",
+    slash: 11,
 };
 
 /// `application/vnd.sealed.eml`
 ///
 /// Reference: \[David\_Petersen\]
 pub const VND_SEALED_EML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.sealed.eml",
+    essence: "application/vnd.sealed.eml",
+    slash: 11,
 };
 
 /// `application/vnd.sealed.mht`
 ///
 /// Reference: \[David\_Petersen\]
 pub const VND_SEALED_MHT: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.sealed.mht",
+    essence: "application/vnd.sealed.mht",
+    slash: 11,
 };
 
 /// `application/vnd.sealed.net`
 ///
 /// Reference: \[Martin\_Lambert\]
 pub const VND_SEALED_NET: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.sealed.net",
+    essence: "application/vnd.sealed.net",
+    slash: 11,
 };
 
 /// `application/vnd.sealed.ppt`
 ///
 /// Reference: \[David\_Petersen\]
 pub const VND_SEALED_PPT: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.sealed.ppt",
+    essence: "application/vnd.sealed.ppt",
+    slash: 11,
 };
 
 /// `application/vnd.sealed.tiff`
 ///
 /// Reference: \[John\_Kwan\]; \[Martin\_Lambert\]
 pub const VND_SEALED_TIFF: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.sealed.tiff",
+    essence: "application/vnd.sealed.tiff",
+    slash: 11,
 };
 
 /// `application/vnd.sealed.xls`
 ///
 /// Reference: \[David\_Petersen\]
 pub const VND_SEALED_XLS: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.sealed.xls",
+    essence: "application/vnd.sealed.xls",
+    slash: 11,
 };
 
 /// `application/vnd.sealedmedia.softseal.html`
 ///
 /// Reference: \[David\_Petersen\]
 pub const VND_SEALEDMEDIA_SOFTSEAL_HTML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.sealedmedia.softseal.html",
+    essence: "application/vnd.sealedmedia.softseal.html",
+    slash: 11,
 };
 
 /// `application/vnd.sealedmedia.softseal.pdf`
 ///
 /// Reference: \[David\_Petersen\]
 pub const VND_SEALEDMEDIA_SOFTSEAL_PDF: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.sealedmedia.softseal.pdf",
+    essence: "application/vnd.sealedmedia.softseal.pdf",
+    slash: 11,
 };
 
 /// `application/vnd.seemail`
 ///
 /// Reference: \[Steve\_Webb\]
 pub const VND_SEEMAIL: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.seemail",
+    essence: "application/vnd.seemail",
+    slash: 11,
 };
 
 /// `application/vnd.seis+json`
 ///
 /// Reference: \[ICT\_Manager\]
 pub const VND_SEIS_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.seis+json",
+    essence: "application/vnd.seis+json",
+    slash: 11,
 };
 
 /// `application/vnd.sema`
 ///
 /// Reference: \[Anders\_Hansson\]
 pub const VND_SEMA: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.sema",
+    essence: "application/vnd.sema",
+    slash: 11,
 };
 
 /// `application/vnd.semd`
 ///
 /// Reference: \[Anders\_Hansson\]
 pub const VND_SEMD: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.semd",
+    essence: "application/vnd.semd",
+    slash: 11,
 };
 
 /// `application/vnd.semf`
 ///
 /// Reference: \[Anders\_Hansson\]
 pub const VND_SEMF: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.semf",
+    essence: "application/vnd.semf",
+    slash: 11,
 };
 
 /// `application/vnd.shade-save-file`
 ///
 /// Reference: \[Connor\_Horman\]
 pub const VND_SHADE_SAVE_FILE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.shade-save-file",
+    essence: "application/vnd.shade-save-file",
+    slash: 11,
 };
 
 /// `application/vnd.shana.informed.formdata`
 ///
 /// Reference: \[Guy\_Selzler\]
 pub const VND_SHANA_INFORMED_FORMDATA: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.shana.informed.formdata",
+    essence: "application/vnd.shana.informed.formdata",
+    slash: 11,
 };
 
 /// `application/vnd.shana.informed.formtemplate`
 ///
 /// Reference: \[Guy\_Selzler\]
 pub const VND_SHANA_INFORMED_FORMTEMPLATE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.shana.informed.formtemplate",
+    essence: "application/vnd.shana.informed.formtemplate",
+    slash: 11,
 };
 
 /// `application/vnd.shana.informed.interchange`
 ///
 /// Reference: \[Guy\_Selzler\]
 pub const VND_SHANA_INFORMED_INTERCHANGE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.shana.informed.interchange",
+    essence: "application/vnd.shana.informed.interchange",
+    slash: 11,
 };
 
 /// `application/vnd.shana.informed.package`
 ///
 /// Reference: \[Guy\_Selzler\]
 pub const VND_SHANA_INFORMED_PACKAGE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.shana.informed.package",
+    essence: "application/vnd.shana.informed.package",
+    slash: 11,
 };
 
 /// `application/vnd.shootproof+json`
 ///
 /// Reference: \[Ben\_Ramsey\]
 pub const VND_SHOOTPROOF_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.shootproof+json",
+    essence: "application/vnd.shootproof+json",
+    slash: 11,
 };
 
 /// `application/vnd.shopkick+json`
 ///
 /// Reference: \[Ronald\_Jacobs\]
 pub const VND_SHOPKICK_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.shopkick+json",
+    essence: "application/vnd.shopkick+json",
+    slash: 11,
 };
 
 /// `application/vnd.shp`
 ///
 /// Reference: \[Mi\_Tar\]
 pub const VND_SHP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.shp",
+    essence: "application/vnd.shp",
+    slash: 11,
 };
 
 /// `application/vnd.shx`
 ///
 /// Reference: \[Mi\_Tar\]
 pub const VND_SHX: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.shx",
+    essence: "application/vnd.shx",
+    slash: 11,
 };
 
 /// `application/vnd.sigrok.session`
 ///
 /// Reference: \[Uwe\_Hermann\]
 pub const VND_SIGROK_SESSION: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.sigrok.session",
+    essence: "application/vnd.sigrok.session",
+    slash: 11,
 };
 
 /// `application/vnd.SimTech-MindMapper`
 ///
 /// Reference: \[Patrick\_Koh\]
 pub const VND_SIMTECH_MINDMAPPER: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.SimTech-MindMapper",
+    essence: "application/vnd.SimTech-MindMapper",
+    slash: 11,
 };
 
 /// `application/vnd.siren+json`
 ///
 /// Reference: \[Kevin\_Swiber\]
 pub const VND_SIREN_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.siren+json",
+    essence: "application/vnd.siren+json",
+    slash: 11,
 };
 
 /// `application/vnd.sirtx.vmv0`
 ///
 /// Reference: \[Philipp\_Schafft\]
 pub const VND_SIRTX_VMV0: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.sirtx.vmv0",
+    essence: "application/vnd.sirtx.vmv0",
+    slash: 11,
 };
 
 /// `application/vnd.sketchometry`
 ///
 /// Reference: \[Center\_for\_Mobile\_Learning\_with\_Digital\_Technology\]
 pub const VND_SKETCHOMETRY: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.sketchometry",
+    essence: "application/vnd.sketchometry",
+    slash: 11,
 };
 
 /// `application/vnd.smaf`
 ///
 /// Reference: \[Hiroaki\_Takahashi\]
 pub const VND_SMAF: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.smaf",
+    essence: "application/vnd.smaf",
+    slash: 11,
 };
 
 /// `application/vnd.smart.notebook`
 ///
 /// Reference: \[Jonathan\_Neitz\]
 pub const VND_SMART_NOTEBOOK: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.smart.notebook",
+    essence: "application/vnd.smart.notebook",
+    slash: 11,
 };
 
 /// `application/vnd.smart.teacher`
 ///
 /// Reference: \[Michael\_Boyle\]
 pub const VND_SMART_TEACHER: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.smart.teacher",
+    essence: "application/vnd.smart.teacher",
+    slash: 11,
 };
 
 /// `application/vnd.smintio.portals.archive`
 ///
 /// Reference: \[Reinhard\_Holzner\]
 pub const VND_SMINTIO_PORTALS_ARCHIVE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.smintio.portals.archive",
+    essence: "application/vnd.smintio.portals.archive",
+    slash: 11,
 };
 
 /// `application/vnd.snesdev-page-table`
 ///
 /// Reference: \[Connor\_Horman\]
 pub const VND_SNESDEV_PAGE_TABLE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.snesdev-page-table",
+    essence: "application/vnd.snesdev-page-table",
+    slash: 11,
 };
 
 /// `application/vnd.softpres-ipf-disk-image`
 ///
 /// Reference: \[Thomas\_Huth\]
 pub const VND_SOFTPRES_IPF_DISK_IMAGE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.softpres-ipf-disk-image",
+    essence: "application/vnd.softpres-ipf-disk-image",
+    slash: 11,
 };
 
 /// `application/vnd.software602.filler.form+xml`
 ///
 /// Reference: \[Jakub\_Hytka\]; \[Martin\_Vondrous\]
 pub const VND_SOFTWARE602_FILLER_FORM_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.software602.filler.form+xml",
+    essence: "application/vnd.software602.filler.form+xml",
+    slash: 11,
 };
 
 /// `application/vnd.software602.filler.form-xml-zip`
 ///
 /// Reference: \[Jakub\_Hytka\]; \[Martin\_Vondrous\]
 pub const VND_SOFTWARE602_FILLER_FORM_XML_ZIP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.software602.filler.form-xml-zip",
+    essence: "application/vnd.software602.filler.form-xml-zip",
+    slash: 11,
 };
 
 /// `application/vnd.solent.sdkm+xml`
 ///
 /// Reference: \[Cliff\_Gauntlett\]
 pub const VND_SOLENT_SDKM_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.solent.sdkm+xml",
+    essence: "application/vnd.solent.sdkm+xml",
+    slash: 11,
 };
 
 /// `application/vnd.spotfire.dxp`
 ///
 /// Reference: \[Stefan\_Jernberg\]
 pub const VND_SPOTFIRE_DXP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.spotfire.dxp",
+    essence: "application/vnd.spotfire.dxp",
+    slash: 11,
 };
 
 /// `application/vnd.spotfire.sfs`
 ///
 /// Reference: \[Stefan\_Jernberg\]
 pub const VND_SPOTFIRE_SFS: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.spotfire.sfs",
+    essence: "application/vnd.spotfire.sfs",
+    slash: 11,
 };
 
 /// `application/vnd.sqlite3`
 ///
 /// Reference: \[Clemens\_Ladisch\]
 pub const VND_SQLITE3: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.sqlite3",
+    essence: "application/vnd.sqlite3",
+    slash: 11,
 };
 
 /// `application/vnd.sri`
 ///
 /// Reference: \[Huynh\_Canh\_Duongh\]
 pub const VND_SRI: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.sri",
+    essence: "application/vnd.sri",
+    slash: 11,
 };
 
 /// `application/vnd.sss-cod`
 ///
 /// Reference: \[Asang\_Dani\]
 pub const VND_SSS_COD: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.sss-cod",
+    essence: "application/vnd.sss-cod",
+    slash: 11,
 };
 
 /// `application/vnd.sss-dtf`
 ///
 /// Reference: \[Eric\_Bruno\]
 pub const VND_SSS_DTF: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.sss-dtf",
+    essence: "application/vnd.sss-dtf",
+    slash: 11,
 };
 
 /// `application/vnd.sss-ntf`
 ///
 /// Reference: \[Eric\_Bruno\]
 pub const VND_SSS_NTF: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.sss-ntf",
+    essence: "application/vnd.sss-ntf",
+    slash: 11,
 };
 
 /// `application/vnd.stepmania.package`
 ///
 /// Reference: \[Henrik\_Andersson\]
 pub const VND_STEPMANIA_PACKAGE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.stepmania.package",
+    essence: "application/vnd.stepmania.package",
+    slash: 11,
 };
 
 /// `application/vnd.stepmania.stepchart`
 ///
 /// Reference: \[Henrik\_Andersson\]
 pub const VND_STEPMANIA_STEPCHART: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.stepmania.stepchart",
+    essence: "application/vnd.stepmania.stepchart",
+    slash: 11,
 };
 
 /// `application/vnd.street-stream`
 ///
 /// Reference: \[Glenn\_Levitt\]
 pub const VND_STREET_STREAM: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.street-stream",
+    essence: "application/vnd.street-stream",
+    slash: 11,
 };
 
 /// `application/vnd.sun.wadl+xml`
 ///
 /// Reference: \[Marc\_Hadley\]
 pub const VND_SUN_WADL_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.sun.wadl+xml",
+    essence: "application/vnd.sun.wadl+xml",
+    slash: 11,
 };
 
 /// `application/vnd.supercard-pro-disk-image`
 ///
 /// Reference: \[Thomas\_Huth\]
 pub const VND_SUPERCARD_PRO_DISK_IMAGE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.supercard-pro-disk-image",
+    essence: "application/vnd.supercard-pro-disk-image",
+    slash: 11,
 };
 
 /// `application/vnd.superfile.super`
 ///
 /// Reference: \[Shane\_Valdez\]
 pub const VND_SUPERFILE_SUPER: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.superfile.super",
+    essence: "application/vnd.superfile.super",
+    slash: 11,
 };
 
 /// `application/vnd.sus-calendar`
 ///
 /// Reference: \[Jonathan\_Niedfeldt\]
 pub const VND_SUS_CALENDAR: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.sus-calendar",
+    essence: "application/vnd.sus-calendar",
+    slash: 11,
 };
 
 /// `application/vnd.svd`
 ///
 /// Reference: \[Scott\_Becker\]
 pub const VND_SVD: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.svd",
+    essence: "application/vnd.svd",
+    slash: 11,
 };
 
 /// `application/vnd.svr.receipt+json`
 ///
 /// Reference: \[Jason\_Volk\]
 pub const VND_SVR_RECEIPT_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.svr.receipt+json",
+    essence: "application/vnd.svr.receipt+json",
+    slash: 11,
 };
 
 /// `application/vnd.swiftview-ics`
 ///
 /// Reference: \[Glenn\_Widener\]
 pub const VND_SWIFTVIEW_ICS: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.swiftview-ics",
+    essence: "application/vnd.swiftview-ics",
+    slash: 11,
 };
 
 /// `application/vnd.sybyl.mol2`
 ///
 /// Reference: \[Finn\_Rayk\_Gärtner\]
 pub const VND_SYBYL_MOL2: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.sybyl.mol2",
+    essence: "application/vnd.sybyl.mol2",
+    slash: 11,
 };
 
 /// `application/vnd.sycle+xml`
 ///
 /// Reference: \[Johann\_Terblanche\]
 pub const VND_SYCLE_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.sycle+xml",
+    essence: "application/vnd.sycle+xml",
+    slash: 11,
 };
 
 /// `application/vnd.syft+json`
 ///
 /// Reference: \[Dan\_Nurmi\]
 pub const VND_SYFT_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.syft+json",
+    essence: "application/vnd.syft+json",
+    slash: 11,
 };
 
 /// `application/vnd.syncml.dm.notification`
 ///
 /// Reference: \[Peter\_Thompson\]; \[OMA-DM\_Work\_Group\]
 pub const VND_SYNCML_DM_NOTIFICATION: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.syncml.dm.notification",
+    essence: "application/vnd.syncml.dm.notification",
+    slash: 11,
 };
 
 /// `application/vnd.syncml.dmddf+xml`
 ///
 /// Reference: \[OMA-DM\_Work\_Group\]
 pub const VND_SYNCML_DMDDF_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.syncml.dmddf+xml",
+    essence: "application/vnd.syncml.dmddf+xml",
+    slash: 11,
 };
 
 /// `application/vnd.syncml.dmtnds+wbxml`
 ///
 /// Reference: \[OMA-DM\_Work\_Group\]
 pub const VND_SYNCML_DMTNDS_WBXML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.syncml.dmtnds+wbxml",
+    essence: "application/vnd.syncml.dmtnds+wbxml",
+    slash: 11,
 };
 
 /// `application/vnd.syncml.dmtnds+xml`
 ///
 /// Reference: \[OMA-DM\_Work\_Group\]
 pub const VND_SYNCML_DMTNDS_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.syncml.dmtnds+xml",
+    essence: "application/vnd.syncml.dmtnds+xml",
+    slash: 11,
 };
 
 /// `application/vnd.syncml.dmddf+wbxml`
 ///
 /// Reference: \[OMA-DM\_Work\_Group\]
 pub const VND_SYNCML_DMDDF_WBXML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.syncml.dmddf+wbxml",
+    essence: "application/vnd.syncml.dmddf+wbxml",
+    slash: 11,
 };
 
 /// `application/vnd.syncml.dm+wbxml`
 ///
 /// Reference: \[OMA-DM\_Work\_Group\]
 pub const VND_SYNCML_DM_WBXML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.syncml.dm+wbxml",
+    essence: "application/vnd.syncml.dm+wbxml",
+    slash: 11,
 };
 
 /// `application/vnd.syncml.dm+xml`
 ///
 /// Reference: \[Bindu\_Rama\_Rao\]; \[OMA-DM\_Work\_Group\]
 pub const VND_SYNCML_DM_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.syncml.dm+xml",
+    essence: "application/vnd.syncml.dm+xml",
+    slash: 11,
 };
 
 /// `application/vnd.syncml.ds.notification`
 ///
 /// Reference: \[OMA\_Data\_Synchronization\_WG\]
 pub const VND_SYNCML_DS_NOTIFICATION: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.syncml.ds.notification",
+    essence: "application/vnd.syncml.ds.notification",
+    slash: 11,
 };
 
 /// `application/vnd.syncml+xml`
 ///
 /// Reference: \[OMA\_Data\_Synchronization\_WG\]
 pub const VND_SYNCML_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.syncml+xml",
+    essence: "application/vnd.syncml+xml",
+    slash: 11,
 };
 
 /// `application/vnd.tablafocus.notation`
 ///
 /// Reference: \[Sreeram\_Kongeseri\]
 pub const VND_TABLAFOCUS_NOTATION: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.tablafocus.notation",
+    essence: "application/vnd.tablafocus.notation",
+    slash: 11,
 };
 
 /// `application/vnd.tableschema+json`
 ///
 /// Reference: \[Paul\_Walsh\]
 pub const VND_TABLESCHEMA_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.tableschema+json",
+    essence: "application/vnd.tableschema+json",
+    slash: 11,
 };
 
 /// `application/vnd.tao.intent-module-archive`
 ///
 /// Reference: \[Daniel\_Shelton\]
 pub const VND_TAO_INTENT_MODULE_ARCHIVE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.tao.intent-module-archive",
+    essence: "application/vnd.tao.intent-module-archive",
+    slash: 11,
 };
 
 /// `application/vnd.tcpdump.pcap`
 ///
 /// Reference: \[Guy\_Harris\]; \[Glen\_Turner\]
 pub const VND_TCPDUMP_PCAP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.tcpdump.pcap",
+    essence: "application/vnd.tcpdump.pcap",
+    slash: 11,
 };
 
 /// `application/vnd.think-cell.ppttc+json`
 ///
 /// Reference: \[Arno\_Schoedl\]
 pub const VND_THINK_CELL_PPTTC_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.think-cell.ppttc+json",
+    essence: "application/vnd.think-cell.ppttc+json",
+    slash: 11,
 };
 
 /// `application/vnd.tml`
 ///
 /// Reference: \[Joey\_Smith\]
 pub const VND_TML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.tml",
+    essence: "application/vnd.tml",
+    slash: 11,
 };
 
 /// `application/vnd.tmd.mediaflex.api+xml`
 ///
 /// Reference: \[Alex\_Sibilev\]
 pub const VND_TMD_MEDIAFLEX_API_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.tmd.mediaflex.api+xml",
+    essence: "application/vnd.tmd.mediaflex.api+xml",
+    slash: 11,
 };
 
 /// `application/vnd.tmobile-livetv`
 ///
 /// Reference: \[Nicolas\_Helin\]
 pub const VND_TMOBILE_LIVETV: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.tmobile-livetv",
+    essence: "application/vnd.tmobile-livetv",
+    slash: 11,
 };
 
 /// `application/vnd.tri.onesource`
 ///
 /// Reference: \[Rick\_Rupp\]
 pub const VND_TRI_ONESOURCE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.tri.onesource",
+    essence: "application/vnd.tri.onesource",
+    slash: 11,
 };
 
 /// `application/vnd.trid.tpt`
 ///
 /// Reference: \[Frank\_Cusack\]
 pub const VND_TRID_TPT: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.trid.tpt",
+    essence: "application/vnd.trid.tpt",
+    slash: 11,
 };
 
 /// `application/vnd.triscape.mxs`
 ///
 /// Reference: \[Steven\_Simonoff\]
 pub const VND_TRISCAPE_MXS: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.triscape.mxs",
+    essence: "application/vnd.triscape.mxs",
+    slash: 11,
 };
 
 /// `application/vnd.trueapp`
 ///
 /// Reference: \[J.\_Scott\_Hepler\]
 pub const VND_TRUEAPP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.trueapp",
+    essence: "application/vnd.trueapp",
+    slash: 11,
 };
 
 /// `application/vnd.truedoc`
 ///
 /// Reference: \[Brad\_Chase\]
 pub const VND_TRUEDOC: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.truedoc",
+    essence: "application/vnd.truedoc",
+    slash: 11,
 };
 
 /// `application/vnd.ubisoft.webplayer`
 ///
 /// Reference: \[Martin\_Talbot\]
 pub const VND_UBISOFT_WEBPLAYER: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ubisoft.webplayer",
+    essence: "application/vnd.ubisoft.webplayer",
+    slash: 11,
 };
 
 /// `application/vnd.ufdl`
 ///
 /// Reference: \[Dave\_Manning\]
 pub const VND_UFDL: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ufdl",
+    essence: "application/vnd.ufdl",
+    slash: 11,
 };
 
 /// `application/vnd.uic.dosipas.v1`
 ///
 /// Reference: \[Union\_Internationale\_des\_Chemins\_de\_fer\]
 pub const VND_UIC_DOSIPAS_V1: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.uic.dosipas.v1",
+    essence: "application/vnd.uic.dosipas.v1",
+    slash: 11,
 };
 
 /// `application/vnd.uic.dosipas.v2`
 ///
 /// Reference: \[Union\_Internationale\_des\_Chemins\_de\_fer\]
 pub const VND_UIC_DOSIPAS_V2: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.uic.dosipas.v2",
+    essence: "application/vnd.uic.dosipas.v2",
+    slash: 11,
 };
 
 /// `application/vnd.uic.osdm+json`
 ///
 /// Reference: \[David\_Sarfatti\]
 pub const VND_UIC_OSDM_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.uic.osdm+json",
+    essence: "application/vnd.uic.osdm+json",
+    slash: 11,
 };
 
 /// `application/vnd.uic.tlb-fcb`
 ///
 /// Reference: \[Union\_Internationale\_des\_Chemins\_de\_fer\]
 pub const VND_UIC_TLB_FCB: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.uic.tlb-fcb",
+    essence: "application/vnd.uic.tlb-fcb",
+    slash: 11,
 };
 
 /// `application/vnd.uiq.theme`
 ///
 /// Reference: \[Tim\_Ocock\]
 pub const VND_UIQ_THEME: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.uiq.theme",
+    essence: "application/vnd.uiq.theme",
+    slash: 11,
 };
 
 /// `application/vnd.umajin`
 ///
 /// Reference: \[Jamie\_Riden\]
 pub const VND_UMAJIN: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.umajin",
+    essence: "application/vnd.umajin",
+    slash: 11,
 };
 
 /// `application/vnd.unity`
 ///
 /// Reference: \[Unity3d\]
 pub const VND_UNITY: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.unity",
+    essence: "application/vnd.unity",
+    slash: 11,
 };
 
 /// `application/vnd.uoml+xml`
 ///
 /// Reference: \[Arne\_Gerdes\]
 pub const VND_UOML_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.uoml+xml",
+    essence: "application/vnd.uoml+xml",
+    slash: 11,
 };
 
 /// `application/vnd.uplanet.alert`
 ///
 /// Reference: \[Bruce\_Martin\]
 pub const VND_UPLANET_ALERT: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.uplanet.alert",
+    essence: "application/vnd.uplanet.alert",
+    slash: 11,
 };
 
 /// `application/vnd.uplanet.alert-wbxml`
 ///
 /// Reference: \[Bruce\_Martin\]
 pub const VND_UPLANET_ALERT_WBXML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.uplanet.alert-wbxml",
+    essence: "application/vnd.uplanet.alert-wbxml",
+    slash: 11,
 };
 
 /// `application/vnd.uplanet.bearer-choice`
 ///
 /// Reference: \[Bruce\_Martin\]
 pub const VND_UPLANET_BEARER_CHOICE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.uplanet.bearer-choice",
+    essence: "application/vnd.uplanet.bearer-choice",
+    slash: 11,
 };
 
 /// `application/vnd.uplanet.bearer-choice-wbxml`
 ///
 /// Reference: \[Bruce\_Martin\]
 pub const VND_UPLANET_BEARER_CHOICE_WBXML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.uplanet.bearer-choice-wbxml",
+    essence: "application/vnd.uplanet.bearer-choice-wbxml",
+    slash: 11,
 };
 
 /// `application/vnd.uplanet.cacheop`
 ///
 /// Reference: \[Bruce\_Martin\]
 pub const VND_UPLANET_CACHEOP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.uplanet.cacheop",
+    essence: "application/vnd.uplanet.cacheop",
+    slash: 11,
 };
 
 /// `application/vnd.uplanet.cacheop-wbxml`
 ///
 /// Reference: \[Bruce\_Martin\]
 pub const VND_UPLANET_CACHEOP_WBXML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.uplanet.cacheop-wbxml",
+    essence: "application/vnd.uplanet.cacheop-wbxml",
+    slash: 11,
 };
 
 /// `application/vnd.uplanet.channel`
 ///
 /// Reference: \[Bruce\_Martin\]
 pub const VND_UPLANET_CHANNEL: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.uplanet.channel",
+    essence: "application/vnd.uplanet.channel",
+    slash: 11,
 };
 
 /// `application/vnd.uplanet.channel-wbxml`
 ///
 /// Reference: \[Bruce\_Martin\]
 pub const VND_UPLANET_CHANNEL_WBXML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.uplanet.channel-wbxml",
+    essence: "application/vnd.uplanet.channel-wbxml",
+    slash: 11,
 };
 
 /// `application/vnd.uplanet.list`
 ///
 /// Reference: \[Bruce\_Martin\]
 pub const VND_UPLANET_LIST: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.uplanet.list",
+    essence: "application/vnd.uplanet.list",
+    slash: 11,
 };
 
 /// `application/vnd.uplanet.listcmd`
 ///
 /// Reference: \[Bruce\_Martin\]
 pub const VND_UPLANET_LISTCMD: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.uplanet.listcmd",
+    essence: "application/vnd.uplanet.listcmd",
+    slash: 11,
 };
 
 /// `application/vnd.uplanet.listcmd-wbxml`
 ///
 /// Reference: \[Bruce\_Martin\]
 pub const VND_UPLANET_LISTCMD_WBXML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.uplanet.listcmd-wbxml",
+    essence: "application/vnd.uplanet.listcmd-wbxml",
+    slash: 11,
 };
 
 /// `application/vnd.uplanet.list-wbxml`
 ///
 /// Reference: \[Bruce\_Martin\]
 pub const VND_UPLANET_LIST_WBXML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.uplanet.list-wbxml",
+    essence: "application/vnd.uplanet.list-wbxml",
+    slash: 11,
 };
 
 /// `application/vnd.uri-map`
 ///
 /// Reference: \[Sebastian\_Baer\]
 pub const VND_URI_MAP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.uri-map",
+    essence: "application/vnd.uri-map",
+    slash: 11,
 };
 
 /// `application/vnd.uplanet.signal`
 ///
 /// Reference: \[Bruce\_Martin\]
 pub const VND_UPLANET_SIGNAL: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.uplanet.signal",
+    essence: "application/vnd.uplanet.signal",
+    slash: 11,
 };
 
 /// `application/vnd.valve.source.material`
 ///
 /// Reference: \[Henrik\_Andersson\]
 pub const VND_VALVE_SOURCE_MATERIAL: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.valve.source.material",
+    essence: "application/vnd.valve.source.material",
+    slash: 11,
 };
 
 /// `application/vnd.vcx`
 ///
 /// Reference: \[Taisuke\_Sugimoto\]
 pub const VND_VCX: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.vcx",
+    essence: "application/vnd.vcx",
+    slash: 11,
 };
 
 /// `application/vnd.vd-study`
 ///
 /// Reference: \[Luc\_Rogge\]
 pub const VND_VD_STUDY: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.vd-study",
+    essence: "application/vnd.vd-study",
+    slash: 11,
 };
 
 /// `application/vnd.vectorworks`
 ///
 /// Reference: \[Lyndsey\_Ferguson\]; \[Biplab\_Sarkar\]
 pub const VND_VECTORWORKS: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.vectorworks",
+    essence: "application/vnd.vectorworks",
+    slash: 11,
 };
 
 /// `application/vnd.vel+json`
 ///
 /// Reference: \[James\_Wigger\]
 pub const VND_VEL_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.vel+json",
+    essence: "application/vnd.vel+json",
+    slash: 11,
 };
 
 /// `application/vnd.veraison.nvidia-gpu-evidence+json`
 ///
 /// Reference: \[Jagannathan\_Raman\]
 pub const VND_VERAISON_NVIDIA_GPU_EVIDENCE_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.veraison.nvidia-gpu-evidence+json",
+    essence: "application/vnd.veraison.nvidia-gpu-evidence+json",
+    slash: 11,
 };
 
 /// `application/vnd.veraison.tsm-report+cbor`
 ///
 /// Reference: \[Thomas\_Fossati\]
 pub const VND_VERAISON_TSM_REPORT_CBOR: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.veraison.tsm-report+cbor",
+    essence: "application/vnd.veraison.tsm-report+cbor",
+    slash: 11,
 };
 
 /// `application/vnd.veraison.tsm-report+json`
 ///
 /// Reference: \[Thomas\_Fossati\]
 pub const VND_VERAISON_TSM_REPORT_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.veraison.tsm-report+json",
+    essence: "application/vnd.veraison.tsm-report+json",
+    slash: 11,
 };
 
 /// `application/vnd.verifier-attestation+jwt`
 ///
 /// Reference: \[OpenID\_Foundation\_Digital\_Credentials\_Protocols\_WG\]; \[Oliver\_Terbu\]
 pub const VND_VERIFIER_ATTESTATION_JWT: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.verifier-attestation+jwt",
+    essence: "application/vnd.verifier-attestation+jwt",
+    slash: 11,
 };
 
 /// `application/vnd.verimatrix.vcas`
 ///
 /// Reference: \[Petr\_Peterka\]
 pub const VND_VERIMATRIX_VCAS: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.verimatrix.vcas",
+    essence: "application/vnd.verimatrix.vcas",
+    slash: 11,
 };
 
 /// `application/vnd.veritone.aion+json`
 ///
 /// Reference: \[Al\_Brown\]
 pub const VND_VERITONE_AION_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.veritone.aion+json",
+    essence: "application/vnd.veritone.aion+json",
+    slash: 11,
 };
 
 /// `application/vnd.vertifile.pvf`
 ///
 /// Reference: \[Zur\_Halfon\]
 pub const VND_VERTIFILE_PVF: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.vertifile.pvf",
+    essence: "application/vnd.vertifile.pvf",
+    slash: 11,
 };
 
 /// `application/vnd.veryant.thin`
 ///
 /// Reference: \[Massimo\_Bertoli\]
 pub const VND_VERYANT_THIN: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.veryant.thin",
+    essence: "application/vnd.veryant.thin",
+    slash: 11,
 };
 
 /// `application/vnd.ves.encrypted`
 ///
 /// Reference: \[Jim\_Zubov\]
 pub const VND_VES_ENCRYPTED: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.ves.encrypted",
+    essence: "application/vnd.ves.encrypted",
+    slash: 11,
 };
 
 /// `application/vnd.vidsoft.vidconference`
 ///
 /// Reference: \[Robert\_Hess\]
 pub const VND_VIDSOFT_VIDCONFERENCE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.vidsoft.vidconference",
+    essence: "application/vnd.vidsoft.vidconference",
+    slash: 11,
 };
 
 /// `application/vnd.vimina.vma`
 ///
 /// Reference: \[Sunny\_Lynn\]
 pub const VND_VIMINA_VMA: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.vimina.vma",
+    essence: "application/vnd.vimina.vma",
+    slash: 11,
 };
 
 /// `application/vnd.visio`
 ///
 /// Reference: \[Troy\_Sandal\]
 pub const VND_VISIO: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.visio",
+    essence: "application/vnd.visio",
+    slash: 11,
 };
 
 /// `application/vnd.visionary`
 ///
 /// Reference: \[Gayatri\_Aravindakumar\]
 pub const VND_VISIONARY: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.visionary",
+    essence: "application/vnd.visionary",
+    slash: 11,
 };
 
 /// `application/vnd.vividence.scriptfile`
 ///
 /// Reference: \[Mark\_Risher\]
 pub const VND_VIVIDENCE_SCRIPTFILE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.vividence.scriptfile",
+    essence: "application/vnd.vividence.scriptfile",
+    slash: 11,
 };
 
 /// `application/vnd.vocalshaper.vsp4`
 ///
 /// Reference: \[Wu\_Chang\]
 pub const VND_VOCALSHAPER_VSP4: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.vocalshaper.vsp4",
+    essence: "application/vnd.vocalshaper.vsp4",
+    slash: 11,
 };
 
 /// `application/vnd.vsf`
 ///
 /// Reference: \[Delton\_Rowe\]
 pub const VND_VSF: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.vsf",
+    essence: "application/vnd.vsf",
+    slash: 11,
 };
 
 /// `application/vnd.vuq`
 ///
 /// Reference: \[Phillip\_Gimmi\]
 pub const VND_VUQ: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.vuq",
+    essence: "application/vnd.vuq",
+    slash: 11,
 };
 
 /// `application/vnd.wantverse`
 ///
 /// Reference: \[John\_J\_Kolb\_V\]
 pub const VND_WANTVERSE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.wantverse",
+    essence: "application/vnd.wantverse",
+    slash: 11,
 };
 
 /// `application/vnd.wap.sic`
 ///
 /// Reference: \[WAP-Forum\]
 pub const VND_WAP_SIC: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.wap.sic",
+    essence: "application/vnd.wap.sic",
+    slash: 11,
 };
 
 /// `application/vnd.wap.slc`
 ///
 /// Reference: \[WAP-Forum\]
 pub const VND_WAP_SLC: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.wap.slc",
+    essence: "application/vnd.wap.slc",
+    slash: 11,
 };
 
 /// `application/vnd.wap.wbxml`
 ///
 /// Reference: \[Peter\_Stark\]
 pub const VND_WAP_WBXML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.wap.wbxml",
+    essence: "application/vnd.wap.wbxml",
+    slash: 11,
 };
 
 /// `application/vnd.wap.wmlc`
 ///
 /// Reference: \[Peter\_Stark\]
 pub const VND_WAP_WMLC: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.wap.wmlc",
+    essence: "application/vnd.wap.wmlc",
+    slash: 11,
 };
 
 /// `application/vnd.wap.wmlscriptc`
 ///
 /// Reference: \[Peter\_Stark\]
 pub const VND_WAP_WMLSCRIPTC: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.wap.wmlscriptc",
+    essence: "application/vnd.wap.wmlscriptc",
+    slash: 11,
 };
 
 /// `application/vnd.wasmflow.wafl`
 ///
 /// Reference: \[Fawad\_Shaikh\]
 pub const VND_WASMFLOW_WAFL: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.wasmflow.wafl",
+    essence: "application/vnd.wasmflow.wafl",
+    slash: 11,
 };
 
 /// `application/vnd.webturbo`
 ///
 /// Reference: \[Yaser\_Rehem\]
 pub const VND_WEBTURBO: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.webturbo",
+    essence: "application/vnd.webturbo",
+    slash: 11,
 };
 
 /// `application/vnd.wfa.dpp`
 ///
 /// Reference: \[Wi-Fi\_Alliance\]; \[Dr.\_Jun\_Tian\]
 pub const VND_WFA_DPP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.wfa.dpp",
+    essence: "application/vnd.wfa.dpp",
+    slash: 11,
 };
 
 /// `application/vnd.wfa.p2p`
 ///
 /// Reference: \[Mick\_Conley\]
 pub const VND_WFA_P2P: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.wfa.p2p",
+    essence: "application/vnd.wfa.p2p",
+    slash: 11,
 };
 
 /// `application/vnd.wfa.wsc`
 ///
 /// Reference: \[Wi-Fi\_Alliance\]
 pub const VND_WFA_WSC: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.wfa.wsc",
+    essence: "application/vnd.wfa.wsc",
+    slash: 11,
 };
 
 /// `application/vnd.windows.devicepairing`
 ///
 /// Reference: \[Priya\_Dandawate\]
 pub const VND_WINDOWS_DEVICEPAIRING: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.windows.devicepairing",
+    essence: "application/vnd.windows.devicepairing",
+    slash: 11,
 };
 
 /// `application/vnd.wiredwebservices.wws`
 ///
 /// Reference: \[Wired\_Web\_Services\_Pty\_Ltd\]
 pub const VND_WIREDWEBSERVICES_WWS: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.wiredwebservices.wws",
+    essence: "application/vnd.wiredwebservices.wws",
+    slash: 11,
 };
 
 /// `application/vnd.wmap`
 ///
 /// Reference: \[Rubén\_Fabián\_Beltrán\_del\_Río\_Vara\]
 pub const VND_WMAP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.wmap",
+    essence: "application/vnd.wmap",
+    slash: 11,
 };
 
 /// `application/vnd.wmc`
 ///
 /// Reference: \[Thomas\_Kjornes\]
 pub const VND_WMC: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.wmc",
+    essence: "application/vnd.wmc",
+    slash: 11,
 };
 
 /// `application/vnd.wmf.bootstrap`
 ///
 /// Reference: \[Thinh\_Nguyenphu\]; \[Prakash\_Iyer\]
 pub const VND_WMF_BOOTSTRAP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.wmf.bootstrap",
+    essence: "application/vnd.wmf.bootstrap",
+    slash: 11,
 };
 
 /// `application/vnd.wolfram.mathematica`
 ///
 /// Reference: \[Wolfram\]
 pub const VND_WOLFRAM_MATHEMATICA: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.wolfram.mathematica",
+    essence: "application/vnd.wolfram.mathematica",
+    slash: 11,
 };
 
 /// `application/vnd.wolfram.mathematica.package`
 ///
 /// Reference: \[Wolfram\]
 pub const VND_WOLFRAM_MATHEMATICA_PACKAGE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.wolfram.mathematica.package",
+    essence: "application/vnd.wolfram.mathematica.package",
+    slash: 11,
 };
 
 /// `application/vnd.wolfram.player`
 ///
 /// Reference: \[Wolfram\]
 pub const VND_WOLFRAM_PLAYER: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.wolfram.player",
+    essence: "application/vnd.wolfram.player",
+    slash: 11,
 };
 
 /// `application/vnd.wordlift`
 ///
 /// Reference: \[David\_Riccitelli\]
 pub const VND_WORDLIFT: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.wordlift",
+    essence: "application/vnd.wordlift",
+    slash: 11,
 };
 
 /// `application/vnd.wordperfect`
 ///
 /// Reference: \[Kim\_Scarborough\]
 pub const VND_WORDPERFECT: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.wordperfect",
+    essence: "application/vnd.wordperfect",
+    slash: 11,
 };
 
 /// `application/vnd.wqd`
 ///
 /// Reference: \[Jan\_Boström\]
 pub const VND_WQD: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.wqd",
+    essence: "application/vnd.wqd",
+    slash: 11,
 };
 
 /// `application/vnd.wrq-hp3000-labelled`
 ///
 /// Reference: \[Chris\_Bartram\]
 pub const VND_WRQ_HP3000_LABELLED: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.wrq-hp3000-labelled",
+    essence: "application/vnd.wrq-hp3000-labelled",
+    slash: 11,
 };
 
 /// `application/vnd.wt.stf`
 ///
 /// Reference: \[Bill\_Wohler\]
 pub const VND_WT_STF: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.wt.stf",
+    essence: "application/vnd.wt.stf",
+    slash: 11,
 };
 
 /// `application/vnd.wv.csp+xml`
 ///
 /// Reference: \[John\_Ingi\_Ingimundarson\]
 pub const VND_WV_CSP_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.wv.csp+xml",
+    essence: "application/vnd.wv.csp+xml",
+    slash: 11,
 };
 
 /// `application/vnd.wv.csp+wbxml`
 ///
 /// Reference: \[Matti\_Salmi\]
 pub const VND_WV_CSP_WBXML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.wv.csp+wbxml",
+    essence: "application/vnd.wv.csp+wbxml",
+    slash: 11,
 };
 
 /// `application/vnd.wv.ssp+xml`
 ///
 /// Reference: \[John\_Ingi\_Ingimundarson\]
 pub const VND_WV_SSP_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.wv.ssp+xml",
+    essence: "application/vnd.wv.ssp+xml",
+    slash: 11,
 };
 
 /// `application/vnd.xacml+json`
 ///
 /// Reference: \[David\_Brossard\]
 pub const VND_XACML_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.xacml+json",
+    essence: "application/vnd.xacml+json",
+    slash: 11,
 };
 
 /// `application/vnd.xara`
 ///
 /// Reference: \[David\_Matthewman\]
 pub const VND_XARA: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.xara",
+    essence: "application/vnd.xara",
+    slash: 11,
 };
 
 /// `application/vnd.xarin.cpj`
 ///
 /// Reference: \[Ben\_Brown\]
 pub const VND_XARIN_CPJ: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.xarin.cpj",
+    essence: "application/vnd.xarin.cpj",
+    slash: 11,
 };
 
 /// `application/vnd.xcdn`
 ///
 /// Reference: \[Gioele\_Stefano\_Luca\_Fierro\]
 pub const VND_XCDN: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.xcdn",
+    essence: "application/vnd.xcdn",
+    slash: 11,
 };
 
 /// `application/vnd.xecrets-encrypted`
 ///
 /// Reference: \[Svante\_Seleborg\]
 pub const VND_XECRETS_ENCRYPTED: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.xecrets-encrypted",
+    essence: "application/vnd.xecrets-encrypted",
+    slash: 11,
 };
 
 /// `application/vnd.xfdl`
 ///
 /// Reference: \[Dave\_Manning\]
 pub const VND_XFDL: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.xfdl",
+    essence: "application/vnd.xfdl",
+    slash: 11,
 };
 
 /// `application/vnd.xfdl.webform`
 ///
 /// Reference: \[Michael\_Mansell\]
 pub const VND_XFDL_WEBFORM: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.xfdl.webform",
+    essence: "application/vnd.xfdl.webform",
+    slash: 11,
 };
 
 /// `application/vnd.xmi+xml`
 ///
 /// Reference: \[Fred\_Waskiewicz\]
 pub const VND_XMI_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.xmi+xml",
+    essence: "application/vnd.xmi+xml",
+    slash: 11,
 };
 
 /// `application/vnd.xmpie.cpkg`
 ///
 /// Reference: \[Reuven\_Sherwin\]
 pub const VND_XMPIE_CPKG: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.xmpie.cpkg",
+    essence: "application/vnd.xmpie.cpkg",
+    slash: 11,
 };
 
 /// `application/vnd.xmpie.dpkg`
 ///
 /// Reference: \[Reuven\_Sherwin\]
 pub const VND_XMPIE_DPKG: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.xmpie.dpkg",
+    essence: "application/vnd.xmpie.dpkg",
+    slash: 11,
 };
 
 /// `application/vnd.xmpie.plan`
 ///
 /// Reference: \[Reuven\_Sherwin\]
 pub const VND_XMPIE_PLAN: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.xmpie.plan",
+    essence: "application/vnd.xmpie.plan",
+    slash: 11,
 };
 
 /// `application/vnd.xmpie.ppkg`
 ///
 /// Reference: \[Reuven\_Sherwin\]
 pub const VND_XMPIE_PPKG: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.xmpie.ppkg",
+    essence: "application/vnd.xmpie.ppkg",
+    slash: 11,
 };
 
 /// `application/vnd.xmpie.xlim`
 ///
 /// Reference: \[Reuven\_Sherwin\]
 pub const VND_XMPIE_XLIM: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.xmpie.xlim",
+    essence: "application/vnd.xmpie.xlim",
+    slash: 11,
 };
 
 /// `application/vnd.yamaha.hv-dic`
 ///
 /// Reference: \[Tomohiro\_Yamamoto\]
 pub const VND_YAMAHA_HV_DIC: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.yamaha.hv-dic",
+    essence: "application/vnd.yamaha.hv-dic",
+    slash: 11,
 };
 
 /// `application/vnd.yamaha.hv-script`
 ///
 /// Reference: \[Tomohiro\_Yamamoto\]
 pub const VND_YAMAHA_HV_SCRIPT: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.yamaha.hv-script",
+    essence: "application/vnd.yamaha.hv-script",
+    slash: 11,
 };
 
 /// `application/vnd.yamaha.hv-voice`
 ///
 /// Reference: \[Tomohiro\_Yamamoto\]
 pub const VND_YAMAHA_HV_VOICE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.yamaha.hv-voice",
+    essence: "application/vnd.yamaha.hv-voice",
+    slash: 11,
 };
 
 /// `application/vnd.yamaha.openscoreformat.osfpvg+xml`
 ///
 /// Reference: \[Mark\_Olleson\]
 pub const VND_YAMAHA_OPENSCOREFORMAT_OSFPVG_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.yamaha.openscoreformat.osfpvg+xml",
+    essence: "application/vnd.yamaha.openscoreformat.osfpvg+xml",
+    slash: 11,
 };
 
 /// `application/vnd.yamaha.openscoreformat`
 ///
 /// Reference: \[Mark\_Olleson\]
 pub const VND_YAMAHA_OPENSCOREFORMAT: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.yamaha.openscoreformat",
+    essence: "application/vnd.yamaha.openscoreformat",
+    slash: 11,
 };
 
 /// `application/vnd.yamaha.remote-setup`
 ///
 /// Reference: \[Takehiro\_Sukizaki\]
 pub const VND_YAMAHA_REMOTE_SETUP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.yamaha.remote-setup",
+    essence: "application/vnd.yamaha.remote-setup",
+    slash: 11,
 };
 
 /// `application/vnd.yamaha.smaf-audio`
 ///
 /// Reference: \[Keiichi\_Shinoda\]
 pub const VND_YAMAHA_SMAF_AUDIO: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.yamaha.smaf-audio",
+    essence: "application/vnd.yamaha.smaf-audio",
+    slash: 11,
 };
 
 /// `application/vnd.yamaha.smaf-phrase`
 ///
 /// Reference: \[Keiichi\_Shinoda\]
 pub const VND_YAMAHA_SMAF_PHRASE: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.yamaha.smaf-phrase",
+    essence: "application/vnd.yamaha.smaf-phrase",
+    slash: 11,
 };
 
 /// `application/vnd.yamaha.through-ngn`
 ///
 /// Reference: \[Takehiro\_Sukizaki\]
 pub const VND_YAMAHA_THROUGH_NGN: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.yamaha.through-ngn",
+    essence: "application/vnd.yamaha.through-ngn",
+    slash: 11,
 };
 
 /// `application/vnd.yamaha.tunnel-udpencap`
 ///
 /// Reference: \[Takehiro\_Sukizaki\]
 pub const VND_YAMAHA_TUNNEL_UDPENCAP: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.yamaha.tunnel-udpencap",
+    essence: "application/vnd.yamaha.tunnel-udpencap",
+    slash: 11,
 };
 
 /// `application/vnd.yaoweme`
 ///
 /// Reference: \[Jens\_Jorgensen\]
 pub const VND_YAOWEME: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.yaoweme",
+    essence: "application/vnd.yaoweme",
+    slash: 11,
 };
 
 /// `application/vnd.yellowriver-custom-menu`
 ///
 /// Reference: \[Mr.\_Yellow\]
 pub const VND_YELLOWRIVER_CUSTOM_MENU: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.yellowriver-custom-menu",
+    essence: "application/vnd.yellowriver-custom-menu",
+    slash: 11,
 };
 
 /// `application/vnd.youtube.yt`
@@ -14222,504 +14222,504 @@ pub const VND_YELLOWRIVER_CUSTOM_MENU: Mime = Mime {
 ///
 /// Reference: \[Laura\_Wood\]
 pub const VND_YOUTUBE_YT: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.youtube.yt",
+    essence: "application/vnd.youtube.yt",
+    slash: 11,
 };
 
 /// `application/vnd.zoho-document.writer`
 ///
 /// Reference: \[Ganeshprabhu\_Rajendran\]
 pub const VND_ZOHO_DOCUMENT_WRITER: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.zoho-document.writer",
+    essence: "application/vnd.zoho-document.writer",
+    slash: 11,
 };
 
 /// `application/vnd.zoho-presentation.show`
 ///
 /// Reference: \[Manivannan\_Subburaj\]
 pub const VND_ZOHO_PRESENTATION_SHOW: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.zoho-presentation.show",
+    essence: "application/vnd.zoho-presentation.show",
+    slash: 11,
 };
 
 /// `application/vnd.zoho.spreadsheetml.sheet`
 ///
 /// Reference: \[Srikanth\_Sankar\]
 pub const VND_ZOHO_SPREADSHEETML_SHEET: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.zoho.spreadsheetml.sheet",
+    essence: "application/vnd.zoho.spreadsheetml.sheet",
+    slash: 11,
 };
 
 /// `application/vnd.zul`
 ///
 /// Reference: \[Rene\_Grothmann\]
 pub const VND_ZUL: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.zul",
+    essence: "application/vnd.zul",
+    slash: 11,
 };
 
 /// `application/vnd.zzazz.deck+xml`
 ///
 /// Reference: \[Micheal\_Hewett\]
 pub const VND_ZZAZZ_DECK_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "vnd.zzazz.deck+xml",
+    essence: "application/vnd.zzazz.deck+xml",
+    slash: 11,
 };
 
 /// `application/voicexml+xml`
 ///
 /// Reference: \[RFC 4267\]
 pub const VOICEXML_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "voicexml+xml",
+    essence: "application/voicexml+xml",
+    slash: 11,
 };
 
 /// `application/voucher-cms+json`
 ///
 /// Reference: \[RFC-ietf-anima-rfc8366bis-39\]
 pub const VOUCHER_CMS_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "voucher-cms+json",
+    essence: "application/voucher-cms+json",
+    slash: 11,
 };
 
 /// `application/voucher-jws+json`
 ///
 /// Reference: \[RFC-ietf-anima-jws-voucher-16\]
 pub const VOUCHER_JWS_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "voucher-jws+json",
+    essence: "application/voucher-jws+json",
+    slash: 11,
 };
 
 /// `application/vp`
 ///
 /// Reference: \[W3C\_Verifiable\_Credentials\_WG\]; \[Ivan\_Herman\]
 pub const VP: Mime = Mime {
-    ttype: "application",
-    subtype: "vp",
+    essence: "application/vp",
+    slash: 11,
 };
 
 /// `application/vp+cose`
 ///
 /// Reference: \[W3C\_Verifiable\_Credentials\_WG\]; \[Ivan\_Herman\]
 pub const VP_COSE: Mime = Mime {
-    ttype: "application",
-    subtype: "vp+cose",
+    essence: "application/vp+cose",
+    slash: 11,
 };
 
 /// `application/vp+jwt`
 ///
 /// Reference: \[W3C\_Verifiable\_Credentials\_WG\]; \[Ivan\_Herman\]
 pub const VP_JWT: Mime = Mime {
-    ttype: "application",
-    subtype: "vp+jwt",
+    essence: "application/vp+jwt",
+    slash: 11,
 };
 
 /// `application/vp+sd-jwt`
 ///
 /// Reference: \[W3C\_Verifiable\_Credentials\_WG\]; \[Ivan\_Herman\]
 pub const VP_SD_JWT: Mime = Mime {
-    ttype: "application",
-    subtype: "vp+sd-jwt",
+    essence: "application/vp+sd-jwt",
+    slash: 11,
 };
 
 /// `application/vq-rtcpxr`
 ///
 /// Reference: \[RFC 6035\]
 pub const VQ_RTCPXR: Mime = Mime {
-    ttype: "application",
-    subtype: "vq-rtcpxr",
+    essence: "application/vq-rtcpxr",
+    slash: 11,
 };
 
 /// `application/wasm`
 ///
 /// Reference: \[W3C\]; \[Eric\_Prudhommeaux\]
 pub const WASM: Mime = Mime {
-    ttype: "application",
-    subtype: "wasm",
+    essence: "application/wasm",
+    slash: 11,
 };
 
 /// `application/watcherinfo+xml`
 ///
 /// Reference: \[RFC 3858\]
 pub const WATCHERINFO_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "watcherinfo+xml",
+    essence: "application/watcherinfo+xml",
+    slash: 11,
 };
 
 /// `application/webpush-options+json`
 ///
 /// Reference: \[RFC 8292\]
 pub const WEBPUSH_OPTIONS_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "webpush-options+json",
+    essence: "application/webpush-options+json",
+    slash: 11,
 };
 
 /// `application/whoispp-query`
 ///
 /// Reference: \[RFC 2957\]
 pub const WHOISPP_QUERY: Mime = Mime {
-    ttype: "application",
-    subtype: "whoispp-query",
+    essence: "application/whoispp-query",
+    slash: 11,
 };
 
 /// `application/whoispp-response`
 ///
 /// Reference: \[RFC 2958\]
 pub const WHOISPP_RESPONSE: Mime = Mime {
-    ttype: "application",
-    subtype: "whoispp-response",
+    essence: "application/whoispp-response",
+    slash: 11,
 };
 
 /// `application/widget`
 ///
 /// Reference: \[W3C\]; \[Steven\_Pemberton\]; \[W3C-Widgets-2012\]
 pub const WIDGET: Mime = Mime {
-    ttype: "application",
-    subtype: "widget",
+    essence: "application/widget",
+    slash: 11,
 };
 
 /// `application/wita`
 ///
 /// Reference: \[Larry\_Campbell\]
 pub const WITA: Mime = Mime {
-    ttype: "application",
-    subtype: "wita",
+    essence: "application/wita",
+    slash: 11,
 };
 
 /// `application/wordperfect5.1`
 ///
 /// Reference: \[Paul\_Lindner\]
 pub const WORDPERFECT5_1: Mime = Mime {
-    ttype: "application",
-    subtype: "wordperfect5.1",
+    essence: "application/wordperfect5.1",
+    slash: 11,
 };
 
 /// `application/wsdl+xml`
 ///
 /// Reference: \[W3C\]
 pub const WSDL_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "wsdl+xml",
+    essence: "application/wsdl+xml",
+    slash: 11,
 };
 
 /// `application/wspolicy+xml`
 ///
 /// Reference: \[W3C\]
 pub const WSPOLICY_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "wspolicy+xml",
+    essence: "application/wspolicy+xml",
+    slash: 11,
 };
 
 /// `application/x-pki-message`
 ///
 /// Reference: \[RFC 8894\]
 pub const X_PKI_MESSAGE: Mime = Mime {
-    ttype: "application",
-    subtype: "x-pki-message",
+    essence: "application/x-pki-message",
+    slash: 11,
 };
 
 /// `application/x-www-form-urlencoded`
 ///
 /// Reference: \[WHATWG\]; \[Anne\_van\_Kesteren\]
 pub const X_WWW_FORM_URLENCODED: Mime = Mime {
-    ttype: "application",
-    subtype: "x-www-form-urlencoded",
+    essence: "application/x-www-form-urlencoded",
+    slash: 11,
 };
 
 /// `application/x-x509-ca-cert`
 ///
 /// Reference: \[RFC 8894\]
 pub const X_X509_CA_CERT: Mime = Mime {
-    ttype: "application",
-    subtype: "x-x509-ca-cert",
+    essence: "application/x-x509-ca-cert",
+    slash: 11,
 };
 
 /// `application/x-x509-ca-ra-cert`
 ///
 /// Reference: \[RFC 8894\]
 pub const X_X509_CA_RA_CERT: Mime = Mime {
-    ttype: "application",
-    subtype: "x-x509-ca-ra-cert",
+    essence: "application/x-x509-ca-ra-cert",
+    slash: 11,
 };
 
 /// `application/x-x509-next-ca-cert`
 ///
 /// Reference: \[RFC 8894\]
 pub const X_X509_NEXT_CA_CERT: Mime = Mime {
-    ttype: "application",
-    subtype: "x-x509-next-ca-cert",
+    essence: "application/x-x509-next-ca-cert",
+    slash: 11,
 };
 
 /// `application/x400-bp`
 ///
 /// Reference: \[RFC 1494\]
 pub const X400_BP: Mime = Mime {
-    ttype: "application",
-    subtype: "x400-bp",
+    essence: "application/x400-bp",
+    slash: 11,
 };
 
 /// `application/xacml+xml`
 ///
 /// Reference: \[RFC 7061\]
 pub const XACML_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "xacml+xml",
+    essence: "application/xacml+xml",
+    slash: 11,
 };
 
 /// `application/xcap-att+xml`
 ///
 /// Reference: \[RFC 4825\]
 pub const XCAP_ATT_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "xcap-att+xml",
+    essence: "application/xcap-att+xml",
+    slash: 11,
 };
 
 /// `application/xcap-caps+xml`
 ///
 /// Reference: \[RFC 4825\]
 pub const XCAP_CAPS_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "xcap-caps+xml",
+    essence: "application/xcap-caps+xml",
+    slash: 11,
 };
 
 /// `application/xcap-diff+xml`
 ///
 /// Reference: \[RFC 5874\]
 pub const XCAP_DIFF_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "xcap-diff+xml",
+    essence: "application/xcap-diff+xml",
+    slash: 11,
 };
 
 /// `application/xcap-el+xml`
 ///
 /// Reference: \[RFC 4825\]
 pub const XCAP_EL_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "xcap-el+xml",
+    essence: "application/xcap-el+xml",
+    slash: 11,
 };
 
 /// `application/xcap-error+xml`
 ///
 /// Reference: \[RFC 4825\]
 pub const XCAP_ERROR_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "xcap-error+xml",
+    essence: "application/xcap-error+xml",
+    slash: 11,
 };
 
 /// `application/xcap-ns+xml`
 ///
 /// Reference: \[RFC 4825\]
 pub const XCAP_NS_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "xcap-ns+xml",
+    essence: "application/xcap-ns+xml",
+    slash: 11,
 };
 
 /// `application/xcon-conference-info-diff+xml`
 ///
 /// Reference: \[RFC 6502\]
 pub const XCON_CONFERENCE_INFO_DIFF_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "xcon-conference-info-diff+xml",
+    essence: "application/xcon-conference-info-diff+xml",
+    slash: 11,
 };
 
 /// `application/xcon-conference-info+xml`
 ///
 /// Reference: \[RFC 6502\]
 pub const XCON_CONFERENCE_INFO_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "xcon-conference-info+xml",
+    essence: "application/xcon-conference-info+xml",
+    slash: 11,
 };
 
 /// `application/xenc+xml`
 ///
 /// Reference: \[Joseph\_Reagle\]; \[XENC\_WG\]
 pub const XENC_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "xenc+xml",
+    essence: "application/xenc+xml",
+    slash: 11,
 };
 
 /// `application/xfdf`
 ///
 /// Reference: \[ISO-TC\_171-SC\_2\]; \[Betsy\_Fanning\]
 pub const XFDF: Mime = Mime {
-    ttype: "application",
-    subtype: "xfdf",
+    essence: "application/xfdf",
+    slash: 11,
 };
 
 /// `application/xhtml+xml`
 ///
 /// Reference: \[W3C\]; \[Robin\_Berjon\]
 pub const XHTML_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "xhtml+xml",
+    essence: "application/xhtml+xml",
+    slash: 11,
 };
 
 /// `application/xliff+xml`
 ///
 /// Reference: \[OASIS\]; \[Chet\_Ensign\]
 pub const XLIFF_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "xliff+xml",
+    essence: "application/xliff+xml",
+    slash: 11,
 };
 
 /// `application/xml`
 ///
 /// Reference: \[RFC 7303\]
 pub const XML: Mime = Mime {
-    ttype: "application",
-    subtype: "xml",
+    essence: "application/xml",
+    slash: 11,
 };
 
 /// `application/xml-dtd`
 ///
 /// Reference: \[RFC 7303\]
 pub const XML_DTD: Mime = Mime {
-    ttype: "application",
-    subtype: "xml-dtd",
+    essence: "application/xml-dtd",
+    slash: 11,
 };
 
 /// `application/xml-external-parsed-entity`
 ///
 /// Reference: \[RFC 7303\]
 pub const XML_EXTERNAL_PARSED_ENTITY: Mime = Mime {
-    ttype: "application",
-    subtype: "xml-external-parsed-entity",
+    essence: "application/xml-external-parsed-entity",
+    slash: 11,
 };
 
 /// `application/xml-patch+xml`
 ///
 /// Reference: \[RFC 7351\]
 pub const XML_PATCH_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "xml-patch+xml",
+    essence: "application/xml-patch+xml",
+    slash: 11,
 };
 
 /// `application/xmpp+xml`
 ///
 /// Reference: \[RFC 3923\]
 pub const XMPP_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "xmpp+xml",
+    essence: "application/xmpp+xml",
+    slash: 11,
 };
 
 /// `application/xop+xml`
 ///
 /// Reference: \[Mark\_Nottingham\]
 pub const XOP_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "xop+xml",
+    essence: "application/xop+xml",
+    slash: 11,
 };
 
 /// `application/xslt+xml`
 ///
 /// Reference: \[W3C\]; \[http://www.w3.org/TR/2007/REC-xslt20-20070123/#media-type-registration\]
 pub const XSLT_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "xslt+xml",
+    essence: "application/xslt+xml",
+    slash: 11,
 };
 
 /// `application/xv+xml`
 ///
 /// Reference: \[RFC 4374\]
 pub const XV_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "xv+xml",
+    essence: "application/xv+xml",
+    slash: 11,
 };
 
 /// `application/yaml`
 ///
 /// Reference: \[YAML\]; \[RFC 9512\]
 pub const YAML: Mime = Mime {
-    ttype: "application",
-    subtype: "yaml",
+    essence: "application/yaml",
+    slash: 11,
 };
 
 /// `application/yang`
 ///
 /// Reference: \[RFC 6020\]
 pub const YANG: Mime = Mime {
-    ttype: "application",
-    subtype: "yang",
+    essence: "application/yang",
+    slash: 11,
 };
 
 /// `application/yang-data+cbor`
 ///
 /// Reference: \[RFC 9254\]
 pub const YANG_DATA_CBOR: Mime = Mime {
-    ttype: "application",
-    subtype: "yang-data+cbor",
+    essence: "application/yang-data+cbor",
+    slash: 11,
 };
 
 /// `application/yang-data+json`
 ///
 /// Reference: \[RFC 8040\]
 pub const YANG_DATA_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "yang-data+json",
+    essence: "application/yang-data+json",
+    slash: 11,
 };
 
 /// `application/yang-data+xml`
 ///
 /// Reference: \[RFC 8040\]
 pub const YANG_DATA_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "yang-data+xml",
+    essence: "application/yang-data+xml",
+    slash: 11,
 };
 
 /// `application/yang-patch+json`
 ///
 /// Reference: \[RFC 8072\]
 pub const YANG_PATCH_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "yang-patch+json",
+    essence: "application/yang-patch+json",
+    slash: 11,
 };
 
 /// `application/yang-patch+xml`
 ///
 /// Reference: \[RFC 8072\]
 pub const YANG_PATCH_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "yang-patch+xml",
+    essence: "application/yang-patch+xml",
+    slash: 11,
 };
 
 /// `application/yang-sid+json`
 ///
 /// Reference: \[RFC 9595\]
 pub const YANG_SID_JSON: Mime = Mime {
-    ttype: "application",
-    subtype: "yang-sid+json",
+    essence: "application/yang-sid+json",
+    slash: 11,
 };
 
 /// `application/yin+xml`
 ///
 /// Reference: \[RFC 6020\]
 pub const YIN_XML: Mime = Mime {
-    ttype: "application",
-    subtype: "yin+xml",
+    essence: "application/yin+xml",
+    slash: 11,
 };
 
 /// `application/zip`
 ///
 /// Reference: \[Paul\_Lindner\]
 pub const ZIP: Mime = Mime {
-    ttype: "application",
-    subtype: "zip",
+    essence: "application/zip",
+    slash: 11,
 };
 
 /// `application/zlib`
 ///
 /// Reference: \[RFC 6713\]
 pub const ZLIB: Mime = Mime {
-    ttype: "application",
-    subtype: "zlib",
+    essence: "application/zlib",
+    slash: 11,
 };
 
 /// `application/zstd`
 ///
 /// Reference: \[RFC 8878\]
 pub const ZSTD: Mime = Mime {
-    ttype: "application",
-    subtype: "zstd",
+    essence: "application/zstd",
+    slash: 11,
 };
 
 /// The old name of [`JWK_SET_JWT`].
