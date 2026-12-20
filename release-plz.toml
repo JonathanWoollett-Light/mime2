@@ -6,3 +6,8 @@ publish = true
 # changelog, with the next release. Dependabot's commits and release-plz's own
 # for a new Cargo.lock are chore.
 release_commits = "^(feat|fix|perf|refactor|revert|build|chore)[(!:]"
+
+# The generator (xtask/), which is never published.
+[[package]]
+name = "xtask"
+release = false

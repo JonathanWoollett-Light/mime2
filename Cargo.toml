@@ -3,8 +3,7 @@ name = "mime2"
 version = "0.1.8"
 edition = "2021"
 # The oldest Rust that builds mime2, checked by the MSRV job in ci.yml: the
-# oldest whose Cargo reads Cargo.lock's version 4 (csv, a build dependency,
-# needs 1.73).
+# oldest whose Cargo reads Cargo.lock's version 4.
 rust-version = "1.78"
 description = "MIME types that are up to date."
 license = "Apache-2.0"
@@ -14,19 +13,28 @@ keywords = ["mime", "media-extensions", "media-types"]
 documentation = "https://docs.rs/mime2/"
 readme = "./README.md"
 # Read on GitHub, not needed to build or test: the development guide, the
-# scripts and the CI files. release-plz releases when the published files
-# change, so a Dependabot bump of an action or the toolchain shouldn't make a
+# scripts, the CI files, and the generator (xtask, with its alias in .cargo)
+# with the registry's CSVs it reads, as src/ is generated in the repository.
+# release-plz releases when the published files change, so a Dependabot bump of an action or the toolchain shouldn't make a
 # release, and rust-toolchain.toml would make a dependent's build fetch that
 # Rust.
-exclude = ["docs/", "scripts/", ".github/", "rust-toolchain.toml"]
+exclude = [
+    "docs/",
+    "scripts/",
+    ".github/",
+    "rust-toolchain.toml",
+    "xtask/",
+    ".cargo/",
+    "assets/",
+]
 
 [dependencies]
 http = { version = "1.1.0", optional = true }
 
-[build-dependencies]
-csv = "1.3.0"
-quote = "1.0.37"
-proc-macro2 = "1.0.87"
+# The generator, `cargo xtask` (xtask/src/main.rs). Commands run in this folder
+# build only mime2 unless given --workspace or --package xtask.
+[workspace]
+members = ["xtask"]
 
 [package.metadata.docs.rs]
 all-features = true

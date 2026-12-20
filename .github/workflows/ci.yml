@@ -46,14 +46,14 @@ jobs:
       - name: Install Rust
         run: rustup toolchain install --no-self-update
 
-      - name: cargo fmt --check
-        run: cargo fmt --check
+      - name: cargo fmt --all --check
+        run: cargo fmt --all --check
 
       - name: cargo check
-        run: cargo check --all-targets --locked --all-features
+        run: cargo check --workspace --all-targets --locked --all-features
 
       - name: cargo clippy
-        run: cargo clippy --all-targets --locked --all-features -- --deny warnings
+        run: cargo clippy --workspace --all-targets --locked --all-features -- --deny warnings
 
       - name: cargo doc
         run: cargo doc --no-deps --document-private-items --locked --all-features
@@ -61,7 +61,19 @@ jobs:
           RUSTDOCFLAGS: --deny warnings
 
       - name: cargo test
-        run: cargo test --locked --all-features
+        run: cargo test --workspace --locked --all-features
+
+      # src/ is what `cargo xtask generate` writes from assets/, so neither a
+      # hand edit nor a change to the generator can leave them out of step.
+      - name: src/ is generated from assets/
+        run: |
+          cargo xtask generate
+          if [ -n "$(git status --porcelain -- src)" ]; then
+            git status --short -- src
+            git diff -- src
+            echo "::error::src/ isn't what cargo xtask generate writes: run it and commit the result"
+            exit 1
+          fi
 
       # On release-plz's release pull request only, so a release waits for it
       # (docs/development.md's Releasing): cargo-deny passes in full, where the

@@ -4,7 +4,7 @@
 
 `.github/workflows/ci.yml` runs these jobs on every pull request and every push to master. Each runs locally too:
 
-- **CI:** `cargo fmt --check`, `cargo check --all-targets --all-features`, `cargo clippy --all-targets --all-features -- --deny warnings`, `RUSTDOCFLAGS='--deny warnings' cargo doc --no-deps --document-private-items --all-features` and `cargo test --all-features`, which runs a doctest for every media type. CI uses the Rust in `rust-toolchain.toml`, which rustup also uses in this folder. Each Rust release can add lints, so a new one arrives as its own Dependabot pull request, where they're fixed.
+- **CI:** `cargo fmt --all --check`, `cargo check --workspace --all-targets --all-features`, `cargo clippy --workspace --all-targets --all-features -- --deny warnings`, `RUSTDOCFLAGS='--deny warnings' cargo doc --no-deps --document-private-items --all-features`, `cargo test --workspace --all-features`, which checks every media type parses from its `type/subtype`, and `cargo xtask generate` changing nothing in `src/`. CI uses the Rust in `rust-toolchain.toml`, which rustup also uses in this folder. Each Rust release can add lints, so a new one arrives as its own Dependabot pull request, where they're fixed.
 - **MSRV build:** the library builds with the `rust-version` in `Cargo.toml`: `cargo +1.78 build --locked`.
 - **Dependencies:** `cargo deny check` checks for known vulnerabilities, licences, duplicate or wildcard versions and where crates come from, as set in `deny.toml`, and `cargo machete` for unused dependencies. `audit.yml` also checks for new advisories every week.
 - **Workflows:** `actionlint` and `zizmor .` check the workflows and `dependabot.yml`. Actions are pinned to commit SHAs, which Dependabot updates. The exception is actionlint's own Docker image in `ci.yml`, pinned by digest: update it by hand with a newer tag's digest from Docker Hub.
@@ -14,13 +14,17 @@ The tools install with `cargo install --locked cargo-deny cargo-machete zizmor`,
 
 ## The media types
 
-`src/` is generated from the CSVs in `assets/`, which come from [IANA's media types registry](https://www.iana.org/assignments/media-types/media-types.xhtml), by `build.rs`. It runs only with `REBUILD` set, so a dependent's build doesn't need the CSVs or rustfmt:
+`src/` is generated from the CSVs in `assets/`, which come from [IANA's media types registry](https://www.iana.org/assignments/media-types/media-types.xhtml). Both are committed, so building mime2 needs neither the network nor the generator, and a dependent's build compiles only `src/`. The generator is the `xtask` package (`xtask/src/main.rs`), run with Cargo's alias in `.cargo/config.toml`:
 
 ```bash
-REBUILD=1 cargo build
+cargo xtask fetch     # download the registry's CSVs into assets/
+cargo xtask generate  # write src/ from assets/
+cargo xtask update    # both
 ```
 
-Change the generated code in `build.rs` and regenerate it, rather than editing `src/` by hand.
+`fetch` needs curl. It fails, changing nothing, if a download fails or doesn't look like IANA's CSV, or if IANA lists a top-level type that isn't in `TYPES` in `xtask/src/main.rs`: add it there and as a `pub mod` in `src/lib.rs`. `generate` fails if a name doesn't make a Rust identifier or two make the same one, or if a media type `src/` has is gone from `assets/`, since removing its constant is a breaking change: `--allow-removals` removes them.
+
+`src/lib.rs` is written by hand; the type modules and `src/lookup.rs` are generated, so change them in `xtask/src/main.rs` and regenerate, rather than editing them. The CI job checks `src/` is what `cargo xtask generate` writes.
 
 ## Releasing
 
