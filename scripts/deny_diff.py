@@ -9,7 +9,7 @@ base doesn't: a dependency update that brings in a yanked crate, an advisory
 or a disallowed licence, say. Errors the base has already, most often an
 advisory or a yank published since, are listed but don't fail: they aren't
 the change's doing, and a release waits for them to be fixed instead (CI runs
-the full check on release pull requests, and release-plz.yml before it
+the full check on release pull requests, and ci.yml's publish job before it
 publishes). Dependabot's daily update brings the fix.
 
 An error is identified by its kind (`yanked`, `vulnerability`, ...), its
