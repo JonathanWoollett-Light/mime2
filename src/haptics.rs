@@ -10,22 +10,22 @@ use crate::Mime;
 ///
 /// Reference: \[RFC 9695\]
 pub const IVS: Mime = Mime {
-    ttype: "haptics",
-    subtype: "ivs",
+    essence: "haptics/ivs",
+    slash: 7,
 };
 
 /// `haptics/hjif`
 ///
 /// Reference: \[RFC 9695\]
 pub const HJIF: Mime = Mime {
-    ttype: "haptics",
-    subtype: "hjif",
+    essence: "haptics/hjif",
+    slash: 7,
 };
 
 /// `haptics/hmpg`
 ///
 /// Reference: \[RFC 9695\]; \[RFC 9993\]
 pub const HMPG: Mime = Mime {
-    ttype: "haptics",
-    subtype: "hmpg",
+    essence: "haptics/hmpg",
+    slash: 7,
 };

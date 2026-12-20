@@ -16,6 +16,8 @@ assert_eq!(text.to_string(), "text/plain");
 assert_eq!(mime2::Mime::from_str("text/plain"), Ok(text));
 ```
 
+A `Mime` is a `type/subtype` string underneath: `as_str()`, `type_()`, `subtype()` and `suffix()` give its parts, it compares with a `str` ignoring case, and it's ordered, so it can key a `BTreeMap`. `mime2::ALL` lists every registered media type, and `Mime::from_static` makes one the registry doesn't have.
+
 mime2 is `no_std` and allocates nothing. The `http` feature converts a `Mime` to an `http::HeaderValue`.
 
 ## Staying up to date

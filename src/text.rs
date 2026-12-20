@@ -10,72 +10,72 @@ use crate::Mime;
 ///
 /// Reference: \[RFC 6015\]
 pub const _1D_INTERLEAVED_PARITYFEC: Mime = Mime {
-    ttype: "text",
-    subtype: "1d-interleaved-parityfec",
+    essence: "text/1d-interleaved-parityfec",
+    slash: 4,
 };
 
 /// `text/cache-manifest`
 ///
 /// Reference: \[W3C\]; \[Robin\_Berjon\]
 pub const CACHE_MANIFEST: Mime = Mime {
-    ttype: "text",
-    subtype: "cache-manifest",
+    essence: "text/cache-manifest",
+    slash: 4,
 };
 
 /// `text/calendar`
 ///
 /// Reference: \[RFC 5545\]
 pub const CALENDAR: Mime = Mime {
-    ttype: "text",
-    subtype: "calendar",
+    essence: "text/calendar",
+    slash: 4,
 };
 
 /// `text/cql`
 ///
 /// Reference: \[HL7\]; \[Bryn\_Rhodes\]
 pub const CQL: Mime = Mime {
-    ttype: "text",
-    subtype: "cql",
+    essence: "text/cql",
+    slash: 4,
 };
 
 /// `text/cql-expression`
 ///
 /// Reference: \[HL7\]; \[Bryn\_Rhodes\]
 pub const CQL_EXPRESSION: Mime = Mime {
-    ttype: "text",
-    subtype: "cql-expression",
+    essence: "text/cql-expression",
+    slash: 4,
 };
 
 /// `text/cql-identifier`
 ///
 /// Reference: \[HL7\]; \[Bryn\_Rhodes\]
 pub const CQL_IDENTIFIER: Mime = Mime {
-    ttype: "text",
-    subtype: "cql-identifier",
+    essence: "text/cql-identifier",
+    slash: 4,
 };
 
 /// `text/css`
 ///
 /// Reference: \[W3C\]; \[https://www.w3.org/TR/css\]
 pub const CSS: Mime = Mime {
-    ttype: "text",
-    subtype: "css",
+    essence: "text/css",
+    slash: 4,
 };
 
 /// `text/csv`
 ///
 /// Reference: \[RFC 4180\]; \[RFC 7111\]
 pub const CSV: Mime = Mime {
-    ttype: "text",
-    subtype: "csv",
+    essence: "text/csv",
+    slash: 4,
 };
 
 /// `text/csv-schema`
 ///
 /// Reference: \[National\_Archives\_UK\]; \[David\_Underdown\]
 pub const CSV_SCHEMA: Mime = Mime {
-    ttype: "text",
-    subtype: "csv-schema",
+    essence: "text/csv-schema",
+    slash: 4,
 };
 
 /// `text/directory`
@@ -84,16 +84,16 @@ pub const CSV_SCHEMA: Mime = Mime {
 ///
 /// Reference: \[RFC 2425\]; \[RFC 6350\]
 pub const DIRECTORY: Mime = Mime {
-    ttype: "text",
-    subtype: "directory",
+    essence: "text/directory",
+    slash: 4,
 };
 
 /// `text/dns`
 ///
 /// Reference: \[RFC 4027\]
 pub const DNS: Mime = Mime {
-    ttype: "text",
-    subtype: "dns",
+    essence: "text/dns",
+    slash: 4,
 };
 
 /// `text/ecmascript`
@@ -102,656 +102,656 @@ pub const DNS: Mime = Mime {
 ///
 /// Reference: \[RFC 9239\]
 pub const ECMASCRIPT: Mime = Mime {
-    ttype: "text",
-    subtype: "ecmascript",
+    essence: "text/ecmascript",
+    slash: 4,
 };
 
 /// `text/encaprtp`
 ///
 /// Reference: \[RFC 6849\]
 pub const ENCAPRTP: Mime = Mime {
-    ttype: "text",
-    subtype: "encaprtp",
+    essence: "text/encaprtp",
+    slash: 4,
 };
 
 /// `text/enriched`
 ///
 /// Reference: \[RFC 1896\]
 pub const ENRICHED: Mime = Mime {
-    ttype: "text",
-    subtype: "enriched",
+    essence: "text/enriched",
+    slash: 4,
 };
 
 /// `text/example`
 ///
 /// Reference: \[RFC 4735\]
 pub const EXAMPLE: Mime = Mime {
-    ttype: "text",
-    subtype: "example",
+    essence: "text/example",
+    slash: 4,
 };
 
 /// `text/fhirpath`
 ///
 /// Reference: \[HL7\]; \[Bryn\_Rhodes\]
 pub const FHIRPATH: Mime = Mime {
-    ttype: "text",
-    subtype: "fhirpath",
+    essence: "text/fhirpath",
+    slash: 4,
 };
 
 /// `text/flexfec`
 ///
 /// Reference: \[RFC 8627\]
 pub const FLEXFEC: Mime = Mime {
-    ttype: "text",
-    subtype: "flexfec",
+    essence: "text/flexfec",
+    slash: 4,
 };
 
 /// `text/fwdred`
 ///
 /// Reference: \[RFC 6354\]
 pub const FWDRED: Mime = Mime {
-    ttype: "text",
-    subtype: "fwdred",
+    essence: "text/fwdred",
+    slash: 4,
 };
 
 /// `text/gff3`
 ///
 /// Reference: \[Sequence\_Ontology\]
 pub const GFF3: Mime = Mime {
-    ttype: "text",
-    subtype: "gff3",
+    essence: "text/gff3",
+    slash: 4,
 };
 
 /// `text/grammar-ref-list`
 ///
 /// Reference: \[RFC 6787\]
 pub const GRAMMAR_REF_LIST: Mime = Mime {
-    ttype: "text",
-    subtype: "grammar-ref-list",
+    essence: "text/grammar-ref-list",
+    slash: 4,
 };
 
 /// `text/hl7v2`
 ///
 /// Reference: \[HL7\]; \[Marc\_Duteau\]
 pub const HL7V2: Mime = Mime {
-    ttype: "text",
-    subtype: "hl7v2",
+    essence: "text/hl7v2",
+    slash: 4,
 };
 
 /// `text/html`
 ///
 /// Reference: \[W3C\]; \[Robin\_Berjon\]
 pub const HTML: Mime = Mime {
-    ttype: "text",
-    subtype: "html",
+    essence: "text/html",
+    slash: 4,
 };
 
 /// `text/javascript`
 ///
 /// Reference: \[RFC 9239\]
 pub const JAVASCRIPT: Mime = Mime {
-    ttype: "text",
-    subtype: "javascript",
+    essence: "text/javascript",
+    slash: 4,
 };
 
 /// `text/jcr-cnd`
 ///
 /// Reference: \[Peeter\_Piegaze\]
 pub const JCR_CND: Mime = Mime {
-    ttype: "text",
-    subtype: "jcr-cnd",
+    essence: "text/jcr-cnd",
+    slash: 4,
 };
 
 /// `text/markdown`
 ///
 /// Reference: \[RFC 7763\]
 pub const MARKDOWN: Mime = Mime {
-    ttype: "text",
-    subtype: "markdown",
+    essence: "text/markdown",
+    slash: 4,
 };
 
 /// `text/mizar`
 ///
 /// Reference: \[Jesse\_Alama\]
 pub const MIZAR: Mime = Mime {
-    ttype: "text",
-    subtype: "mizar",
+    essence: "text/mizar",
+    slash: 4,
 };
 
 /// `text/n3`
 ///
 /// Reference: \[W3C\]; \[Eric\_Prudhommeaux\]
 pub const N3: Mime = Mime {
-    ttype: "text",
-    subtype: "n3",
+    essence: "text/n3",
+    slash: 4,
 };
 
 /// `text/org`
 ///
 /// Reference: \[Org\_Mode\]; \[Jeffrey\_Gipson\]\[4\]
 pub const ORG: Mime = Mime {
-    ttype: "text",
-    subtype: "org",
+    essence: "text/org",
+    slash: 4,
 };
 
 /// `text/parameters`
 ///
 /// Reference: \[RFC 7826\]
 pub const PARAMETERS: Mime = Mime {
-    ttype: "text",
-    subtype: "parameters",
+    essence: "text/parameters",
+    slash: 4,
 };
 
 /// `text/parityfec`
 ///
 /// Reference: \[RFC 3009\]
 pub const PARITYFEC: Mime = Mime {
-    ttype: "text",
-    subtype: "parityfec",
+    essence: "text/parityfec",
+    slash: 4,
 };
 
 /// `text/plain`
 ///
 /// Reference: \[RFC 2046\]; \[RFC 3676\]; \[RFC 5147\]
 pub const PLAIN: Mime = Mime {
-    ttype: "text",
-    subtype: "plain",
+    essence: "text/plain",
+    slash: 4,
 };
 
 /// `text/provenance-notation`
 ///
 /// Reference: \[W3C\]; \[Ivan\_Herman\]
 pub const PROVENANCE_NOTATION: Mime = Mime {
-    ttype: "text",
-    subtype: "provenance-notation",
+    essence: "text/provenance-notation",
+    slash: 4,
 };
 
 /// `text/prs.fallenstein.rst`
 ///
 /// Reference: \[Benja\_Fallenstein\]
 pub const PRS_FALLENSTEIN_RST: Mime = Mime {
-    ttype: "text",
-    subtype: "prs.fallenstein.rst",
+    essence: "text/prs.fallenstein.rst",
+    slash: 4,
 };
 
 /// `text/prs.lines.tag`
 ///
 /// Reference: \[John\_Lines\]
 pub const PRS_LINES_TAG: Mime = Mime {
-    ttype: "text",
-    subtype: "prs.lines.tag",
+    essence: "text/prs.lines.tag",
+    slash: 4,
 };
 
 /// `text/prs.mtsv`
 ///
 /// Reference: \[draft-demosra-mtsv-01\]
 pub const PRS_MTSV: Mime = Mime {
-    ttype: "text",
-    subtype: "prs.mtsv",
+    essence: "text/prs.mtsv",
+    slash: 4,
 };
 
 /// `text/prs.prop.logic`
 ///
 /// Reference: \[Hans-Dieter\_A.\_Hiep\]
 pub const PRS_PROP_LOGIC: Mime = Mime {
-    ttype: "text",
-    subtype: "prs.prop.logic",
+    essence: "text/prs.prop.logic",
+    slash: 4,
 };
 
 /// `text/prs.rowih`
 ///
 /// Reference: \[William\_Short\]
 pub const PRS_ROWIH: Mime = Mime {
-    ttype: "text",
-    subtype: "prs.rowih",
+    essence: "text/prs.rowih",
+    slash: 4,
 };
 
 /// `text/prs.texi`
 ///
 /// Reference: \[Matin\_Bavardi\]
 pub const PRS_TEXI: Mime = Mime {
-    ttype: "text",
-    subtype: "prs.texi",
+    essence: "text/prs.texi",
+    slash: 4,
 };
 
 /// `text/qml`
 ///
 /// Reference: \[Qt\]\[7\]
 pub const QML: Mime = Mime {
-    ttype: "text",
-    subtype: "qml",
+    essence: "text/qml",
+    slash: 4,
 };
 
 /// `text/raptorfec`
 ///
 /// Reference: \[RFC 6682\]
 pub const RAPTORFEC: Mime = Mime {
-    ttype: "text",
-    subtype: "raptorfec",
+    essence: "text/raptorfec",
+    slash: 4,
 };
 
 /// `text/RED`
 ///
 /// Reference: \[RFC 4102\]
 pub const RED: Mime = Mime {
-    ttype: "text",
-    subtype: "RED",
+    essence: "text/RED",
+    slash: 4,
 };
 
 /// `text/rfc822-headers`
 ///
 /// Reference: \[RFC 6522\]
 pub const RFC822_HEADERS: Mime = Mime {
-    ttype: "text",
-    subtype: "rfc822-headers",
+    essence: "text/rfc822-headers",
+    slash: 4,
 };
 
 /// `text/richtext`
 ///
 /// Reference: \[RFC 2045\]; \[RFC 2046\]
 pub const RICHTEXT: Mime = Mime {
-    ttype: "text",
-    subtype: "richtext",
+    essence: "text/richtext",
+    slash: 4,
 };
 
 /// `text/rtf`
 ///
 /// Reference: \[Paul\_Lindner\]
 pub const RTF: Mime = Mime {
-    ttype: "text",
-    subtype: "rtf",
+    essence: "text/rtf",
+    slash: 4,
 };
 
 /// `text/rtp-enc-aescm128`
 ///
 /// Reference: \[\_3GPP\]
 pub const RTP_ENC_AESCM128: Mime = Mime {
-    ttype: "text",
-    subtype: "rtp-enc-aescm128",
+    essence: "text/rtp-enc-aescm128",
+    slash: 4,
 };
 
 /// `text/rtploopback`
 ///
 /// Reference: \[RFC 6849\]
 pub const RTPLOOPBACK: Mime = Mime {
-    ttype: "text",
-    subtype: "rtploopback",
+    essence: "text/rtploopback",
+    slash: 4,
 };
 
 /// `text/rtx`
 ///
 /// Reference: \[RFC 4588\]
 pub const RTX: Mime = Mime {
-    ttype: "text",
-    subtype: "rtx",
+    essence: "text/rtx",
+    slash: 4,
 };
 
 /// `text/SGML`
 ///
 /// Reference: \[RFC 1874\]
 pub const SGML: Mime = Mime {
-    ttype: "text",
-    subtype: "SGML",
+    essence: "text/SGML",
+    slash: 4,
 };
 
 /// `text/shaclc`
 ///
 /// Reference: \[W3C\_SHACL\_Community\_Group\]; \[Vladimir\_Alexiev\]
 pub const SHACLC: Mime = Mime {
-    ttype: "text",
-    subtype: "shaclc",
+    essence: "text/shaclc",
+    slash: 4,
 };
 
 /// `text/shex`
 ///
 /// Reference: \[W3C\]; \[Eric\_Prudhommeaux\]
 pub const SHEX: Mime = Mime {
-    ttype: "text",
-    subtype: "shex",
+    essence: "text/shex",
+    slash: 4,
 };
 
 /// `text/spdx`
 ///
 /// Reference: \[Linux\_Foundation\]; \[Rose\_Judge\]
 pub const SPDX: Mime = Mime {
-    ttype: "text",
-    subtype: "spdx",
+    essence: "text/spdx",
+    slash: 4,
 };
 
 /// `text/strings`
 ///
 /// Reference: \[IEEE-ISTO-PWG-PPP\]
 pub const STRINGS: Mime = Mime {
-    ttype: "text",
-    subtype: "strings",
+    essence: "text/strings",
+    slash: 4,
 };
 
 /// `text/t140`
 ///
 /// Reference: \[RFC 4103\]
 pub const T140: Mime = Mime {
-    ttype: "text",
-    subtype: "t140",
+    essence: "text/t140",
+    slash: 4,
 };
 
 /// `text/tab-separated-values`
 ///
 /// Reference: \[Paul\_Lindner\]
 pub const TAB_SEPARATED_VALUES: Mime = Mime {
-    ttype: "text",
-    subtype: "tab-separated-values",
+    essence: "text/tab-separated-values",
+    slash: 4,
 };
 
 /// `text/troff`
 ///
 /// Reference: \[RFC 4263\]
 pub const TROFF: Mime = Mime {
-    ttype: "text",
-    subtype: "troff",
+    essence: "text/troff",
+    slash: 4,
 };
 
 /// `text/turtle`
 ///
 /// Reference: \[W3C\]; \[Eric\_Prudhommeaux\]
 pub const TURTLE: Mime = Mime {
-    ttype: "text",
-    subtype: "turtle",
+    essence: "text/turtle",
+    slash: 4,
 };
 
 /// `text/ulpfec`
 ///
 /// Reference: \[RFC 5109\]
 pub const ULPFEC: Mime = Mime {
-    ttype: "text",
-    subtype: "ulpfec",
+    essence: "text/ulpfec",
+    slash: 4,
 };
 
 /// `text/uri-list`
 ///
 /// Reference: \[RFC 2483\]
 pub const URI_LIST: Mime = Mime {
-    ttype: "text",
-    subtype: "uri-list",
+    essence: "text/uri-list",
+    slash: 4,
 };
 
 /// `text/vcard`
 ///
 /// Reference: \[RFC 6350\]
 pub const VCARD: Mime = Mime {
-    ttype: "text",
-    subtype: "vcard",
+    essence: "text/vcard",
+    slash: 4,
 };
 
 /// `text/vnd.a`
 ///
 /// Reference: \[Regis\_Dehoux\]
 pub const VND_A: Mime = Mime {
-    ttype: "text",
-    subtype: "vnd.a",
+    essence: "text/vnd.a",
+    slash: 4,
 };
 
 /// `text/vnd.abc`
 ///
 /// Reference: \[Steve\_Allen\]
 pub const VND_ABC: Mime = Mime {
-    ttype: "text",
-    subtype: "vnd.abc",
+    essence: "text/vnd.abc",
+    slash: 4,
 };
 
 /// `text/vnd.ascii-art`
 ///
 /// Reference: \[Kim\_Scarborough\]
 pub const VND_ASCII_ART: Mime = Mime {
-    ttype: "text",
-    subtype: "vnd.ascii-art",
+    essence: "text/vnd.ascii-art",
+    slash: 4,
 };
 
 /// `text/vnd.bovnar`
 ///
 /// Reference: \[Janos\_Sonntag\]
 pub const VND_BOVNAR: Mime = Mime {
-    ttype: "text",
-    subtype: "vnd.bovnar",
+    essence: "text/vnd.bovnar",
+    slash: 4,
 };
 
 /// `text/vnd.curl`
 ///
 /// Reference: \[Robert\_Byrnes\]
 pub const VND_CURL: Mime = Mime {
-    ttype: "text",
-    subtype: "vnd.curl",
+    essence: "text/vnd.curl",
+    slash: 4,
 };
 
 /// `text/vnd.debian.copyright`
 ///
 /// Reference: \[Charles\_Plessy\]
 pub const VND_DEBIAN_COPYRIGHT: Mime = Mime {
-    ttype: "text",
-    subtype: "vnd.debian.copyright",
+    essence: "text/vnd.debian.copyright",
+    slash: 4,
 };
 
 /// `text/vnd.DMClientScript`
 ///
 /// Reference: \[Dan\_Bradley\]
 pub const VND_DMCLIENTSCRIPT: Mime = Mime {
-    ttype: "text",
-    subtype: "vnd.DMClientScript",
+    essence: "text/vnd.DMClientScript",
+    slash: 4,
 };
 
 /// `text/vnd.dvb.subtitle`
 ///
 /// Reference: \[Peter\_Siebert\]; \[Michael\_Lagally\]
 pub const VND_DVB_SUBTITLE: Mime = Mime {
-    ttype: "text",
-    subtype: "vnd.dvb.subtitle",
+    essence: "text/vnd.dvb.subtitle",
+    slash: 4,
 };
 
 /// `text/vnd.esmertec.theme-descriptor`
 ///
 /// Reference: \[Stefan\_Eilemann\]
 pub const VND_ESMERTEC_THEME_DESCRIPTOR: Mime = Mime {
-    ttype: "text",
-    subtype: "vnd.esmertec.theme-descriptor",
+    essence: "text/vnd.esmertec.theme-descriptor",
+    slash: 4,
 };
 
 /// `text/vnd.exchangeable`
 ///
 /// Reference: \[Martin\_Cizek\]
 pub const VND_EXCHANGEABLE: Mime = Mime {
-    ttype: "text",
-    subtype: "vnd.exchangeable",
+    essence: "text/vnd.exchangeable",
+    slash: 4,
 };
 
 /// `text/vnd.familysearch.gedcom`
 ///
 /// Reference: \[Gordon\_Clarke\]
 pub const VND_FAMILYSEARCH_GEDCOM: Mime = Mime {
-    ttype: "text",
-    subtype: "vnd.familysearch.gedcom",
+    essence: "text/vnd.familysearch.gedcom",
+    slash: 4,
 };
 
 /// `text/vnd.ficlab.flt`
 ///
 /// Reference: \[Steve\_Gilberd\]
 pub const VND_FICLAB_FLT: Mime = Mime {
-    ttype: "text",
-    subtype: "vnd.ficlab.flt",
+    essence: "text/vnd.ficlab.flt",
+    slash: 4,
 };
 
 /// `text/vnd.fly`
 ///
 /// Reference: \[John-Mark\_Gurney\]
 pub const VND_FLY: Mime = Mime {
-    ttype: "text",
-    subtype: "vnd.fly",
+    essence: "text/vnd.fly",
+    slash: 4,
 };
 
 /// `text/vnd.fmi.flexstor`
 ///
 /// Reference: \[Kari\_E.\_Hurtta\]
 pub const VND_FMI_FLEXSTOR: Mime = Mime {
-    ttype: "text",
-    subtype: "vnd.fmi.flexstor",
+    essence: "text/vnd.fmi.flexstor",
+    slash: 4,
 };
 
 /// `text/vnd.geml`
 ///
 /// Reference: \[Jieying\_Xiong\]
 pub const VND_GEML: Mime = Mime {
-    ttype: "text",
-    subtype: "vnd.geml",
+    essence: "text/vnd.geml",
+    slash: 4,
 };
 
 /// `text/vnd.gist.mx`
 ///
 /// Reference: \[Sachin\_Nagda\]
 pub const VND_GIST_MX: Mime = Mime {
-    ttype: "text",
-    subtype: "vnd.gist.mx",
+    essence: "text/vnd.gist.mx",
+    slash: 4,
 };
 
 /// `text/vnd.gml`
 ///
 /// Reference: \[Mi\_Tar\]
 pub const VND_GML: Mime = Mime {
-    ttype: "text",
-    subtype: "vnd.gml",
+    essence: "text/vnd.gml",
+    slash: 4,
 };
 
 /// `text/vnd.godot.gdscript`
 ///
 /// Reference: \[Godot\_Foundation\]
 pub const VND_GODOT_GDSCRIPT: Mime = Mime {
-    ttype: "text",
-    subtype: "vnd.godot.gdscript",
+    essence: "text/vnd.godot.gdscript",
+    slash: 4,
 };
 
 /// `text/vnd.godot.gdshader`
 ///
 /// Reference: \[Godot\_Foundation\]
 pub const VND_GODOT_GDSHADER: Mime = Mime {
-    ttype: "text",
-    subtype: "vnd.godot.gdshader",
+    essence: "text/vnd.godot.gdshader",
+    slash: 4,
 };
 
 /// `text/vnd.graphviz`
 ///
 /// Reference: \[John\_Ellson\]
 pub const VND_GRAPHVIZ: Mime = Mime {
-    ttype: "text",
-    subtype: "vnd.graphviz",
+    essence: "text/vnd.graphviz",
+    slash: 4,
 };
 
 /// `text/vnd.hans`
 ///
 /// Reference: \[Hill\_Hanxv\]
 pub const VND_HANS: Mime = Mime {
-    ttype: "text",
-    subtype: "vnd.hans",
+    essence: "text/vnd.hans",
+    slash: 4,
 };
 
 /// `text/vnd.hekaya`
 ///
 /// Reference: \[Michael\_K\_Malak\]
 pub const VND_HEKAYA: Mime = Mime {
-    ttype: "text",
-    subtype: "vnd.hekaya",
+    essence: "text/vnd.hekaya",
+    slash: 4,
 };
 
 /// `text/vnd.hgl`
 ///
 /// Reference: \[Heungsub\_Lee\]
 pub const VND_HGL: Mime = Mime {
-    ttype: "text",
-    subtype: "vnd.hgl",
+    essence: "text/vnd.hgl",
+    slash: 4,
 };
 
 /// `text/vnd.in3d.3dml`
 ///
 /// Reference: \[Michael\_Powers\]
 pub const VND_IN3D_3DML: Mime = Mime {
-    ttype: "text",
-    subtype: "vnd.in3d.3dml",
+    essence: "text/vnd.in3d.3dml",
+    slash: 4,
 };
 
 /// `text/vnd.in3d.spot`
 ///
 /// Reference: \[Michael\_Powers\]
 pub const VND_IN3D_SPOT: Mime = Mime {
-    ttype: "text",
-    subtype: "vnd.in3d.spot",
+    essence: "text/vnd.in3d.spot",
+    slash: 4,
 };
 
 /// `text/vnd.IPTC.NewsML`
 ///
 /// Reference: \[IPTC\]
 pub const VND_IPTC_NEWSML: Mime = Mime {
-    ttype: "text",
-    subtype: "vnd.IPTC.NewsML",
+    essence: "text/vnd.IPTC.NewsML",
+    slash: 4,
 };
 
 /// `text/vnd.IPTC.NITF`
 ///
 /// Reference: \[IPTC\]
 pub const VND_IPTC_NITF: Mime = Mime {
-    ttype: "text",
-    subtype: "vnd.IPTC.NITF",
+    essence: "text/vnd.IPTC.NITF",
+    slash: 4,
 };
 
 /// `text/vnd.latex-z`
 ///
 /// Reference: \[Mikusiak\_Lubos\]
 pub const VND_LATEX_Z: Mime = Mime {
-    ttype: "text",
-    subtype: "vnd.latex-z",
+    essence: "text/vnd.latex-z",
+    slash: 4,
 };
 
 /// `text/vnd.longform`
 ///
 /// Reference: \[Matthew\_Quinn\]
 pub const VND_LONGFORM: Mime = Mime {
-    ttype: "text",
-    subtype: "vnd.longform",
+    essence: "text/vnd.longform",
+    slash: 4,
 };
 
 /// `text/vnd.motorola.reflex`
 ///
 /// Reference: \[Mark\_Patton\]
 pub const VND_MOTOROLA_REFLEX: Mime = Mime {
-    ttype: "text",
-    subtype: "vnd.motorola.reflex",
+    essence: "text/vnd.motorola.reflex",
+    slash: 4,
 };
 
 /// `text/vnd.ms-mediapackage`
 ///
 /// Reference: \[Jan\_Nelson\]
 pub const VND_MS_MEDIAPACKAGE: Mime = Mime {
-    ttype: "text",
-    subtype: "vnd.ms-mediapackage",
+    essence: "text/vnd.ms-mediapackage",
+    slash: 4,
 };
 
 /// `text/vnd.net2phone.commcenter.command`
 ///
 /// Reference: \[Feiyu\_Xie\]
 pub const VND_NET2PHONE_COMMCENTER_COMMAND: Mime = Mime {
-    ttype: "text",
-    subtype: "vnd.net2phone.commcenter.command",
+    essence: "text/vnd.net2phone.commcenter.command",
+    slash: 4,
 };
 
 /// `text/vnd.radisys.msml-basic-layout`
 ///
 /// Reference: \[RFC 5707\]
 pub const VND_RADISYS_MSML_BASIC_LAYOUT: Mime = Mime {
-    ttype: "text",
-    subtype: "vnd.radisys.msml-basic-layout",
+    essence: "text/vnd.radisys.msml-basic-layout",
+    slash: 4,
 };
 
 /// `text/vnd.senx.warpscript`
 ///
 /// Reference: \[Pierre\_Papin\]
 pub const VND_SENX_WARPSCRIPT: Mime = Mime {
-    ttype: "text",
-    subtype: "vnd.senx.warpscript",
+    essence: "text/vnd.senx.warpscript",
+    slash: 4,
 };
 
 /// `text/vnd.si.uricatalogue`
@@ -760,134 +760,134 @@ pub const VND_SENX_WARPSCRIPT: Mime = Mime {
 ///
 /// Reference: \[Nicholas\_Parks\_Young\]
 pub const VND_SI_URICATALOGUE: Mime = Mime {
-    ttype: "text",
-    subtype: "vnd.si.uricatalogue",
+    essence: "text/vnd.si.uricatalogue",
+    slash: 4,
 };
 
 /// `text/vnd.sun.j2me.app-descriptor`
 ///
 /// Reference: \[Gary\_Adams\]
 pub const VND_SUN_J2ME_APP_DESCRIPTOR: Mime = Mime {
-    ttype: "text",
-    subtype: "vnd.sun.j2me.app-descriptor",
+    essence: "text/vnd.sun.j2me.app-descriptor",
+    slash: 4,
 };
 
 /// `text/vnd.sosi`
 ///
 /// Reference: \[Petter\_Reinholdtsen\]
 pub const VND_SOSI: Mime = Mime {
-    ttype: "text",
-    subtype: "vnd.sosi",
+    essence: "text/vnd.sosi",
+    slash: 4,
 };
 
 /// `text/vnd.tps`
 ///
 /// Reference: \[Konstantin\_Semenenko\]
 pub const VND_TPS: Mime = Mime {
-    ttype: "text",
-    subtype: "vnd.tps",
+    essence: "text/vnd.tps",
+    slash: 4,
 };
 
 /// `text/vnd.typst`
 ///
 /// Reference: \[Martin\_Haug\]
 pub const VND_TYPST: Mime = Mime {
-    ttype: "text",
-    subtype: "vnd.typst",
+    essence: "text/vnd.typst",
+    slash: 4,
 };
 
 /// `text/vnd.trolltech.linguist`
 ///
 /// Reference: \[David\_Lee\_Lambert\]
 pub const VND_TROLLTECH_LINGUIST: Mime = Mime {
-    ttype: "text",
-    subtype: "vnd.trolltech.linguist",
+    essence: "text/vnd.trolltech.linguist",
+    slash: 4,
 };
 
 /// `text/vnd.vcf`
 ///
 /// Reference: \[Anand\_Jahagirdar\]
 pub const VND_VCF: Mime = Mime {
-    ttype: "text",
-    subtype: "vnd.vcf",
+    essence: "text/vnd.vcf",
+    slash: 4,
 };
 
 /// `text/vnd.vri`
 ///
 /// Reference: \[Huynh\_Canh\_Duongh\]
 pub const VND_VRI: Mime = Mime {
-    ttype: "text",
-    subtype: "vnd.vri",
+    essence: "text/vnd.vri",
+    slash: 4,
 };
 
 /// `text/vnd.wap.si`
 ///
 /// Reference: \[WAP-Forum\]
 pub const VND_WAP_SI: Mime = Mime {
-    ttype: "text",
-    subtype: "vnd.wap.si",
+    essence: "text/vnd.wap.si",
+    slash: 4,
 };
 
 /// `text/vnd.wap.sl`
 ///
 /// Reference: \[WAP-Forum\]
 pub const VND_WAP_SL: Mime = Mime {
-    ttype: "text",
-    subtype: "vnd.wap.sl",
+    essence: "text/vnd.wap.sl",
+    slash: 4,
 };
 
 /// `text/vnd.wap.wml`
 ///
 /// Reference: \[Peter\_Stark\]
 pub const VND_WAP_WML: Mime = Mime {
-    ttype: "text",
-    subtype: "vnd.wap.wml",
+    essence: "text/vnd.wap.wml",
+    slash: 4,
 };
 
 /// `text/vnd.wap.wmlscript`
 ///
 /// Reference: \[Peter\_Stark\]
 pub const VND_WAP_WMLSCRIPT: Mime = Mime {
-    ttype: "text",
-    subtype: "vnd.wap.wmlscript",
+    essence: "text/vnd.wap.wmlscript",
+    slash: 4,
 };
 
 /// `text/vnd.zoo.kcl`
 ///
 /// Reference: \[Jessie\_Frazelle\]
 pub const VND_ZOO_KCL: Mime = Mime {
-    ttype: "text",
-    subtype: "vnd.zoo.kcl",
+    essence: "text/vnd.zoo.kcl",
+    slash: 4,
 };
 
 /// `text/vtt`
 ///
 /// Reference: \[W3C\]; \[Silvia\_Pfeiffer\]
 pub const VTT: Mime = Mime {
-    ttype: "text",
-    subtype: "vtt",
+    essence: "text/vtt",
+    slash: 4,
 };
 
 /// `text/wgsl`
 ///
 /// Reference: \[W3C\]; \[David\_Neto\]
 pub const WGSL: Mime = Mime {
-    ttype: "text",
-    subtype: "wgsl",
+    essence: "text/wgsl",
+    slash: 4,
 };
 
 /// `text/xml`
 ///
 /// Reference: \[RFC 7303\]
 pub const XML: Mime = Mime {
-    ttype: "text",
-    subtype: "xml",
+    essence: "text/xml",
+    slash: 4,
 };
 
 /// `text/xml-external-parsed-entity`
 ///
 /// Reference: \[RFC 7303\]
 pub const XML_EXTERNAL_PARSED_ENTITY: Mime = Mime {
-    ttype: "text",
-    subtype: "xml-external-parsed-entity",
+    essence: "text/xml-external-parsed-entity",
+    slash: 4,
 };

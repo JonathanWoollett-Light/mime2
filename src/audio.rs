@@ -10,1272 +10,1272 @@ use crate::Mime;
 ///
 /// Reference: \[RFC 6015\]
 pub const _1D_INTERLEAVED_PARITYFEC: Mime = Mime {
-    ttype: "audio",
-    subtype: "1d-interleaved-parityfec",
+    essence: "audio/1d-interleaved-parityfec",
+    slash: 5,
 };
 
 /// `audio/32kadpcm`
 ///
 /// Reference: \[RFC 3802\]; \[RFC 2421\]
 pub const _32KADPCM: Mime = Mime {
-    ttype: "audio",
-    subtype: "32kadpcm",
+    essence: "audio/32kadpcm",
+    slash: 5,
 };
 
 /// `audio/3gpp`
 ///
 /// Reference: \[RFC 3839\]; \[RFC 6381\]
 pub const _3GPP: Mime = Mime {
-    ttype: "audio",
-    subtype: "3gpp",
+    essence: "audio/3gpp",
+    slash: 5,
 };
 
 /// `audio/3gpp2`
 ///
 /// Reference: \[RFC 4393\]; \[RFC 6381\]
 pub const _3GPP2: Mime = Mime {
-    ttype: "audio",
-    subtype: "3gpp2",
+    essence: "audio/3gpp2",
+    slash: 5,
 };
 
 /// `audio/aac`
 ///
 /// Reference: \[ISO-IEC\_JTC\_1\]; \[Max\_Neuendorf\]
 pub const AAC: Mime = Mime {
-    ttype: "audio",
-    subtype: "aac",
+    essence: "audio/aac",
+    slash: 5,
 };
 
 /// `audio/ac3`
 ///
 /// Reference: \[RFC 4184\]
 pub const AC3: Mime = Mime {
-    ttype: "audio",
-    subtype: "ac3",
+    essence: "audio/ac3",
+    slash: 5,
 };
 
 /// `audio/AMR`
 ///
 /// Reference: \[RFC 4867\]
 pub const AMR: Mime = Mime {
-    ttype: "audio",
-    subtype: "AMR",
+    essence: "audio/AMR",
+    slash: 5,
 };
 
 /// `audio/AMR-WB`
 ///
 /// Reference: \[RFC 4867\]
 pub const AMR_WB: Mime = Mime {
-    ttype: "audio",
-    subtype: "AMR-WB",
+    essence: "audio/AMR-WB",
+    slash: 5,
 };
 
 /// `audio/amr-wb+`
 ///
 /// Reference: \[RFC 4352\]
 pub const AMR_WB_: Mime = Mime {
-    ttype: "audio",
-    subtype: "amr-wb+",
+    essence: "audio/amr-wb+",
+    slash: 5,
 };
 
 /// `audio/aptx`
 ///
 /// Reference: \[RFC 7310\]
 pub const APTX: Mime = Mime {
-    ttype: "audio",
-    subtype: "aptx",
+    essence: "audio/aptx",
+    slash: 5,
 };
 
 /// `audio/asc`
 ///
 /// Reference: \[RFC 6295\]
 pub const ASC: Mime = Mime {
-    ttype: "audio",
-    subtype: "asc",
+    essence: "audio/asc",
+    slash: 5,
 };
 
 /// `audio/ATRAC-ADVANCED-LOSSLESS`
 ///
 /// Reference: \[RFC 5584\]
 pub const ATRAC_ADVANCED_LOSSLESS: Mime = Mime {
-    ttype: "audio",
-    subtype: "ATRAC-ADVANCED-LOSSLESS",
+    essence: "audio/ATRAC-ADVANCED-LOSSLESS",
+    slash: 5,
 };
 
 /// `audio/ATRAC-X`
 ///
 /// Reference: \[RFC 5584\]
 pub const ATRAC_X: Mime = Mime {
-    ttype: "audio",
-    subtype: "ATRAC-X",
+    essence: "audio/ATRAC-X",
+    slash: 5,
 };
 
 /// `audio/ATRAC3`
 ///
 /// Reference: \[RFC 5584\]
 pub const ATRAC3: Mime = Mime {
-    ttype: "audio",
-    subtype: "ATRAC3",
+    essence: "audio/ATRAC3",
+    slash: 5,
 };
 
 /// `audio/basic`
 ///
 /// Reference: \[RFC 2045\]; \[RFC 2046\]
 pub const BASIC: Mime = Mime {
-    ttype: "audio",
-    subtype: "basic",
+    essence: "audio/basic",
+    slash: 5,
 };
 
 /// `audio/BV16`
 ///
 /// Reference: \[RFC 4298\]
 pub const BV16: Mime = Mime {
-    ttype: "audio",
-    subtype: "BV16",
+    essence: "audio/BV16",
+    slash: 5,
 };
 
 /// `audio/BV32`
 ///
 /// Reference: \[RFC 4298\]
 pub const BV32: Mime = Mime {
-    ttype: "audio",
-    subtype: "BV32",
+    essence: "audio/BV32",
+    slash: 5,
 };
 
 /// `audio/clearmode`
 ///
 /// Reference: \[RFC 4040\]
 pub const CLEARMODE: Mime = Mime {
-    ttype: "audio",
-    subtype: "clearmode",
+    essence: "audio/clearmode",
+    slash: 5,
 };
 
 /// `audio/CN`
 ///
 /// Reference: \[RFC 3389\]
 pub const CN: Mime = Mime {
-    ttype: "audio",
-    subtype: "CN",
+    essence: "audio/CN",
+    slash: 5,
 };
 
 /// `audio/DAT12`
 ///
 /// Reference: \[RFC 3190\]
 pub const DAT12: Mime = Mime {
-    ttype: "audio",
-    subtype: "DAT12",
+    essence: "audio/DAT12",
+    slash: 5,
 };
 
 /// `audio/dls`
 ///
 /// Reference: \[RFC 4613\]
 pub const DLS: Mime = Mime {
-    ttype: "audio",
-    subtype: "dls",
+    essence: "audio/dls",
+    slash: 5,
 };
 
 /// `audio/dsr-es201108`
 ///
 /// Reference: \[RFC 3557\]
 pub const DSR_ES201108: Mime = Mime {
-    ttype: "audio",
-    subtype: "dsr-es201108",
+    essence: "audio/dsr-es201108",
+    slash: 5,
 };
 
 /// `audio/dsr-es202050`
 ///
 /// Reference: \[RFC 4060\]
 pub const DSR_ES202050: Mime = Mime {
-    ttype: "audio",
-    subtype: "dsr-es202050",
+    essence: "audio/dsr-es202050",
+    slash: 5,
 };
 
 /// `audio/dsr-es202211`
 ///
 /// Reference: \[RFC 4060\]
 pub const DSR_ES202211: Mime = Mime {
-    ttype: "audio",
-    subtype: "dsr-es202211",
+    essence: "audio/dsr-es202211",
+    slash: 5,
 };
 
 /// `audio/dsr-es202212`
 ///
 /// Reference: \[RFC 4060\]
 pub const DSR_ES202212: Mime = Mime {
-    ttype: "audio",
-    subtype: "dsr-es202212",
+    essence: "audio/dsr-es202212",
+    slash: 5,
 };
 
 /// `audio/DV`
 ///
 /// Reference: \[RFC 6469\]
 pub const DV: Mime = Mime {
-    ttype: "audio",
-    subtype: "DV",
+    essence: "audio/DV",
+    slash: 5,
 };
 
 /// `audio/DVI4`
 ///
 /// Reference: \[RFC 4856\]
 pub const DVI4: Mime = Mime {
-    ttype: "audio",
-    subtype: "DVI4",
+    essence: "audio/DVI4",
+    slash: 5,
 };
 
 /// `audio/eac3`
 ///
 /// Reference: \[RFC 4598\]
 pub const EAC3: Mime = Mime {
-    ttype: "audio",
-    subtype: "eac3",
+    essence: "audio/eac3",
+    slash: 5,
 };
 
 /// `audio/encaprtp`
 ///
 /// Reference: \[RFC 6849\]
 pub const ENCAPRTP: Mime = Mime {
-    ttype: "audio",
-    subtype: "encaprtp",
+    essence: "audio/encaprtp",
+    slash: 5,
 };
 
 /// `audio/EVRC`
 ///
 /// Reference: \[RFC 4788\]
 pub const EVRC: Mime = Mime {
-    ttype: "audio",
-    subtype: "EVRC",
+    essence: "audio/EVRC",
+    slash: 5,
 };
 
 /// `audio/EVRC-QCP`
 ///
 /// Reference: \[RFC 3625\]
 pub const EVRC_QCP: Mime = Mime {
-    ttype: "audio",
-    subtype: "EVRC-QCP",
+    essence: "audio/EVRC-QCP",
+    slash: 5,
 };
 
 /// `audio/EVRC0`
 ///
 /// Reference: \[RFC 4788\]
 pub const EVRC0: Mime = Mime {
-    ttype: "audio",
-    subtype: "EVRC0",
+    essence: "audio/EVRC0",
+    slash: 5,
 };
 
 /// `audio/EVRC1`
 ///
 /// Reference: \[RFC 4788\]
 pub const EVRC1: Mime = Mime {
-    ttype: "audio",
-    subtype: "EVRC1",
+    essence: "audio/EVRC1",
+    slash: 5,
 };
 
 /// `audio/EVRCB`
 ///
 /// Reference: \[RFC 5188\]
 pub const EVRCB: Mime = Mime {
-    ttype: "audio",
-    subtype: "EVRCB",
+    essence: "audio/EVRCB",
+    slash: 5,
 };
 
 /// `audio/EVRCB0`
 ///
 /// Reference: \[RFC 5188\]
 pub const EVRCB0: Mime = Mime {
-    ttype: "audio",
-    subtype: "EVRCB0",
+    essence: "audio/EVRCB0",
+    slash: 5,
 };
 
 /// `audio/EVRCB1`
 ///
 /// Reference: \[RFC 4788\]
 pub const EVRCB1: Mime = Mime {
-    ttype: "audio",
-    subtype: "EVRCB1",
+    essence: "audio/EVRCB1",
+    slash: 5,
 };
 
 /// `audio/EVRCNW`
 ///
 /// Reference: \[RFC 6884\]
 pub const EVRCNW: Mime = Mime {
-    ttype: "audio",
-    subtype: "EVRCNW",
+    essence: "audio/EVRCNW",
+    slash: 5,
 };
 
 /// `audio/EVRCNW0`
 ///
 /// Reference: \[RFC 6884\]
 pub const EVRCNW0: Mime = Mime {
-    ttype: "audio",
-    subtype: "EVRCNW0",
+    essence: "audio/EVRCNW0",
+    slash: 5,
 };
 
 /// `audio/EVRCNW1`
 ///
 /// Reference: \[RFC 6884\]
 pub const EVRCNW1: Mime = Mime {
-    ttype: "audio",
-    subtype: "EVRCNW1",
+    essence: "audio/EVRCNW1",
+    slash: 5,
 };
 
 /// `audio/EVRCWB`
 ///
 /// Reference: \[RFC 5188\]
 pub const EVRCWB: Mime = Mime {
-    ttype: "audio",
-    subtype: "EVRCWB",
+    essence: "audio/EVRCWB",
+    slash: 5,
 };
 
 /// `audio/EVRCWB0`
 ///
 /// Reference: \[RFC 5188\]
 pub const EVRCWB0: Mime = Mime {
-    ttype: "audio",
-    subtype: "EVRCWB0",
+    essence: "audio/EVRCWB0",
+    slash: 5,
 };
 
 /// `audio/EVRCWB1`
 ///
 /// Reference: \[RFC 5188\]
 pub const EVRCWB1: Mime = Mime {
-    ttype: "audio",
-    subtype: "EVRCWB1",
+    essence: "audio/EVRCWB1",
+    slash: 5,
 };
 
 /// `audio/EVS`
 ///
 /// Reference: \[\_3GPP\]; \[Kyunghun\_Jung\]
 pub const EVS: Mime = Mime {
-    ttype: "audio",
-    subtype: "EVS",
+    essence: "audio/EVS",
+    slash: 5,
 };
 
 /// `audio/example`
 ///
 /// Reference: \[RFC 4735\]
 pub const EXAMPLE: Mime = Mime {
-    ttype: "audio",
-    subtype: "example",
+    essence: "audio/example",
+    slash: 5,
 };
 
 /// `audio/flac`
 ///
 /// Reference: \[RFC 9639\]
 pub const FLAC: Mime = Mime {
-    ttype: "audio",
-    subtype: "flac",
+    essence: "audio/flac",
+    slash: 5,
 };
 
 /// `audio/flexfec`
 ///
 /// Reference: \[RFC 8627\]
 pub const FLEXFEC: Mime = Mime {
-    ttype: "audio",
-    subtype: "flexfec",
+    essence: "audio/flexfec",
+    slash: 5,
 };
 
 /// `audio/fwdred`
 ///
 /// Reference: \[RFC 6354\]
 pub const FWDRED: Mime = Mime {
-    ttype: "audio",
-    subtype: "fwdred",
+    essence: "audio/fwdred",
+    slash: 5,
 };
 
 /// `audio/G711-0`
 ///
 /// Reference: \[RFC 7655\]
 pub const G711_0: Mime = Mime {
-    ttype: "audio",
-    subtype: "G711-0",
+    essence: "audio/G711-0",
+    slash: 5,
 };
 
 /// `audio/G719`
 ///
 /// Reference: \[RFC 5404\]; \[RFC Errata 3245\]
 pub const G719: Mime = Mime {
-    ttype: "audio",
-    subtype: "G719",
+    essence: "audio/G719",
+    slash: 5,
 };
 
 /// `audio/G7221`
 ///
 /// Reference: \[RFC 5577\]
 pub const G7221: Mime = Mime {
-    ttype: "audio",
-    subtype: "G7221",
+    essence: "audio/G7221",
+    slash: 5,
 };
 
 /// `audio/G722`
 ///
 /// Reference: \[RFC 4856\]
 pub const G722: Mime = Mime {
-    ttype: "audio",
-    subtype: "G722",
+    essence: "audio/G722",
+    slash: 5,
 };
 
 /// `audio/G723`
 ///
 /// Reference: \[RFC 4856\]
 pub const G723: Mime = Mime {
-    ttype: "audio",
-    subtype: "G723",
+    essence: "audio/G723",
+    slash: 5,
 };
 
 /// `audio/G726-16`
 ///
 /// Reference: \[RFC 4856\]
 pub const G726_16: Mime = Mime {
-    ttype: "audio",
-    subtype: "G726-16",
+    essence: "audio/G726-16",
+    slash: 5,
 };
 
 /// `audio/G726-24`
 ///
 /// Reference: \[RFC 4856\]
 pub const G726_24: Mime = Mime {
-    ttype: "audio",
-    subtype: "G726-24",
+    essence: "audio/G726-24",
+    slash: 5,
 };
 
 /// `audio/G726-32`
 ///
 /// Reference: \[RFC 4856\]
 pub const G726_32: Mime = Mime {
-    ttype: "audio",
-    subtype: "G726-32",
+    essence: "audio/G726-32",
+    slash: 5,
 };
 
 /// `audio/G726-40`
 ///
 /// Reference: \[RFC 4856\]
 pub const G726_40: Mime = Mime {
-    ttype: "audio",
-    subtype: "G726-40",
+    essence: "audio/G726-40",
+    slash: 5,
 };
 
 /// `audio/G728`
 ///
 /// Reference: \[RFC 4856\]
 pub const G728: Mime = Mime {
-    ttype: "audio",
-    subtype: "G728",
+    essence: "audio/G728",
+    slash: 5,
 };
 
 /// `audio/G729`
 ///
 /// Reference: \[RFC 4856\]
 pub const G729: Mime = Mime {
-    ttype: "audio",
-    subtype: "G729",
+    essence: "audio/G729",
+    slash: 5,
 };
 
 /// `audio/G7291`
 ///
 /// Reference: \[RFC 4749\]; \[RFC 5459\]
 pub const G7291: Mime = Mime {
-    ttype: "audio",
-    subtype: "G7291",
+    essence: "audio/G7291",
+    slash: 5,
 };
 
 /// `audio/G729D`
 ///
 /// Reference: \[RFC 4856\]
 pub const G729D: Mime = Mime {
-    ttype: "audio",
-    subtype: "G729D",
+    essence: "audio/G729D",
+    slash: 5,
 };
 
 /// `audio/G729E`
 ///
 /// Reference: \[RFC 4856\]
 pub const G729E: Mime = Mime {
-    ttype: "audio",
-    subtype: "G729E",
+    essence: "audio/G729E",
+    slash: 5,
 };
 
 /// `audio/GSM`
 ///
 /// Reference: \[RFC 4856\]
 pub const GSM: Mime = Mime {
-    ttype: "audio",
-    subtype: "GSM",
+    essence: "audio/GSM",
+    slash: 5,
 };
 
 /// `audio/GSM-EFR`
 ///
 /// Reference: \[RFC 4856\]
 pub const GSM_EFR: Mime = Mime {
-    ttype: "audio",
-    subtype: "GSM-EFR",
+    essence: "audio/GSM-EFR",
+    slash: 5,
 };
 
 /// `audio/GSM-HR-08`
 ///
 /// Reference: \[RFC 5993\]
 pub const GSM_HR_08: Mime = Mime {
-    ttype: "audio",
-    subtype: "GSM-HR-08",
+    essence: "audio/GSM-HR-08",
+    slash: 5,
 };
 
 /// `audio/iLBC`
 ///
 /// Reference: \[RFC 3952\]
 pub const ILBC: Mime = Mime {
-    ttype: "audio",
-    subtype: "iLBC",
+    essence: "audio/iLBC",
+    slash: 5,
 };
 
 /// `audio/ip-mr_v2.5`
 ///
 /// Reference: \[RFC 6262\]
 pub const IP_MR_V2_5: Mime = Mime {
-    ttype: "audio",
-    subtype: "ip-mr_v2.5",
+    essence: "audio/ip-mr_v2.5",
+    slash: 5,
 };
 
 /// `audio/L8`
 ///
 /// Reference: \[RFC 4856\]
 pub const L8: Mime = Mime {
-    ttype: "audio",
-    subtype: "L8",
+    essence: "audio/L8",
+    slash: 5,
 };
 
 /// `audio/L16`
 ///
 /// Reference: \[RFC 4856\]
 pub const L16: Mime = Mime {
-    ttype: "audio",
-    subtype: "L16",
+    essence: "audio/L16",
+    slash: 5,
 };
 
 /// `audio/L20`
 ///
 /// Reference: \[RFC 3190\]
 pub const L20: Mime = Mime {
-    ttype: "audio",
-    subtype: "L20",
+    essence: "audio/L20",
+    slash: 5,
 };
 
 /// `audio/L24`
 ///
 /// Reference: \[RFC 3190\]
 pub const L24: Mime = Mime {
-    ttype: "audio",
-    subtype: "L24",
+    essence: "audio/L24",
+    slash: 5,
 };
 
 /// `audio/LPC`
 ///
 /// Reference: \[RFC 4856\]
 pub const LPC: Mime = Mime {
-    ttype: "audio",
-    subtype: "LPC",
+    essence: "audio/LPC",
+    slash: 5,
 };
 
 /// `audio/matroska`
 ///
 /// Reference: \[RFC 9559\]
 pub const MATROSKA: Mime = Mime {
-    ttype: "audio",
-    subtype: "matroska",
+    essence: "audio/matroska",
+    slash: 5,
 };
 
 /// `audio/MELP`
 ///
 /// Reference: \[RFC 8130\]
 pub const MELP: Mime = Mime {
-    ttype: "audio",
-    subtype: "MELP",
+    essence: "audio/MELP",
+    slash: 5,
 };
 
 /// `audio/MELP600`
 ///
 /// Reference: \[RFC 8130\]
 pub const MELP600: Mime = Mime {
-    ttype: "audio",
-    subtype: "MELP600",
+    essence: "audio/MELP600",
+    slash: 5,
 };
 
 /// `audio/MELP1200`
 ///
 /// Reference: \[RFC 8130\]
 pub const MELP1200: Mime = Mime {
-    ttype: "audio",
-    subtype: "MELP1200",
+    essence: "audio/MELP1200",
+    slash: 5,
 };
 
 /// `audio/MELP2400`
 ///
 /// Reference: \[RFC 8130\]
 pub const MELP2400: Mime = Mime {
-    ttype: "audio",
-    subtype: "MELP2400",
+    essence: "audio/MELP2400",
+    slash: 5,
 };
 
 /// `audio/mhas`
 ///
 /// Reference: \[ISO-IEC\_JTC\_1\]; \[Nils\_Peters\]; \[Ingo\_Hofmann\]
 pub const MHAS: Mime = Mime {
-    ttype: "audio",
-    subtype: "mhas",
+    essence: "audio/mhas",
+    slash: 5,
 };
 
 /// `audio/midi-clip`
 ///
 /// Reference: \[MIDI\_Association\]; \[Benjamin\_Israel\]
 pub const MIDI_CLIP: Mime = Mime {
-    ttype: "audio",
-    subtype: "midi-clip",
+    essence: "audio/midi-clip",
+    slash: 5,
 };
 
 /// `audio/mobile-xmf`
 ///
 /// Reference: \[RFC 4723\]
 pub const MOBILE_XMF: Mime = Mime {
-    ttype: "audio",
-    subtype: "mobile-xmf",
+    essence: "audio/mobile-xmf",
+    slash: 5,
 };
 
 /// `audio/MPA`
 ///
 /// Reference: \[RFC 3555\]
 pub const MPA: Mime = Mime {
-    ttype: "audio",
-    subtype: "MPA",
+    essence: "audio/MPA",
+    slash: 5,
 };
 
 /// `audio/mp4`
 ///
 /// Reference: \[RFC 4337\]; \[RFC 6381\]
 pub const MP4: Mime = Mime {
-    ttype: "audio",
-    subtype: "mp4",
+    essence: "audio/mp4",
+    slash: 5,
 };
 
 /// `audio/MP4A-LATM`
 ///
 /// Reference: \[RFC 6416\]
 pub const MP4A_LATM: Mime = Mime {
-    ttype: "audio",
-    subtype: "MP4A-LATM",
+    essence: "audio/MP4A-LATM",
+    slash: 5,
 };
 
 /// `audio/mpa-robust`
 ///
 /// Reference: \[RFC 5219\]
 pub const MPA_ROBUST: Mime = Mime {
-    ttype: "audio",
-    subtype: "mpa-robust",
+    essence: "audio/mpa-robust",
+    slash: 5,
 };
 
 /// `audio/mpeg`
 ///
 /// Reference: \[RFC 3003\]
 pub const MPEG: Mime = Mime {
-    ttype: "audio",
-    subtype: "mpeg",
+    essence: "audio/mpeg",
+    slash: 5,
 };
 
 /// `audio/mpeg4-generic`
 ///
 /// Reference: \[RFC 3640\]; \[RFC 5691\]; \[RFC 6295\]
 pub const MPEG4_GENERIC: Mime = Mime {
-    ttype: "audio",
-    subtype: "mpeg4-generic",
+    essence: "audio/mpeg4-generic",
+    slash: 5,
 };
 
 /// `audio/ogg`
 ///
 /// Reference: \[RFC 5334\]; \[RFC 7845\]
 pub const OGG: Mime = Mime {
-    ttype: "audio",
-    subtype: "ogg",
+    essence: "audio/ogg",
+    slash: 5,
 };
 
 /// `audio/opus`
 ///
 /// Reference: \[RFC 7587\]
 pub const OPUS: Mime = Mime {
-    ttype: "audio",
-    subtype: "opus",
+    essence: "audio/opus",
+    slash: 5,
 };
 
 /// `audio/parityfec`
 ///
 /// Reference: \[RFC 3009\]
 pub const PARITYFEC: Mime = Mime {
-    ttype: "audio",
-    subtype: "parityfec",
+    essence: "audio/parityfec",
+    slash: 5,
 };
 
 /// `audio/PCMA`
 ///
 /// Reference: \[RFC 4856\]
 pub const PCMA: Mime = Mime {
-    ttype: "audio",
-    subtype: "PCMA",
+    essence: "audio/PCMA",
+    slash: 5,
 };
 
 /// `audio/PCMA-WB`
 ///
 /// Reference: \[RFC 5391\]
 pub const PCMA_WB: Mime = Mime {
-    ttype: "audio",
-    subtype: "PCMA-WB",
+    essence: "audio/PCMA-WB",
+    slash: 5,
 };
 
 /// `audio/PCMU`
 ///
 /// Reference: \[RFC 4856\]
 pub const PCMU: Mime = Mime {
-    ttype: "audio",
-    subtype: "PCMU",
+    essence: "audio/PCMU",
+    slash: 5,
 };
 
 /// `audio/PCMU-WB`
 ///
 /// Reference: \[RFC 5391\]
 pub const PCMU_WB: Mime = Mime {
-    ttype: "audio",
-    subtype: "PCMU-WB",
+    essence: "audio/PCMU-WB",
+    slash: 5,
 };
 
 /// `audio/prs.aaud`
 ///
 /// Reference: \[Ai\_Media\_Format\]
 pub const PRS_AAUD: Mime = Mime {
-    ttype: "audio",
-    subtype: "prs.aaud",
+    essence: "audio/prs.aaud",
+    slash: 5,
 };
 
 /// `audio/prs.elupon-eua`
 ///
 /// Reference: \[Artem\_Sladkih\]
 pub const PRS_ELUPON_EUA: Mime = Mime {
-    ttype: "audio",
-    subtype: "prs.elupon-eua",
+    essence: "audio/prs.elupon-eua",
+    slash: 5,
 };
 
 /// `audio/prs.sid`
 ///
 /// Reference: \[Linus\_Walleij\]
 pub const PRS_SID: Mime = Mime {
-    ttype: "audio",
-    subtype: "prs.sid",
+    essence: "audio/prs.sid",
+    slash: 5,
 };
 
 /// `audio/QCELP`
 ///
 /// Reference: \[RFC 3555\]; \[RFC 3625\]
 pub const QCELP: Mime = Mime {
-    ttype: "audio",
-    subtype: "QCELP",
+    essence: "audio/QCELP",
+    slash: 5,
 };
 
 /// `audio/raptorfec`
 ///
 /// Reference: \[RFC 6682\]
 pub const RAPTORFEC: Mime = Mime {
-    ttype: "audio",
-    subtype: "raptorfec",
+    essence: "audio/raptorfec",
+    slash: 5,
 };
 
 /// `audio/RED`
 ///
 /// Reference: \[RFC 3555\]
 pub const RED: Mime = Mime {
-    ttype: "audio",
-    subtype: "RED",
+    essence: "audio/RED",
+    slash: 5,
 };
 
 /// `audio/rtp-enc-aescm128`
 ///
 /// Reference: \[\_3GPP\]
 pub const RTP_ENC_AESCM128: Mime = Mime {
-    ttype: "audio",
-    subtype: "rtp-enc-aescm128",
+    essence: "audio/rtp-enc-aescm128",
+    slash: 5,
 };
 
 /// `audio/rtploopback`
 ///
 /// Reference: \[RFC 6849\]
 pub const RTPLOOPBACK: Mime = Mime {
-    ttype: "audio",
-    subtype: "rtploopback",
+    essence: "audio/rtploopback",
+    slash: 5,
 };
 
 /// `audio/rtp-midi`
 ///
 /// Reference: \[RFC 6295\]
 pub const RTP_MIDI: Mime = Mime {
-    ttype: "audio",
-    subtype: "rtp-midi",
+    essence: "audio/rtp-midi",
+    slash: 5,
 };
 
 /// `audio/rtx`
 ///
 /// Reference: \[RFC 4588\]
 pub const RTX: Mime = Mime {
-    ttype: "audio",
-    subtype: "rtx",
+    essence: "audio/rtx",
+    slash: 5,
 };
 
 /// `audio/scip`
 ///
 /// Reference: \[RFC 9607\]
 pub const SCIP: Mime = Mime {
-    ttype: "audio",
-    subtype: "scip",
+    essence: "audio/scip",
+    slash: 5,
 };
 
 /// `audio/SMV`
 ///
 /// Reference: \[RFC 3558\]
 pub const SMV: Mime = Mime {
-    ttype: "audio",
-    subtype: "SMV",
+    essence: "audio/SMV",
+    slash: 5,
 };
 
 /// `audio/SMV0`
 ///
 /// Reference: \[RFC 3558\]
 pub const SMV0: Mime = Mime {
-    ttype: "audio",
-    subtype: "SMV0",
+    essence: "audio/SMV0",
+    slash: 5,
 };
 
 /// `audio/SMV-QCP`
 ///
 /// Reference: \[RFC 3625\]
 pub const SMV_QCP: Mime = Mime {
-    ttype: "audio",
-    subtype: "SMV-QCP",
+    essence: "audio/SMV-QCP",
+    slash: 5,
 };
 
 /// `audio/sofa`
 ///
 /// Reference: \[AES\]; \[Piotr\_Majdak\]
 pub const SOFA: Mime = Mime {
-    ttype: "audio",
-    subtype: "sofa",
+    essence: "audio/sofa",
+    slash: 5,
 };
 
 /// `audio/soundfont`
 ///
 /// Reference: \[Aria\_Barak\]\[5\]
 pub const SOUNDFONT: Mime = Mime {
-    ttype: "audio",
-    subtype: "soundfont",
+    essence: "audio/soundfont",
+    slash: 5,
 };
 
 /// `audio/sp-midi`
 ///
 /// Reference: \[Athan\_Billias\]; \[MIDI\_Association\]
 pub const SP_MIDI: Mime = Mime {
-    ttype: "audio",
-    subtype: "sp-midi",
+    essence: "audio/sp-midi",
+    slash: 5,
 };
 
 /// `audio/speex`
 ///
 /// Reference: \[RFC 5574\]
 pub const SPEEX: Mime = Mime {
-    ttype: "audio",
-    subtype: "speex",
+    essence: "audio/speex",
+    slash: 5,
 };
 
 /// `audio/t140c`
 ///
 /// Reference: \[RFC 4351\]
 pub const T140C: Mime = Mime {
-    ttype: "audio",
-    subtype: "t140c",
+    essence: "audio/t140c",
+    slash: 5,
 };
 
 /// `audio/t38`
 ///
 /// Reference: \[RFC 4612\]
 pub const T38: Mime = Mime {
-    ttype: "audio",
-    subtype: "t38",
+    essence: "audio/t38",
+    slash: 5,
 };
 
 /// `audio/telephone-event`
 ///
 /// Reference: \[RFC 4733\]
 pub const TELEPHONE_EVENT: Mime = Mime {
-    ttype: "audio",
-    subtype: "telephone-event",
+    essence: "audio/telephone-event",
+    slash: 5,
 };
 
 /// `audio/TETRA_ACELP`
 ///
 /// Reference: \[ETSI\]; \[Miguel\_Angel\_Reina\_Ortega\]
 pub const TETRA_ACELP: Mime = Mime {
-    ttype: "audio",
-    subtype: "TETRA_ACELP",
+    essence: "audio/TETRA_ACELP",
+    slash: 5,
 };
 
 /// `audio/TETRA_ACELP_BB`
 ///
 /// Reference: \[ETSI\]; \[Miguel\_Angel\_Reina\_Ortega\]
 pub const TETRA_ACELP_BB: Mime = Mime {
-    ttype: "audio",
-    subtype: "TETRA_ACELP_BB",
+    essence: "audio/TETRA_ACELP_BB",
+    slash: 5,
 };
 
 /// `audio/tone`
 ///
 /// Reference: \[RFC 4733\]
 pub const TONE: Mime = Mime {
-    ttype: "audio",
-    subtype: "tone",
+    essence: "audio/tone",
+    slash: 5,
 };
 
 /// `audio/TSVCIS`
 ///
 /// Reference: \[RFC 8817\]
 pub const TSVCIS: Mime = Mime {
-    ttype: "audio",
-    subtype: "TSVCIS",
+    essence: "audio/TSVCIS",
+    slash: 5,
 };
 
 /// `audio/UEMCLIP`
 ///
 /// Reference: \[RFC 5686\]
 pub const UEMCLIP: Mime = Mime {
-    ttype: "audio",
-    subtype: "UEMCLIP",
+    essence: "audio/UEMCLIP",
+    slash: 5,
 };
 
 /// `audio/ulpfec`
 ///
 /// Reference: \[RFC 5109\]
 pub const ULPFEC: Mime = Mime {
-    ttype: "audio",
-    subtype: "ulpfec",
+    essence: "audio/ulpfec",
+    slash: 5,
 };
 
 /// `audio/usac`
 ///
 /// Reference: \[ISO-IEC\_JTC\_1\]; \[Max\_Neuendorf\]
 pub const USAC: Mime = Mime {
-    ttype: "audio",
-    subtype: "usac",
+    essence: "audio/usac",
+    slash: 5,
 };
 
 /// `audio/VDVI`
 ///
 /// Reference: \[RFC 4856\]
 pub const VDVI: Mime = Mime {
-    ttype: "audio",
-    subtype: "VDVI",
+    essence: "audio/VDVI",
+    slash: 5,
 };
 
 /// `audio/VMR-WB`
 ///
 /// Reference: \[RFC 4348\]; \[RFC 4424\]
 pub const VMR_WB: Mime = Mime {
-    ttype: "audio",
-    subtype: "VMR-WB",
+    essence: "audio/VMR-WB",
+    slash: 5,
 };
 
 /// `audio/vnd.3gpp.iufp`
 ///
 /// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP_IUFP: Mime = Mime {
-    ttype: "audio",
-    subtype: "vnd.3gpp.iufp",
+    essence: "audio/vnd.3gpp.iufp",
+    slash: 5,
 };
 
 /// `audio/vnd.4SB`
 ///
 /// Reference: \[Serge\_De\_Jaham\]
 pub const VND_4SB: Mime = Mime {
-    ttype: "audio",
-    subtype: "vnd.4SB",
+    essence: "audio/vnd.4SB",
+    slash: 5,
 };
 
 /// `audio/vnd.audiokoz`
 ///
 /// Reference: \[Vicki\_DeBarros\]
 pub const VND_AUDIOKOZ: Mime = Mime {
-    ttype: "audio",
-    subtype: "vnd.audiokoz",
+    essence: "audio/vnd.audiokoz",
+    slash: 5,
 };
 
 /// `audio/vnd.blockfact.facta`
 ///
 /// Reference: \[Egbert\_von\_Frankenberg\]
 pub const VND_BLOCKFACT_FACTA: Mime = Mime {
-    ttype: "audio",
-    subtype: "vnd.blockfact.facta",
+    essence: "audio/vnd.blockfact.facta",
+    slash: 5,
 };
 
 /// `audio/vnd.CELP`
 ///
 /// Reference: \[Serge\_De\_Jaham\]
 pub const VND_CELP: Mime = Mime {
-    ttype: "audio",
-    subtype: "vnd.CELP",
+    essence: "audio/vnd.CELP",
+    slash: 5,
 };
 
 /// `audio/vnd.cisco.nse`
 ///
 /// Reference: \[Rajesh\_Kumar\]
 pub const VND_CISCO_NSE: Mime = Mime {
-    ttype: "audio",
-    subtype: "vnd.cisco.nse",
+    essence: "audio/vnd.cisco.nse",
+    slash: 5,
 };
 
 /// `audio/vnd.cmles.radio-events`
 ///
 /// Reference: \[Jean-Philippe\_Goulet\]
 pub const VND_CMLES_RADIO_EVENTS: Mime = Mime {
-    ttype: "audio",
-    subtype: "vnd.cmles.radio-events",
+    essence: "audio/vnd.cmles.radio-events",
+    slash: 5,
 };
 
 /// `audio/vnd.cns.anp1`
 ///
 /// Reference: \[Ann\_McLaughlin\]
 pub const VND_CNS_ANP1: Mime = Mime {
-    ttype: "audio",
-    subtype: "vnd.cns.anp1",
+    essence: "audio/vnd.cns.anp1",
+    slash: 5,
 };
 
 /// `audio/vnd.cns.inf1`
 ///
 /// Reference: \[Ann\_McLaughlin\]
 pub const VND_CNS_INF1: Mime = Mime {
-    ttype: "audio",
-    subtype: "vnd.cns.inf1",
+    essence: "audio/vnd.cns.inf1",
+    slash: 5,
 };
 
 /// `audio/vnd.dece.audio`
 ///
 /// Reference: \[Michael\_A\_Dolan\]
 pub const VND_DECE_AUDIO: Mime = Mime {
-    ttype: "audio",
-    subtype: "vnd.dece.audio",
+    essence: "audio/vnd.dece.audio",
+    slash: 5,
 };
 
 /// `audio/vnd.digital-winds`
 ///
 /// Reference: \[Armands\_Strazds\]
 pub const VND_DIGITAL_WINDS: Mime = Mime {
-    ttype: "audio",
-    subtype: "vnd.digital-winds",
+    essence: "audio/vnd.digital-winds",
+    slash: 5,
 };
 
 /// `audio/vnd.dlna.adts`
 ///
 /// Reference: \[Edwin\_Heredia\]
 pub const VND_DLNA_ADTS: Mime = Mime {
-    ttype: "audio",
-    subtype: "vnd.dlna.adts",
+    essence: "audio/vnd.dlna.adts",
+    slash: 5,
 };
 
 /// `audio/vnd.dolby.heaac.1`
 ///
 /// Reference: \[Steve\_Hattersley\]
 pub const VND_DOLBY_HEAAC_1: Mime = Mime {
-    ttype: "audio",
-    subtype: "vnd.dolby.heaac.1",
+    essence: "audio/vnd.dolby.heaac.1",
+    slash: 5,
 };
 
 /// `audio/vnd.dolby.heaac.2`
 ///
 /// Reference: \[Steve\_Hattersley\]
 pub const VND_DOLBY_HEAAC_2: Mime = Mime {
-    ttype: "audio",
-    subtype: "vnd.dolby.heaac.2",
+    essence: "audio/vnd.dolby.heaac.2",
+    slash: 5,
 };
 
 /// `audio/vnd.dolby.mlp`
 ///
 /// Reference: \[Mike\_Ward\]
 pub const VND_DOLBY_MLP: Mime = Mime {
-    ttype: "audio",
-    subtype: "vnd.dolby.mlp",
+    essence: "audio/vnd.dolby.mlp",
+    slash: 5,
 };
 
 /// `audio/vnd.dolby.mps`
 ///
 /// Reference: \[Steve\_Hattersley\]
 pub const VND_DOLBY_MPS: Mime = Mime {
-    ttype: "audio",
-    subtype: "vnd.dolby.mps",
+    essence: "audio/vnd.dolby.mps",
+    slash: 5,
 };
 
 /// `audio/vnd.dolby.pl2`
 ///
 /// Reference: \[Steve\_Hattersley\]
 pub const VND_DOLBY_PL2: Mime = Mime {
-    ttype: "audio",
-    subtype: "vnd.dolby.pl2",
+    essence: "audio/vnd.dolby.pl2",
+    slash: 5,
 };
 
 /// `audio/vnd.dolby.pl2x`
 ///
 /// Reference: \[Steve\_Hattersley\]
 pub const VND_DOLBY_PL2X: Mime = Mime {
-    ttype: "audio",
-    subtype: "vnd.dolby.pl2x",
+    essence: "audio/vnd.dolby.pl2x",
+    slash: 5,
 };
 
 /// `audio/vnd.dolby.pl2z`
 ///
 /// Reference: \[Steve\_Hattersley\]
 pub const VND_DOLBY_PL2Z: Mime = Mime {
-    ttype: "audio",
-    subtype: "vnd.dolby.pl2z",
+    essence: "audio/vnd.dolby.pl2z",
+    slash: 5,
 };
 
 /// `audio/vnd.dolby.pulse.1`
 ///
 /// Reference: \[Steve\_Hattersley\]
 pub const VND_DOLBY_PULSE_1: Mime = Mime {
-    ttype: "audio",
-    subtype: "vnd.dolby.pulse.1",
+    essence: "audio/vnd.dolby.pulse.1",
+    slash: 5,
 };
 
 /// `audio/vnd.dra`
 ///
 /// Reference: \[Jiang\_Tian\]
 pub const VND_DRA: Mime = Mime {
-    ttype: "audio",
-    subtype: "vnd.dra",
+    essence: "audio/vnd.dra",
+    slash: 5,
 };
 
 /// `audio/vnd.dts`
 ///
 /// Reference: \[William\_Zou\]
 pub const VND_DTS: Mime = Mime {
-    ttype: "audio",
-    subtype: "vnd.dts",
+    essence: "audio/vnd.dts",
+    slash: 5,
 };
 
 /// `audio/vnd.dts.hd`
 ///
 /// Reference: \[William\_Zou\]
 pub const VND_DTS_HD: Mime = Mime {
-    ttype: "audio",
-    subtype: "vnd.dts.hd",
+    essence: "audio/vnd.dts.hd",
+    slash: 5,
 };
 
 /// `audio/vnd.dts.uhd`
 ///
 /// Reference: \[Phillip\_Maness\]
 pub const VND_DTS_UHD: Mime = Mime {
-    ttype: "audio",
-    subtype: "vnd.dts.uhd",
+    essence: "audio/vnd.dts.uhd",
+    slash: 5,
 };
 
 /// `audio/vnd.dvb.file`
 ///
 /// Reference: \[Peter\_Siebert\]
 pub const VND_DVB_FILE: Mime = Mime {
-    ttype: "audio",
-    subtype: "vnd.dvb.file",
+    essence: "audio/vnd.dvb.file",
+    slash: 5,
 };
 
 /// `audio/vnd.everad.plj`
 ///
 /// Reference: \[Shay\_Cicelsky\]
 pub const VND_EVERAD_PLJ: Mime = Mime {
-    ttype: "audio",
-    subtype: "vnd.everad.plj",
+    essence: "audio/vnd.everad.plj",
+    slash: 5,
 };
 
 /// `audio/vnd.hns.audio`
 ///
 /// Reference: \[Swaminathan\]
 pub const VND_HNS_AUDIO: Mime = Mime {
-    ttype: "audio",
-    subtype: "vnd.hns.audio",
+    essence: "audio/vnd.hns.audio",
+    slash: 5,
 };
 
 /// `audio/vnd.lucent.voice`
 ///
 /// Reference: \[Greg\_Vaudreuil\]
 pub const VND_LUCENT_VOICE: Mime = Mime {
-    ttype: "audio",
-    subtype: "vnd.lucent.voice",
+    essence: "audio/vnd.lucent.voice",
+    slash: 5,
 };
 
 /// `audio/vnd.ms-playready.media.pya`
 ///
 /// Reference: \[Steve\_DiAcetis\]
 pub const VND_MS_PLAYREADY_MEDIA_PYA: Mime = Mime {
-    ttype: "audio",
-    subtype: "vnd.ms-playready.media.pya",
+    essence: "audio/vnd.ms-playready.media.pya",
+    slash: 5,
 };
 
 /// `audio/vnd.nokia.mobile-xmf`
 ///
 /// Reference: \[Nokia\]
 pub const VND_NOKIA_MOBILE_XMF: Mime = Mime {
-    ttype: "audio",
-    subtype: "vnd.nokia.mobile-xmf",
+    essence: "audio/vnd.nokia.mobile-xmf",
+    slash: 5,
 };
 
 /// `audio/vnd.nortel.vbk`
 ///
 /// Reference: \[Glenn\_Parsons\]
 pub const VND_NORTEL_VBK: Mime = Mime {
-    ttype: "audio",
-    subtype: "vnd.nortel.vbk",
+    essence: "audio/vnd.nortel.vbk",
+    slash: 5,
 };
 
 /// `audio/vnd.nuera.ecelp4800`
 ///
 /// Reference: \[Michael\_Fox\]
 pub const VND_NUERA_ECELP4800: Mime = Mime {
-    ttype: "audio",
-    subtype: "vnd.nuera.ecelp4800",
+    essence: "audio/vnd.nuera.ecelp4800",
+    slash: 5,
 };
 
 /// `audio/vnd.nuera.ecelp7470`
 ///
 /// Reference: \[Michael\_Fox\]
 pub const VND_NUERA_ECELP7470: Mime = Mime {
-    ttype: "audio",
-    subtype: "vnd.nuera.ecelp7470",
+    essence: "audio/vnd.nuera.ecelp7470",
+    slash: 5,
 };
 
 /// `audio/vnd.nuera.ecelp9600`
 ///
 /// Reference: \[Michael\_Fox\]
 pub const VND_NUERA_ECELP9600: Mime = Mime {
-    ttype: "audio",
-    subtype: "vnd.nuera.ecelp9600",
+    essence: "audio/vnd.nuera.ecelp9600",
+    slash: 5,
 };
 
 /// `audio/vnd.octel.sbc`
 ///
 /// Reference: \[Greg\_Vaudreuil\]
 pub const VND_OCTEL_SBC: Mime = Mime {
-    ttype: "audio",
-    subtype: "vnd.octel.sbc",
+    essence: "audio/vnd.octel.sbc",
+    slash: 5,
 };
 
 /// `audio/vnd.opennbs.nbs`
 ///
 /// Reference: \[OpenNBS\_Project\]
 pub const VND_OPENNBS_NBS: Mime = Mime {
-    ttype: "audio",
-    subtype: "vnd.opennbs.nbs",
+    essence: "audio/vnd.opennbs.nbs",
+    slash: 5,
 };
 
 /// `audio/vnd.presonus.multitrack`
 ///
 /// Reference: \[Matthias\_Juwan\]
 pub const VND_PRESONUS_MULTITRACK: Mime = Mime {
-    ttype: "audio",
-    subtype: "vnd.presonus.multitrack",
+    essence: "audio/vnd.presonus.multitrack",
+    slash: 5,
 };
 
 /// `audio/vnd.qcelp`
@@ -1284,54 +1284,54 @@ pub const VND_PRESONUS_MULTITRACK: Mime = Mime {
 ///
 /// Reference: \[RFC 3625\]
 pub const VND_QCELP: Mime = Mime {
-    ttype: "audio",
-    subtype: "vnd.qcelp",
+    essence: "audio/vnd.qcelp",
+    slash: 5,
 };
 
 /// `audio/vnd.rhetorex.32kadpcm`
 ///
 /// Reference: \[Greg\_Vaudreuil\]
 pub const VND_RHETOREX_32KADPCM: Mime = Mime {
-    ttype: "audio",
-    subtype: "vnd.rhetorex.32kadpcm",
+    essence: "audio/vnd.rhetorex.32kadpcm",
+    slash: 5,
 };
 
 /// `audio/vnd.rip`
 ///
 /// Reference: \[Martin\_Dawe\]
 pub const VND_RIP: Mime = Mime {
-    ttype: "audio",
-    subtype: "vnd.rip",
+    essence: "audio/vnd.rip",
+    slash: 5,
 };
 
 /// `audio/vnd.sealedmedia.softseal.mpeg`
 ///
 /// Reference: \[David\_Petersen\]
 pub const VND_SEALEDMEDIA_SOFTSEAL_MPEG: Mime = Mime {
-    ttype: "audio",
-    subtype: "vnd.sealedmedia.softseal.mpeg",
+    essence: "audio/vnd.sealedmedia.softseal.mpeg",
+    slash: 5,
 };
 
 /// `audio/vnd.vmx.cvsd`
 ///
 /// Reference: \[Greg\_Vaudreuil\]
 pub const VND_VMX_CVSD: Mime = Mime {
-    ttype: "audio",
-    subtype: "vnd.vmx.cvsd",
+    essence: "audio/vnd.vmx.cvsd",
+    slash: 5,
 };
 
 /// `audio/vorbis`
 ///
 /// Reference: \[RFC 5215\]
 pub const VORBIS: Mime = Mime {
-    ttype: "audio",
-    subtype: "vorbis",
+    essence: "audio/vorbis",
+    slash: 5,
 };
 
 /// `audio/vorbis-config`
 ///
 /// Reference: \[RFC 5215\]
 pub const VORBIS_CONFIG: Mime = Mime {
-    ttype: "audio",
-    subtype: "vorbis-config",
+    essence: "audio/vorbis-config",
+    slash: 5,
 };
