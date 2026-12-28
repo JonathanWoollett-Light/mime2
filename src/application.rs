@@ -2919,6 +2919,13 @@ pub const ROUTE_USD_XML: Mime = Mime {
     essence: "application/route-usd+xml",
 };
 
+/// `application/rpki-aspa`
+///
+/// Reference: \[RFC-ietf-sidrops-aspa-profile-34\]
+pub const RPKI_ASPA: Mime = Mime {
+    essence: "application/rpki-aspa",
+};
+
 /// `application/rpki-ccr`
 ///
 /// Reference: \[RFC-ietf-sidrops-rpki-ccr-11\]
@@ -4019,7 +4026,7 @@ pub const VND_1OB: Mime = Mime {
 
 /// `application/vnd.3gpp.5gnas`
 ///
-/// Reference: \[\_3GPP\]; \[Jones\_Lu\_Yunjie\]
+/// Reference: \[\_3GPP\]; \[Dongwook\_Kim\]
 pub const VND_3GPP_5GNAS: Mime = Mime {
     essence: "application/vnd.3gpp.5gnas",
 };
@@ -4068,14 +4075,14 @@ pub const VND_3GPP_BSF_XML: Mime = Mime {
 
 /// `application/vnd.3gpp.crs+xml`
 ///
-/// Reference: \[Xu\_Chen\]
+/// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP_CRS_XML: Mime = Mime {
     essence: "application/vnd.3gpp.crs+xml",
 };
 
 /// `application/vnd.3gpp.current-location-discovery+xml`
 ///
-/// Reference: \[Peter\_Leis\]
+/// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP_CURRENT_LOCATION_DISCOVERY_XML: Mime = Mime {
     essence: "application/vnd.3gpp.current-location-discovery+xml",
 };
@@ -4089,7 +4096,7 @@ pub const VND_3GPP_GMOP_XML: Mime = Mime {
 
 /// `application/vnd.3gpp.gtpc`
 ///
-/// Reference: \[\_3GPP\]; \[Yang\_Yong\]
+/// Reference: \[\_3GPP\]; \[Dongwook\_Kim\]
 pub const VND_3GPP_GTPC: Mime = Mime {
     essence: "application/vnd.3gpp.gtpc",
 };
@@ -4103,7 +4110,7 @@ pub const VND_3GPP_INTERWORKING_DATA: Mime = Mime {
 
 /// `application/vnd.3gpp.lpp`
 ///
-/// Reference: \[\_3GPP\]; \[Jones\_Lu\_Yunjie\]
+/// Reference: \[\_3GPP\]; \[Dongwook\_Kim\]
 pub const VND_3GPP_LPP: Mime = Mime {
     essence: "application/vnd.3gpp.lpp",
 };
@@ -4343,7 +4350,7 @@ pub const VND_3GPP_MID_CALL_XML: Mime = Mime {
 
 /// `application/vnd.3gpp.ngap`
 ///
-/// Reference: \[\_3GPP\]; \[Yang\_Yong\]
+/// Reference: \[\_3GPP\]; \[Dongwook\_Kim\]
 pub const VND_3GPP_NGAP: Mime = Mime {
     essence: "application/vnd.3gpp.ngap",
 };
@@ -4420,7 +4427,7 @@ pub const VND_3GPP_PROSE_XML: Mime = Mime {
 
 /// `application/vnd.3gpp.s1ap`
 ///
-/// Reference: \[\_3GPP\]; \[Yang\_Yong\]
+/// Reference: \[\_3GPP\]; \[Dongwook\_Kim\]
 pub const VND_3GPP_S1AP: Mime = Mime {
     essence: "application/vnd.3gpp.s1ap",
 };
@@ -4455,7 +4462,7 @@ pub const VND_3GPP_SEAL_GROUP_DOC_XML: Mime = Mime {
 
 /// `application/vnd.3gpp.seal-info+xml`
 ///
-/// Reference: \[\_3GPP\]; \[Christian\_Herrero-Veron\]
+/// Reference: \[\_3GPP\]; \[Dongwook\_Kim\]
 pub const VND_3GPP_SEAL_INFO_XML: Mime = Mime {
     essence: "application/vnd.3gpp.seal-info+xml",
 };
@@ -4469,14 +4476,14 @@ pub const VND_3GPP_SEAL_LOCATION_INFO_CBOR: Mime = Mime {
 
 /// `application/vnd.3gpp.seal-location-info+xml`
 ///
-/// Reference: \[\_3GPP\]; \[Christian\_Herrero-Veron\]
+/// Reference: \[\_3GPP\]; \[Dongwook\_Kim\]
 pub const VND_3GPP_SEAL_LOCATION_INFO_XML: Mime = Mime {
     essence: "application/vnd.3gpp.seal-location-info+xml",
 };
 
 /// `application/vnd.3gpp.seal-mbms-usage-info+xml`
 ///
-/// Reference: \[\_3GPP\]; \[Christian\_Herrero-Veron\]
+/// Reference: \[\_3GPP\]; \[Dongwook\_Kim\]
 pub const VND_3GPP_SEAL_MBMS_USAGE_INFO_XML: Mime = Mime {
     essence: "application/vnd.3gpp.seal-mbms-usage-info+xml",
 };
@@ -4490,7 +4497,7 @@ pub const VND_3GPP_SEAL_MBS_USAGE_INFO_XML: Mime = Mime {
 
 /// `application/vnd.3gpp.seal-network-QoS-management-info+xml`
 ///
-/// Reference: \[\_3GPP\]; \[Christian\_Herrero-Veron\]
+/// Reference: \[\_3GPP\]; \[Dongwook\_Kim\]
 pub const VND_3GPP_SEAL_NETWORK_QOS_MANAGEMENT_INFO_XML: Mime = Mime {
     essence: "application/vnd.3gpp.seal-network-QoS-management-info+xml",
 };
@@ -4518,7 +4525,7 @@ pub const VND_3GPP_SEAL_UE_CONFIG_INFO_XML: Mime = Mime {
 
 /// `application/vnd.3gpp.seal-unicast-info+xml`
 ///
-/// Reference: \[\_3GPP\]; \[Christian\_Herrero-Veron\]
+/// Reference: \[\_3GPP\]; \[Dongwook\_Kim\]
 pub const VND_3GPP_SEAL_UNICAST_INFO_XML: Mime = Mime {
     essence: "application/vnd.3gpp.seal-unicast-info+xml",
 };
@@ -4572,9 +4579,16 @@ pub const VND_3GPP_USSD_XML: Mime = Mime {
     essence: "application/vnd.3gpp.ussd+xml",
 };
 
+/// `application/vnd.3gpp.v2x`
+///
+/// Reference: \[Dongwook\_Kim\]
+pub const VND_3GPP_V2X: Mime = Mime {
+    essence: "application/vnd.3gpp.v2x",
+};
+
 /// `application/vnd.3gpp.vae-info+xml`
 ///
-/// Reference: \[\_3GPP\]; \[Christian\_Herrero-Veron\]
+/// Reference: \[\_3GPP\]; \[Dongwook\_Kim\]
 pub const VND_3GPP_VAE_INFO_XML: Mime = Mime {
     essence: "application/vnd.3gpp.vae-info+xml",
 };
@@ -4588,30 +4602,23 @@ pub const VND_3GPP_V2X_LOCAL_SERVICE_INFORMATION: Mime = Mime {
 
 /// `application/vnd.3gpp2.bcmcsinfo+xml`
 ///
-/// Reference: \[AC\_Mahendran\]
+/// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP2_BCMCSINFO_XML: Mime = Mime {
     essence: "application/vnd.3gpp2.bcmcsinfo+xml",
 };
 
 /// `application/vnd.3gpp2.sms`
 ///
-/// Reference: \[AC\_Mahendran\]
+/// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP2_SMS: Mime = Mime {
     essence: "application/vnd.3gpp2.sms",
 };
 
 /// `application/vnd.3gpp2.tcap`
 ///
-/// Reference: \[AC\_Mahendran\]
+/// Reference: \[Dongwook\_Kim\]
 pub const VND_3GPP2_TCAP: Mime = Mime {
     essence: "application/vnd.3gpp2.tcap",
-};
-
-/// `application/vnd.3gpp.v2x`
-///
-/// Reference: \[Sang\_Min\_Park\]
-pub const VND_3GPP_V2X: Mime = Mime {
-    essence: "application/vnd.3gpp.v2x",
 };
 
 /// `application/vnd.3lightssoftware.imagescal`
